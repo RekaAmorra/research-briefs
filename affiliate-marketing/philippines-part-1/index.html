@@ -50,7 +50,7 @@ h2.sec{font-size:24px;line-height:1.25;margin:40px 0 10px;display:flex;align-ite
 h3.subh{font-size:18px;margin:22px 0 6px}
 .num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-size:15px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
 p{margin:10px 0}
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 6px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 6px}
 @media(max-width:640px){.tiles{grid-template-columns:1fr 1fr}}
 .tile{border-radius:16px;padding:12px 12px;border:1px solid}
 .tile b{display:block;font-size:22px;line-height:1.2;font-weight:800}
@@ -58,7 +58,6 @@ p{margin:10px 0}
 .t1{background:var(--sky);border-color:var(--sky-b)}
 .t2{background:var(--lav);border-color:var(--lav-b)}
 .t3{background:var(--mint);border-color:var(--mint-b)}
-.t4{background:var(--peach);border-color:var(--peach-b)}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
 @media(max-width:640px){.cols{grid-template-columns:1fr}}
 .card{border-radius:18px;padding:16px 18px}
@@ -274,12 +273,6 @@ h3.subh{display:flex;gap:10px;align-items:center}
 .d-c{border-top-color:#c9802f} .d-c .dtag{background:var(--peach);color:#8a4a14}
 .d-d{border-top-color:#9aa7b4} .d-d .dtag{background:#eef1f4;color:var(--muted)}
 .tb.no .q{display:block;margin:4px 0 0;font-size:15px}
-.sums{width:100%;border-collapse:collapse;font-size:15px}
-.sums th{font-size:12px;letter-spacing:.4px;text-transform:uppercase;color:var(--muted);text-align:left;padding:6px 6px;border-bottom:2px solid var(--line);line-height:1.3}
-.sums td{padding:9px 6px;border-bottom:1px solid var(--line)}
-.sums tr.hi td{background:var(--sky)}
-.sums td:last-child,.sums th:last-child{text-align:right}
-@media(max-width:480px){.sums{font-size:13.5px}.sums th{font-size:10.5px}.sums td,.sums th{padding:7px 4px}}
 .nextb{background:var(--lav);border:1px solid var(--lav-b)}
 .nextb h2{margin:0 0 6px;font-size:18px;color:#4a3a8a}
 .nextb p{margin:4px 0}
@@ -304,7 +297,7 @@ h3.subh{display:flex;gap:10px;align-items:center}
 
   <div class="box tldr">
     <h2>TL;DR</h2>
-    <ul><li data-k="tldr1"></li><li data-k="tldr2"></li><li data-k="tldr3"></li><li data-k="tldr4"></li><li data-k="tldr5"></li></ul>
+    <ul><li data-k="tldr1"></li><li data-k="tldr2"></li><li data-k="tldr4"></li><li data-k="tldr5"></li></ul>
   </div>
 
   <p class="lead" data-k="intro1"></p>
@@ -315,7 +308,6 @@ h3.subh{display:flex;gap:10px;align-items:center}
     <div class="tile t1"><b data-k="t1v"></b><span data-k="t1l"></span></div>
     <div class="tile t2"><b data-k="t2v"></b><span data-k="t2l"></span></div>
     <div class="tile t3"><b data-k="t3v"></b><span data-k="t3l"></span></div>
-    <div class="tile t4"><b data-k="t4v"></b><span data-k="t4l"></span></div>
   </div>
   <p class="note" data-k="tile_note"></p>
 
@@ -484,23 +476,7 @@ h3.subh{display:flex;gap:10px;align-items:center}
   </div>
   <p data-k="s7_p3"></p>
 
-  <h2 class="sec"><span class="num">8</span><span data-k="s8_h"></span></h2>
-  <p data-k="s8_p1"></p>
-  <div class="fig">
-    <h4 data-k="sm_t"></h4>
-    <table class="sums">
-      <thead><tr><th data-k="sm_h1"></th><th data-k="sm_h2"></th><th data-k="sm_h3"></th><th data-k="sm_h4"></th></tr></thead>
-      <tbody>
-        <tr><td>Shopee</td><td>₱316</td><td>₱31.60</td><td><b>159</b></td></tr>
-        <tr class="hi"><td>TikTok Shop</td><td>₱198</td><td>₱19.80</td><td><b>253</b></td></tr>
-        <tr><td>Lazada</td><td>₱416</td><td>₱41.60</td><td><b>121</b></td></tr>
-      </tbody>
-    </table>
-    <div class="csrc" data-k="sm_src"></div>
-  </div>
-  <p data-k="s8_p2"></p>
-
-  <h2 class="sec"><span class="num">9</span><span data-k="s9_h"></span></h2>
+  <h2 class="sec"><span class="num">8</span><span data-k="s9_h"></span></h2>
   <p data-k="s9_p1"></p>
   <div class="steps">
     <div class="step"><div class="badge">1</div><div><h3 data-k="w1_t"></h3><p data-k="w1_b"></p></div></div>
@@ -521,15 +497,15 @@ h3.subh{display:flex;gap:10px;align-items:center}
     <label class="chk"><input type="checkbox" data-i="6"><span data-k="cc7"></span></label>
   </div>
 
-  <h2 class="sec"><span class="num">10</span><span data-k="s10_h"></span></h2>
-  <div class="box unc"><ul><li data-k="u1"></li><li data-k="u2"></li><li data-k="u3"></li><li data-k="u4"></li><li data-k="u5"></li><li data-k="u6"></li></ul></div>
+  <h2 class="sec"><span class="num">9</span><span data-k="s10_h"></span></h2>
+  <div class="box unc"><ul><li data-k="u1"></li><li data-k="u2"></li><li data-k="u3"></li><li data-k="u4"></li><li data-k="u6"></li></ul></div>
 
   <div class="box nextb">
     <h2 data-k="nx_h"></h2>
     <p data-k="nx_p"></p>
   </div>
 
-  <h2 class="sec"><span class="num">11</span><span data-k="rc_h"></span></h2>
+  <h2 class="sec"><span class="num">10</span><span data-k="rc_h"></span></h2>
   <p data-k="rc_intro"></p>
   <div class="recap" id="recap"></div>
 
@@ -542,7 +518,7 @@ h3.subh{display:flex;gap:10px;align-items:center}
       <li>Malaysia: digital economy US$39 bn, e-commerce US$20 bn, +21% (Google Malaysia blog, e-Conomy SEA 2025): <a href="https://blog.google/intl/en-my/company-news/around-the-globe/2025_11_e-conomy-sea-report-2025-malaysias/" target="_blank" rel="noopener">blog.google</a></li>
       <li>Indonesia: digital economy nearly US$99 bn, e-commerce US$71 bn, up more than 14% (The Jakarta Post, 14 Nov 2025): <a href="https://www.thejakartapost.com/business/2025/11/14/video-commerce-boom-to-push-ris-digital-economy-to-99b" target="_blank" rel="noopener">thejakartapost.com</a></li>
       <li>The Philippines overtook Vietnam again as the region's third-largest platform e-commerce market in 2025 (Momentum Works, via DealStreetAsia): <a href="https://www.dealstreetasia.com/stories/momentum-works-report-2025-479044" target="_blank" rel="noopener">dealstreetasia.com</a></li>
-      <li>Shopee, TikTok Shop and Lazada in the Philippines: combined US$22 bn in 2025; shares 55%, 29%, 16% (2024: 50%, 22%, 28%); TikTok Shop +53%, 35% in Q4; Lazada -34%; 399 million Shopee orders; average orders ₱316, ₱198, ₱416; category shares; cash on delivery outside Metro Manila; campaign calendar (Cube Asia, Apr 2026): <a href="https://cube.asia/e-commerce-in-philippines/" target="_blank" rel="noopener">cube.asia</a></li>
+      <li>Shopee, TikTok Shop and Lazada in the Philippines: combined US$22 bn in 2025; shares 55%, 29%, 16% (2024: 50%, 22%, 28%); TikTok Shop +53%, 35% in Q4; Lazada -34%; 399 million Shopee orders; category shares; cash on delivery outside Metro Manila; campaign calendar (Cube Asia, Apr 2026): <a href="https://cube.asia/e-commerce-in-philippines/" target="_blank" rel="noopener">cube.asia</a></li>
       <li>TikTok Shop Philippines active creators doubled year on year (Marketing-Interactive, 7 May 2026): <a href="https://www.marketing-interactive.com/discovery-led-commerce-gains-ground-as-tiktok-shop-philippines-doubles-active-creators" target="_blank" rel="noopener">marketing-interactive.com</a></li>
       <li>Same figure, from TikTok Shop's 2026 Creator Awards (Daily Tribune, 8 May 2026): <a href="https://tribune.net.ph/2026/05/08/tiktok-shop-fetes-top-creators-at-2026-awards" target="_blank" rel="noopener">tribune.net.ph</a></li>
       <li>Visayas and Mindanao, Jul 2025 to Jul 2026: orders +140%, creators +160%, LIVE GMV +130% (Marketing-Interactive): <a href="https://www.marketing-interactive.com/tiktok-shop-dti-and-converge-tap-cebu-entrepreneurs-ahead-of-mega-sale-season" target="_blank" rel="noopener">marketing-interactive.com</a></li>
@@ -598,7 +574,6 @@ by:`By Reka Amorra · 4 Dec 2026 · 11 min read`,
 btn_comment:`Comment on LinkedIn`,
 tldr1:`In 2025 Filipinos bought <b>US$24 billion</b> worth of goods online, more than Malaysia's US$20 billion. Indonesia is still far ahead at US$71 billion.`,
 tldr2:`Shopee leads with <b>55%</b> of sales on the big three apps. TikTok Shop is now second at <b>29%</b>, after passing Lazada.`,
-tldr3:`Baskets are small. The average TikTok Shop order there was <b>₱198</b> in 2025, about RM13, so each commission is small too.`,
 tldr4:`The platforms' own affiliate programmes in the Philippines are made for people who live there. For the rest of us I see four doors. The one I would try first is teaming up with a Filipino creator.`,
 tldr5:`From now on my tables get a third column: Malaysia, Indonesia and the Philippines. The Philippine column is researched, not lived, and I mark it that way.`,
 intro1:`For a year I have written about two countries. I am Indonesian and I live in Malaysia, so that part was easy. This month I looked at which neighbour to add next, and the numbers kept pointing to the Philippines.`,
@@ -607,7 +582,6 @@ intro3:`I have not lived or sold in the Philippines. So this first part is an in
 t1v:`US$24 bn`, t1l:`Philippine e-commerce sales in 2025. Malaysia: US$20 bn`,
 t2v:`2×`, t2l:`Active TikTok Shop creators in the Philippines, year on year (May 2026)`,
 t3v:`82%`, t3l:`Filipino internet users on TikTok. On Facebook: 95%`,
-t4v:`₱198`, t4l:`Average TikTok Shop order in the Philippines, 2025 (about RM13)`,
 tile_note:`Sources: e-Conomy SEA 2025, TikTok Shop Philippines, DataReportal and Cube Asia. Full list at the end.`,
 s1_h:`Why the Philippines, and why now`,
 s1_p1:`I looked at four neighbours: Vietnam, Thailand, Singapore and the Philippines. Vietnam and Thailand are big and growing fast, but I can't write or check Vietnamese or Thai, and a brief people can't read does not help them. Singapore reads English too, but it is a much smaller market.`,
@@ -691,12 +665,6 @@ tr_a2:`Door B. Start with one product and a written split.`,
 tr_a3:`Door A this month, and send Door C's email while you learn.`,
 tr_src:`My own rule of thumb, not from a source.`,
 s7_p3:`Why is B my pick? Because it is the only door where you bring something a Filipino affiliate can't easily get on their own. Research and brand contacts from two other markets are worth more than one more person copying the same viral video.`,
-s8_h:`Do the sums before you get excited`,
-s8_p1:`Small baskets mean small commissions. Here is a rough sum using the average order on each app. I use 10% commission only to keep the maths easy. It is my assumption, not a platform rate.`,
-sm_t:`How many sales for ₱5,000 a month (about RM320)?`,
-sm_h1:`App`, sm_h2:`Average order, 2025`, sm_h3:`At 10%`, sm_h4:`Sales needed`,
-sm_src:`Average orders: Cube Asia, all orders, not only affiliate orders. The 10% is my assumption. ₱1 ≈ RM0.065 (late November 2026).`,
-s8_p2:`About 250 TikTok Shop sales for roughly RM320. If you team up and split 50/50, you need twice that, yach. So in the Philippines I would look for higher-priced items in my niche, or accept that it is a volume game. My <a class="rlink" data-p="affiliate-marketing/commission-only-do-the-sums/" href="#">do the sums brief</a> has a fuller way to check a deal.`,
 s9_h:`My first 30 days`,
 s9_p1:`If I were starting tomorrow, I would not sell anything in the first two weeks. This is the order I would go in.`,
 w1_t:`Week 1: Watch`, w1_b:`Follow ten Filipino affiliates in your niche on TikTok and Facebook. Write down how they open a video, what time they post, and how they say the price.`,
@@ -717,7 +685,6 @@ u1:`Whether someone based in Malaysia or Indonesia can join Shopee or Lazada Phi
 u2:`Whether Filipino sellers in Shopee's Philippines to Malaysia programme give commission to Malaysian affiliates.`,
 u3:`TikTok Shop's exact follower minimum in the Philippines. Seller guides say 600 to 1,000. I did not find TikTok's own page for it.`,
 u4:`How Philippine commission is taxed for someone living in Malaysia or Indonesia. Ask LHDN, DJP or a tax adviser.`,
-u5:`Commission rates in the Philippines. The 10% in my sums is an assumption.`,
 u6:`The 2026 12.12 dates in the Philippines. TikTok Shop and the DTI ran a buyer safety push before 11.11 and 12.12, but I found no dates.`,
 nx_h:`Next in this series`,
 nx_p:`Part 2 will look at what Filipino affiliates actually post, and when. From my next brief on, the comparison tables have three columns: Malaysia, Indonesia and the Philippines.`,
@@ -738,7 +705,6 @@ by:`Oleh Reka Amorra · 4 Dis 2026 · 11 minit membaca`,
 btn_comment:`Komen di LinkedIn`,
 tldr1:`Pada 2025, rakyat Filipina membeli barangan bernilai <b>US$24 bilion</b> secara dalam talian, lebih tinggi daripada Malaysia (US$20 bilion). Indonesia masih jauh di hadapan dengan US$71 bilion.`,
 tldr2:`Shopee mendahului dengan <b>55%</b> jualan dalam tiga aplikasi utama. TikTok Shop kini di tempat kedua dengan <b>29%</b>, selepas memintas Lazada.`,
-tldr3:`Nilai troli kecil. Purata pesanan TikTok Shop di sana ialah <b>₱198</b> pada 2025, kira-kira RM13. Jadi setiap komisen juga kecil.`,
 tldr4:`Program affiliate rasmi platform di Filipina dibina untuk mereka yang tinggal di sana. Bagi kita yang lain, saya nampak empat pintu. Yang saya akan cuba dahulu ialah bekerjasama dengan pencipta kandungan Filipina.`,
 tldr5:`Mulai sekarang, jadual saya ada lajur ketiga: Malaysia, Indonesia dan Filipina. Lajur Filipina ialah hasil kajian, bukan pengalaman sendiri, dan saya tandakan begitu.`,
 intro1:`Sudah setahun saya menulis tentang dua negara. Saya orang Indonesia yang tinggal di Malaysia, jadi bahagian itu mudah. Bulan ini saya meninjau jiran mana yang patut ditambah, dan angka-angka terus menunjuk ke arah Filipina.`,
@@ -747,7 +713,6 @@ intro3:`Saya tidak pernah tinggal atau berjualan di Filipina. Jadi bahagian pert
 t1v:`US$24 bil`, t1l:`Jualan e-dagang Filipina pada 2025. Malaysia: US$20 bil`,
 t2v:`2×`, t2l:`Pencipta kandungan aktif TikTok Shop di Filipina, berbanding setahun lalu (Mei 2026)`,
 t3v:`82%`, t3l:`Pengguna internet Filipina yang memakai TikTok. Facebook: 95%`,
-t4v:`₱198`, t4l:`Purata pesanan TikTok Shop di Filipina, 2025 (kira-kira RM13)`,
 tile_note:`Sumber: e-Conomy SEA 2025, TikTok Shop Filipina, DataReportal dan Cube Asia. Senarai penuh di hujung.`,
 s1_h:`Mengapa Filipina, dan mengapa sekarang`,
 s1_p1:`Saya meneliti empat jiran: Vietnam, Thailand, Singapura dan Filipina. Vietnam dan Thailand besar dan berkembang pesat, tetapi saya tidak boleh menulis atau menyemak bahasa Vietnam atau Thai. Ringkasan yang tidak dapat dibaca tidak membantu sesiapa. Singapura juga membaca bahasa Inggeris, tetapi pasarannya jauh lebih kecil.`,
@@ -831,12 +796,6 @@ tr_a2:`Pintu B. Mulakan dengan satu produk dan pembahagian bertulis.`,
 tr_a3:`Pintu A bulan ini, dan hantar e-mel Pintu C sambil anda belajar.`,
 tr_src:`Panduan ringkas saya sendiri, bukan daripada sumber.`,
 s7_p3:`Mengapa B pilihan saya? Kerana itulah satu-satunya pintu di mana anda membawa sesuatu yang sukar diperoleh sendiri oleh affiliate Filipina. Kajian dan kenalan jenama dari dua pasaran lain lebih bernilai daripada seorang lagi yang meniru video tular yang sama.`,
-s8_h:`Kira dahulu sebelum teruja`,
-s8_p1:`Troli kecil bermakna komisen kecil. Ini kiraan kasar menggunakan purata pesanan bagi setiap aplikasi. Saya guna komisen 10% hanya supaya kiraannya mudah. Itu andaian saya, bukan kadar platform.`,
-sm_t:`Berapa jualan untuk ₱5,000 sebulan (kira-kira RM320)?`,
-sm_h1:`Aplikasi`, sm_h2:`Purata pesanan, 2025`, sm_h3:`Pada 10%`, sm_h4:`Jualan diperlukan`,
-sm_src:`Purata pesanan: Cube Asia, semua pesanan, bukan pesanan affiliate sahaja. 10% ialah andaian saya. ₱1 ≈ RM0.065 (akhir November 2026).`,
-s8_p2:`Kira-kira 250 jualan TikTok Shop untuk lebih kurang RM320. Jika anda bekerjasama dan berkongsi 50/50, anda perlukan dua kali ganda. Jadi di Filipina, saya akan mencari barangan yang lebih mahal dalam niche saya, atau menerima bahawa ini permainan jumlah. <a class="rlink" data-p="affiliate-marketing/commission-only-do-the-sums/" href="#">Ringkasan kira dahulu</a> saya ada cara yang lebih lengkap untuk menyemak sesuatu tawaran.`,
 s9_h:`30 hari pertama saya`,
 s9_p1:`Jika saya bermula esok, saya tidak akan menjual apa-apa dalam dua minggu pertama. Inilah urutan yang akan saya ikut.`,
 w1_t:`Minggu 1: Perhati`, w1_b:`Ikuti sepuluh affiliate Filipina dalam niche anda di TikTok dan Facebook. Catat cara mereka membuka video, waktu mereka memuat naik, dan cara mereka menyebut harga.`,
@@ -857,7 +816,6 @@ u1:`Sama ada orang yang berpangkalan di Malaysia atau Indonesia boleh menyertai 
 u2:`Sama ada penjual Filipina dalam program Shopee Filipina ke Malaysia memberikan komisen kepada affiliate Malaysia.`,
 u3:`Syarat minimum pengikut TikTok Shop yang tepat di Filipina. Panduan penjual menyebut 600 hingga 1,000. Saya tidak menemui halaman rasmi TikTok tentangnya.`,
 u4:`Bagaimana komisen dari Filipina dicukai bagi orang yang tinggal di Malaysia atau Indonesia. Tanya LHDN, DJP atau perunding cukai.`,
-u5:`Kadar komisen di Filipina. Angka 10% dalam kiraan saya ialah andaian.`,
 u6:`Tarikh 12.12 tahun 2026 di Filipina. TikTok Shop dan DTI menjalankan kempen keselamatan pembeli sebelum 11.11 dan 12.12, tetapi saya tidak menemui tarikhnya.`,
 nx_h:`Seterusnya dalam siri ini`,
 nx_p:`Bahagian 2 akan melihat apa yang sebenarnya dimuat naik oleh affiliate Filipina, dan bila. Mulai ringkasan saya yang seterusnya, jadual perbandingan ada tiga lajur: Malaysia, Indonesia dan Filipina.`,
@@ -878,7 +836,6 @@ by:`Oleh Reka Amorra · 4 Des 2026 · 11 menit baca`,
 btn_comment:`Komentar di LinkedIn`,
 tldr1:`Di 2025 orang Filipina belanja online senilai <b>US$24 miliar</b>, lebih besar dari Malaysia (US$20 miliar). Indonesia masih jauh di depan dengan US$71 miliar.`,
 tldr2:`Shopee memimpin dengan <b>55%</b> penjualan di tiga aplikasi besar. TikTok Shop sekarang di posisi kedua dengan <b>29%</b>, setelah menyalip Lazada.`,
-tldr3:`Keranjangnya kecil. Rata-rata pesanan TikTok Shop di sana <b>₱198</b> di 2025, sekitar RM13. Jadi komisi per penjualan juga kecil.`,
 tldr4:`Program affiliate resmi platform di Filipina dibuat untuk orang yang tinggal di sana. Untuk kita yang lain, saya lihat ada empat pintu. Yang mau saya coba duluan adalah kerja sama dengan kreator Filipina.`,
 tldr5:`Mulai sekarang tabel saya punya kolom ketiga: Malaysia, Indonesia, dan Filipina. Kolom Filipina itu hasil riset, bukan pengalaman langsung, dan saya tandai begitu.`,
 intro1:`Sudah setahun saya menulis tentang dua negara. Saya orang Indonesia yang tinggal di Malaysia, jadi bagian itu gampang. Bulan ini saya mencari tetangga mana yang cocok ditambahkan, dan angka-angkanya terus menunjuk ke Filipina.`,
@@ -887,7 +844,6 @@ intro3:`Saya belum pernah tinggal atau jualan di Filipina. Jadi bagian pertama i
 t1v:`US$24 M`, t1l:`Penjualan e-commerce Filipina di 2025. Malaysia: US$20 miliar`,
 t2v:`2×`, t2l:`Kreator aktif TikTok Shop di Filipina, dibanding setahun lalu (Mei 2026)`,
 t3v:`82%`, t3l:`Pengguna internet Filipina yang pakai TikTok. Facebook: 95%`,
-t4v:`₱198`, t4l:`Rata-rata pesanan TikTok Shop di Filipina, 2025 (sekitar RM13)`,
 tile_note:`Sumber: e-Conomy SEA 2025, TikTok Shop Filipina, DataReportal, dan Cube Asia. Daftar lengkap di akhir.`,
 s1_h:`Kenapa Filipina, dan kenapa sekarang`,
 s1_p1:`Saya melihat empat tetangga: Vietnam, Thailand, Singapura, dan Filipina. Vietnam dan Thailand besar dan tumbuh cepat, tapi saya tidak bisa menulis atau mengecek bahasa Vietnam atau Thai. Ringkasan yang tidak bisa dibaca tidak membantu siapa-siapa. Singapura juga baca bahasa Inggris, tapi pasarnya jauh lebih kecil.`,
@@ -971,12 +927,6 @@ tr_a2:`Pintu B. Mulai dengan satu produk dan pembagian tertulis.`,
 tr_a3:`Pintu A bulan ini, dan kirim email Pintu C sambil belajar.`,
 tr_src:`Patokan sederhana saya sendiri, bukan dari sumber.`,
 s7_p3:`Kenapa B pilihan saya? Karena cuma di pintu itu kamu membawa sesuatu yang sulit didapat sendiri oleh affiliate Filipina. Riset dan kontak brand dari dua pasar lain lebih berharga daripada satu orang lagi yang meniru video viral yang sama.`,
-s8_h:`Hitung dulu sebelum semangat`,
-s8_p1:`Keranjang kecil berarti komisi kecil. Ini hitungan kasar pakai rata-rata pesanan di tiap aplikasi. Saya pakai komisi 10% supaya hitungannya gampang. Itu asumsi saya, bukan tarif platform.`,
-sm_t:`Berapa penjualan untuk ₱5.000 sebulan (sekitar RM320)?`,
-sm_h1:`Aplikasi`, sm_h2:`Rata-rata pesanan, 2025`, sm_h3:`Di 10%`, sm_h4:`Penjualan yang dibutuhkan`,
-sm_src:`Rata-rata pesanan: Cube Asia, semua pesanan, bukan hanya pesanan affiliate. 10% adalah asumsi saya. ₱1 ≈ RM0,065 (akhir November 2026).`,
-s8_p2:`Sekitar 250 penjualan TikTok Shop untuk kira-kira RM320. Kalau kerja sama dan bagi 50/50, butuh dua kali lipat, yach. Jadi di Filipina saya akan cari barang yang lebih mahal di niche saya, atau terima saja bahwa ini permainan volume. <a class="rlink" data-p="affiliate-marketing/commission-only-do-the-sums/" href="#">Ringkasan hitung dulu</a> saya punya cara yang lebih lengkap untuk mengecek tawaran.`,
 s9_h:`30 hari pertama saya`,
 s9_p1:`Kalau saya mulai besok, saya tidak akan jualan apa-apa di dua minggu pertama. Ini urutan yang akan saya ikuti.`,
 w1_t:`Minggu 1: Amati`, w1_b:`Follow sepuluh affiliate Filipina di niche-mu di TikTok dan Facebook. Catat cara mereka membuka video, jam berapa mereka posting, dan cara mereka menyebut harga.`,
@@ -997,7 +947,6 @@ u1:`Apakah orang yang tinggal di Malaysia atau Indonesia boleh ikut kampanye Sho
 u2:`Apakah seller Filipina di program Shopee Filipina ke Malaysia memberi komisi untuk affiliate Malaysia.`,
 u3:`Batas minimal followers TikTok Shop yang pasti di Filipina. Panduan seller menyebut 600 sampai 1.000. Saya tidak menemukan halaman resmi TikTok soal ini.`,
 u4:`Bagaimana komisi dari Filipina dikenai pajak untuk orang yang tinggal di Malaysia atau Indonesia. Tanya LHDN, DJP, atau konsultan pajak.`,
-u5:`Tarif komisi di Filipina. Angka 10% di hitungan saya adalah asumsi.`,
 u6:`Tanggal 12.12 tahun 2026 di Filipina. TikTok Shop dan DTI menjalankan kampanye keamanan pembeli sebelum 11.11 dan 12.12, tapi saya tidak menemukan tanggalnya.`,
 nx_h:`Berikutnya di seri ini`,
 nx_p:`Bagian 2 akan melihat apa yang benar-benar diposting affiliate Filipina, dan kapan. Mulai ringkasan saya berikutnya, tabel perbandingan punya tiga kolom: Malaysia, Indonesia, dan Filipina.`,
@@ -1018,7 +967,6 @@ by:`Ni Reka Amorra · 4 Dis 2026 · 11 minutong basa`,
 btn_comment:`Mag-comment sa LinkedIn`,
 tldr1:`Noong 2025, umabot sa <b>US$24 bilyon</b> ang binili ng mga Pilipino online, mas malaki kaysa sa US$20 bilyon ng Malaysia. Malayo pa rin ang lamang ng Indonesia sa US$71 bilyon.`,
 tldr2:`Nangunguna ang Shopee na may <b>55%</b> ng benta sa tatlong malalaking app. Pangalawa na ngayon ang TikTok Shop na may <b>29%</b>, matapos lampasan ang Lazada.`,
-tldr3:`Maliit ang laman ng bawat basket. Ang karaniwang order sa TikTok Shop doon ay <b>₱198</b> noong 2025, mga RM13, kaya maliit din ang bawat komisyon.`,
 tldr4:`Ang mga opisyal na affiliate program ng mga platform sa Pilipinas ay para sa mga nakatira roon. Para sa iba sa atin, apat na pinto ang nakikita ko. Ang una kong susubukan ay ang makipagtulungan sa isang Filipino creator.`,
 tldr5:`Mula ngayon, may ikatlong column na ang aking mga table: Malaysia, Indonesia at Pilipinas. Ang column ng Pilipinas ay batay sa research, hindi sa sarili kong karanasan, at minamarkahan ko ito nang ganoon.`,
 intro1:`Isang taon na akong nagsusulat tungkol sa dalawang bansa. Indonesian ako at nakatira sa Malaysia, kaya madali ang bahaging iyon. Ngayong buwan, tiningnan ko kung aling kapitbahay ang susunod kong idadagdag, at paulit-ulit na itinuro ng mga numero ang Pilipinas.`,
@@ -1027,7 +975,6 @@ intro3:`Hindi pa ako nakatira o nagbebenta sa Pilipinas. Kaya pagpapakilala ang 
 t1v:`US$24B`, t1l:`Benta ng e-commerce sa Pilipinas noong 2025. Malaysia: US$20B`,
 t2v:`2×`, t2l:`Mga aktibong creator ng TikTok Shop sa Pilipinas, kumpara noong isang taon (Mayo 2026)`,
 t3v:`82%`, t3l:`Mga Pilipinong internet user na nasa TikTok. Sa Facebook: 95%`,
-t4v:`₱198`, t4l:`Karaniwang order sa TikTok Shop sa Pilipinas, 2025 (mga RM13)`,
 tile_note:`Mga source: e-Conomy SEA 2025, TikTok Shop Philippines, DataReportal at Cube Asia. Buong listahan sa dulo.`,
 s1_h:`Bakit Pilipinas, at bakit ngayon`,
 s1_p1:`Tiningnan ko ang apat na kapitbahay: Vietnam, Thailand, Singapore at Pilipinas. Malaki at mabilis lumago ang Vietnam at Thailand, pero hindi ako marunong magsulat o mag-check ng Vietnamese o Thai, at walang maitutulong ang brief na hindi mababasa ng tao. Nagbabasa rin ng English sa Singapore, pero mas maliit ang merkado nito.`,
@@ -1111,12 +1058,6 @@ tr_a2:`Pinto B. Magsimula sa isang produkto at nakasulat na hatian.`,
 tr_a3:`Pinto A ngayong buwan, at ipadala ang email ng Pinto C habang nag-aaral.`,
 tr_src:`Sarili kong panuntunan, hindi galing sa source.`,
 s7_p3:`Bakit B ang pinili ko? Dahil ito lang ang pinto kung saan may dala kang mahirap makuha ng isang Filipino affiliate nang mag-isa. Mas mahalaga ang research at mga kontak sa brand mula sa dalawang ibang merkado kaysa sa isa pang taong gumagaya sa parehong viral na video.`,
-s8_h:`Magkuwenta muna bago ma-excite`,
-s8_p1:`Maliit na basket, maliit na komisyon. Narito ang magaspang na kuwenta gamit ang karaniwang order sa bawat app. Gumamit ako ng 10% na komisyon para lang madaling kuwentahin. Palagay ko lang iyon, hindi rate ng platform.`,
-sm_t:`Ilang benta para sa ₱5,000 bawat buwan (mga RM320)?`,
-sm_h1:`App`, sm_h2:`Karaniwang order, 2025`, sm_h3:`Sa 10%`, sm_h4:`Kailangang benta`,
-sm_src:`Karaniwang order: Cube Asia, lahat ng order, hindi lang affiliate order. Palagay ko ang 10%. ₱1 ≈ RM0.065 (huling bahagi ng Nobyembre 2026).`,
-s8_p2:`Mga 250 benta sa TikTok Shop para sa humigit-kumulang RM320. Kung makikipagtulungan ka at maghahati nang 50/50, doble ang kailangan. Kaya sa Pilipinas, maghahanap ako ng mas mahal na produkto sa niche ko, o tatanggapin kong laro ito ng dami. May mas buong paraan ng pag-check ng deal sa aking <a class="rlink" data-p="affiliate-marketing/commission-only-do-the-sums/" href="#">brief na magkuwenta muna</a>.`,
 s9_h:`Ang una kong 30 araw`,
 s9_p1:`Kung magsisimula ako bukas, wala akong ibebenta sa unang dalawang linggo. Ganito ang pagkakasunod-sunod na susundin ko.`,
 w1_t:`Linggo 1: Manood`, w1_b:`I-follow ang sampung Filipino affiliate sa niche mo sa TikTok at Facebook. Isulat kung paano nila sinisimulan ang video, anong oras sila nagpo-post, at paano nila sinasabi ang presyo.`,
@@ -1137,7 +1078,6 @@ u1:`Kung puwedeng sumali sa mga campaign ng Shopee o Lazada Philippines sa pamam
 u2:`Kung nagbibigay ng komisyon sa mga affiliate sa Malaysia ang mga Filipino seller sa programa ng Shopee mula Pilipinas papuntang Malaysia.`,
 u3:`Ang eksaktong minimum na bilang ng follower ng TikTok Shop sa Pilipinas. Sabi ng mga gabay ng seller, 600 hanggang 1,000. Wala akong nakitang opisyal na page ng TikTok tungkol dito.`,
 u4:`Paano binubuwisan ang komisyon mula Pilipinas para sa nakatira sa Malaysia o Indonesia. Magtanong sa LHDN, DJP o sa isang tax adviser.`,
-u5:`Mga rate ng komisyon sa Pilipinas. Palagay lang ang 10% sa kuwenta ko.`,
 u6:`Ang mga petsa ng 12.12 sa Pilipinas para sa 2026. Nagsagawa ang TikTok Shop at ang DTI ng kampanya para sa kaligtasan ng mamimili bago ang 11.11 at 12.12, pero wala akong nakitang petsa.`,
 nx_h:`Susunod sa seryeng ito`,
 nx_p:`Titingnan ng Bahagi 2 kung ano talaga ang ipinopost ng mga Filipino affiliate, at kailan. Mula sa susunod kong brief, may tatlong column na ang mga comparison table: Malaysia, Indonesia at Pilipinas.`,
@@ -1158,7 +1098,6 @@ by:`作者 Reka Amorra · 2026年12月4日 · 阅读约11分钟`,
 btn_comment:`在LinkedIn留言`,
 tldr1:`2025年，菲律宾人网购了价值<b>240亿美元</b>的商品，超过马来西亚的200亿美元。印尼仍遥遥领先，为710亿美元。`,
 tldr2:`在三大App的销售中，Shopee以<b>55%</b>领先。TikTok Shop超过Lazada，以<b>29%</b>排第二。`,
-tldr3:`客单价很低。2025年当地TikTok Shop平均每单只有<b>₱198</b>，约合13令吉，所以每笔佣金也很少。`,
 tldr4:`平台在菲律宾的官方联盟计划是给当地居民的。对其他人来说，我看到四扇门。我会先试的，是和菲律宾创作者合作。`,
 tldr5:`从现在起，我的表格多了第三列：马来西亚、印尼和菲律宾。菲律宾这一列来自研究，不是亲身经历，我会这样标注。`,
 intro1:`我写两个国家已经一年了。我是印尼人，住在马来西亚，所以这两个国家很自然。这个月我在看下一个该加哪个邻国，数据一次又一次指向菲律宾。`,
@@ -1167,7 +1106,6 @@ intro3:`我没有在菲律宾生活过，也没有在那里卖过东西。所以
 t1v:`240亿美元`, t1l:`2025年菲律宾电商销售额。马来西亚：200亿美元`,
 t2v:`2倍`, t2l:`菲律宾TikTok Shop活跃创作者，与一年前相比（2026年5月）`,
 t3v:`82%`, t3l:`使用TikTok的菲律宾网民。Facebook：95%`,
-t4v:`₱198`, t4l:`2025年菲律宾TikTok Shop平均每单金额（约13令吉）`,
 tile_note:`来源：e-Conomy SEA 2025、TikTok Shop菲律宾、DataReportal和Cube Asia。完整列表见文末。`,
 s1_h:`为什么是菲律宾，为什么是现在`,
 s1_p1:`我比较了四个邻国：越南、泰国、新加坡和菲律宾。越南和泰国市场大、增长快，但我不会写也没法核对越南语或泰语，读不懂的简报帮不了人。新加坡也读英语，但市场小得多。`,
@@ -1251,12 +1189,6 @@ tr_a2:`B门。从一个商品开始，分成写清楚。`,
 tr_a3:`这个月走A门，同时一边学习，一边发C门那封邮件。`,
 tr_src:`我自己的简单判断法，不是来自资料来源。`,
 s7_p3:`为什么我选B？因为只有这扇门，你带去的是菲律宾联盟营销者自己不容易拿到的东西。来自另外两个市场的调研和品牌人脉，比多一个人模仿同一支爆款视频更有价值。`,
-s8_h:`兴奋之前，先算一算`,
-s8_p1:`客单价低，佣金就低。下面用各App的平均订单金额粗算一下。我用10%的佣金只是为了好算，这是我的假设，不是平台费率。`,
-sm_t:`每月赚₱5,000（约320令吉）需要卖几单？`,
-sm_h1:`App`, sm_h2:`2025年平均每单`, sm_h3:`按10%`, sm_h4:`需要的单数`,
-sm_src:`平均订单金额：Cube Asia，指全部订单，不只是联盟订单。10%是我的假设。₱1 ≈ 0.065令吉（2026年11月下旬）。`,
-s8_p2:`TikTok Shop大约要卖250单，才赚到约320令吉。如果和别人合作、五五分成，就要卖两倍。所以在菲律宾，我会在自己的领域里找价格高一点的商品，或者接受这是一个靠量取胜的生意。我的<a class="rlink" data-p="affiliate-marketing/commission-only-do-the-sums/" href="#">先算一算简报</a>里有更完整的方法来检查合作条件。`,
 s9_h:`我的头30天`,
 s9_p1:`如果我明天开始，头两周我什么都不卖。我会按这个顺序来。`,
 w1_t:`第1周：观察`, w1_b:`在TikTok和Facebook上关注十位你所在领域的菲律宾联盟营销者。记下他们怎么开场、几点发帖、怎么报价格。`,
@@ -1277,7 +1209,6 @@ u1:`住在马来西亚或印尼的人，能否通过Involve Asia或其他联盟�
 u2:`参加Shopee菲律宾到马来西亚计划的菲律宾卖家，是否给马来西亚联盟营销者佣金。`,
 u3:`TikTok Shop在菲律宾确切的粉丝门槛。卖家指南说是600到1,000，我没找到TikTok官方页面。`,
 u4:`住在马来西亚或印尼的人，来自菲律宾的佣金怎么纳税。请咨询LHDN、DJP或税务顾问。`,
-u5:`菲律宾的佣金比例。我计算中的10%是假设。`,
 u6:`2026年菲律宾12.12的日期。TikTok Shop和DTI在11.11和12.12之前做了买家安全宣传，但我没找到日期。`,
 nx_h:`本系列下一篇`,
 nx_p:`第2篇会看菲律宾联盟营销者实际发什么、什么时候发。从我下一篇简报开始，比较表都有三列：马来西亚、印尼和菲律宾。`,
