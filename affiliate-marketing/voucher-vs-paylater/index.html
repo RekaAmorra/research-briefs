@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12.12 voucher plus paylater: how much of the discount do you actually keep?</title>
+<meta name="description" content="One RM200 basket, Shopee Malaysia's published SPayLater fees, and this month's new BNPL rules. Malaysia, Indonesia and the Philippines side by side, plus how I now write instalment prices in my posts.">
+<meta name="author" content="Reka Amorra">
+<meta property="og:title" content="12.12 voucher plus paylater: how much of the discount do you actually keep?">
+<meta property="og:description" content="A RM200 basket with a RM20 voucher: RM180 paid now, RM196.20 over 6 months, RM212.40 over 12. Plus Malaysia's first BNPL licences and the rules in Indonesia and the Philippines.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://rekaamorra.github.io/research-briefs/affiliate-marketing/voucher-vs-paylater/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#13263a; --muted:#5b6b7b; --line:#e6ebf1; --blue:#0b5cad;
+  --mint:#e8f6ef; --mint-b:#bfe5d1;
+  --sky:#eaf3ff; --sky-b:#c5dcf8;
+  --lav:#f1ecff; --lav-b:#d8cdf7;
+  --peach:#fff0e8; --peach-b:#f6d3c0;
+  --rose:#fdeaea; --rose-b:#f3c4c4;
+  --green:#e4f4ea; --green-b:#b7dfc6;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font-family:Inter,-apple-system,"Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei",Roboto,Arial,sans-serif;font-size:17px;line-height:1.65}
+a{color:var(--blue)}
+.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.top-in{max-width:760px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{font-weight:800;font-size:15px;letter-spacing:.2px}
+.langs{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.langs button{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--ink);padding:5px 11px;border-radius:999px;cursor:pointer}
+.langs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{max-width:760px;margin:0 auto;padding:28px 16px 56px}
+.kicker{display:inline-block;background:var(--lav);color:#4a3a8a;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+h1{font-size:clamp(28px,6.4vw,42px);line-height:1.15;font-weight:800;margin:14px 0 10px}
+.sub{color:var(--muted);font-size:18px;margin:0 0 14px}
+.by{font-size:14px;color:var(--muted);padding-bottom:16px;border-bottom:3px solid var(--ink);margin-bottom:18px}
+.btn{display:inline-block;font:inherit;font-size:14px;font-weight:700;text-decoration:none;color:#fff;background:var(--blue);padding:10px 18px;border-radius:999px}
+.btn:hover{opacity:.92}
+.btnrow{margin:6px 0 22px}
+.box{border-radius:18px;padding:18px 20px;margin:18px 0}
+.tldr{background:var(--mint);border:1px solid var(--mint-b)}
+.tldr h2{margin:0 0 8px;font-size:15px;letter-spacing:.8px;text-transform:uppercase;color:#14633f}
+.tldr ul{margin:0;padding-left:20px}
+.tldr li{margin:7px 0}
+h2.sec{font-size:24px;line-height:1.25;margin:40px 0 10px;display:flex;align-items:center;gap:12px}
+h3.subh{font-size:18px;margin:22px 0 6px}
+.num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-size:15px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+p{margin:10px 0}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 6px}
+@media(max-width:640px){.tiles{grid-template-columns:1fr 1fr}}
+.tile{border-radius:16px;padding:12px 12px;border:1px solid}
+.tile b{display:block;font-size:22px;line-height:1.2;font-weight:800}
+.tile span{display:block;font-size:13px;line-height:1.35;color:var(--muted);margin-top:4px}
+.t1{background:var(--sky);border-color:var(--sky-b)}
+.t2{background:var(--lav);border-color:var(--lav-b)}
+.t3{background:var(--mint);border-color:var(--mint-b)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+.card{border-radius:18px;padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:16px;letter-spacing:.4px;text-transform:uppercase}
+.card ul{margin:0;padding-left:18px}
+.card li{margin:9px 0;font-size:16px}
+.my{background:var(--sky);border:1px solid var(--sky-b)}
+.my h3{color:#0b4a8f}
+.idn{background:var(--lav);border:1px solid var(--lav-b)}
+.idn h3{color:#4a3a8a}
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
+@media(max-width:640px){.doors{grid-template-columns:1fr}}
+.door{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 12px;text-align:center}
+.door h4{margin:0 0 10px;font-size:14px;letter-spacing:.6px;text-transform:uppercase}
+.dpair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dbox{border-radius:12px;padding:9px 8px;font-size:14px;font-weight:600;line-height:1.35;border:1px solid}
+.dbox small{display:block;font-weight:500;color:var(--muted);font-size:12.5px;margin-top:2px}
+.d-tt{background:var(--sky);border-color:var(--sky-b)}
+.d-new{background:var(--peach);border-color:var(--peach-b)}
+.d-tok{background:var(--green);border-color:var(--green-b)}
+.dend{display:inline-block;margin-top:2px;background:var(--lav);border:1px solid var(--lav-b);border-radius:12px;padding:9px 14px;font-weight:700;font-size:14px}
+.arr{font-size:20px;line-height:1.2;color:var(--muted);margin:4px 0}
+.flow{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 14px;margin:14px 0;text-align:center}
+.fbox{display:inline-block;min-width:60%;max-width:100%;background:var(--sky);border:1px solid var(--sky-b);border-radius:14px;padding:10px 14px;font-weight:600}
+.fbox.hi{background:var(--lav);border-color:var(--lav-b)}
+.branches{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.branches{grid-template-columns:1fr}}
+.br{border-radius:14px;padding:10px 10px;font-size:15px;font-weight:600;border:1px solid}
+.br .out{display:block;margin-top:8px;padding-top:8px;border-top:1px dashed currentColor;font-weight:700}
+.br.keep{background:var(--green);border-color:var(--green-b);color:#14633f}
+.br.unk{background:var(--peach);border-color:var(--peach-b);color:#8a4a14}
+.note{font-size:14px;color:var(--muted)}
+.wit{font-style:italic;color:var(--muted);margin:14px 0}
+.calm{background:var(--green);border:1px solid var(--green-b)}
+.calm ul{margin:0;padding-left:20px}
+.calm li{margin:9px 0}
+.ownline{font-weight:600;margin:14px 0 4px}
+.steps{display:grid;gap:12px;margin:12px 0}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.badge{flex:none;width:34px;height:34px;border-radius:50%;background:var(--lav);color:#4a3a8a;font-weight:800;display:flex;align-items:center;justify-content:center;border:1px solid var(--lav-b)}
+.step h3{margin:0 0 3px;font-size:17px}
+.step p{margin:4px 0 0;font-size:16px}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:2px 9px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.tag.src{background:var(--sky);color:#0b4a8f;border:1px solid var(--sky-b)}
+.tag.own{background:var(--rose);color:#8a2b2b;border:1px solid var(--rose-b)}
+.save{background:var(--peach);border:1px solid var(--peach-b)}
+.save h2{margin:0 0 8px;font-size:20px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:10px 0;cursor:pointer}
+.chk input{margin-top:5px;width:19px;height:19px;flex:none;accent-color:#2f7d57}
+.unc{background:#f6f8fa;border:1px solid var(--line)}
+.unc ul{margin:0;padding-left:20px}
+.unc li{margin:8px 0;font-size:16px}
+.recap{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+@media(max-width:640px){.recap{grid-template-columns:1fr}}
+.rgroup{border-radius:18px;padding:14px 16px;border:1px solid}
+.rgroup h3{margin:0 0 6px;font-size:14px;letter-spacing:.5px;text-transform:uppercase}
+.rgroup ul{list-style:none;margin:0;padding:0}
+.rgroup li{margin:10px 0;font-size:15px;line-height:1.45}
+.rgroup a{font-weight:700;text-decoration:none}
+.rgroup a:hover{text-decoration:underline}
+.rgroup span{display:block;color:var(--muted);font-size:14px}
+.g1{background:var(--rose);border-color:var(--rose-b)} .g1 h3{color:#8a2b2b}
+.g2{background:var(--mint);border-color:var(--mint-b)} .g2 h3{color:#14633f}
+.g3{background:var(--sky);border-color:var(--sky-b)} .g3 h3{color:#0b4a8f}
+.g4{background:var(--lav);border-color:var(--lav-b)} .g4 h3{color:#4a3a8a}
+.g5{background:#f6f8fa;border-color:var(--line);grid-column:1/-1} .g5 h3{color:var(--muted)}
+.g5 ul{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
+@media(max-width:640px){.g5 ul{grid-template-columns:1fr}}
+details{margin:22px 0;border:1px solid var(--line);border-radius:14px;padding:10px 16px}
+summary{cursor:pointer;font-weight:700}
+details ul{padding-left:18px;font-size:14px}
+details li{margin:6px 0;word-break:break-word}
+.bio{display:flex;gap:12px;align-items:center;margin:26px 0 8px}
+.av{flex:none;width:44px;height:44px;border-radius:50%;background:var(--lav);color:#4a3a8a;font-weight:800;display:flex;align-items:center;justify-content:center}
+.disc{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:20px}
+.disc p{margin:6px 0}
+footer{font-size:13px;color:var(--muted);margin-top:8px}
+.tl{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px 10px;margin:14px 0}
+.tlg{font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin:12px 0 4px}
+.tlr{display:grid;grid-template-columns:160px 1fr;gap:10px;align-items:center;margin:7px 0}
+@media(max-width:560px){.tlr{grid-template-columns:1fr;gap:2px;margin:9px 0}}
+.tll{font-size:14px;font-weight:600;line-height:1.3}
+.trk{position:relative;height:24px;background:#f6f8fa;border-radius:8px}
+.bar{position:absolute;top:3px;bottom:3px;border-radius:6px;font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+.bar.m{background:var(--sky-b);color:#0b4a8f}
+.bar.i{background:var(--lav-b);color:#4a3a8a}
+.bar.h{background:var(--green-b);color:#14633f}
+.bar.h26{background:#fff;border:2px dashed #2f7d57;color:#14633f;top:2px;bottom:2px}
+.d12{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink);left:80.43%;opacity:.55;z-index:0}
+.bar{z-index:1}
+.axis{position:relative;height:18px;font-size:11.5px;color:var(--muted)}
+.axis span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.axis span.first{transform:none}
+.axis span.last{transform:translateX(-100%)}
+.axis span.k{font-weight:700;color:var(--ink)}
+.plan{display:grid;gap:12px;margin:12px 0}
+.pstep{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.pstep.peak{background:var(--peach);border-color:var(--peach-b)}
+.dbadge{flex:none;width:84px;padding:7px 6px;border-radius:12px;background:var(--lav);border:1px solid var(--lav-b);color:#4a3a8a;font-weight:800;font-size:13px;text-align:center;line-height:1.25}
+.pstep.peak .dbadge{background:#fff;border-color:var(--peach-b);color:#8a4a14}
+.pstep h3{margin:0 0 3px;font-size:17px}
+.pstep p{margin:4px 0 0;font-size:16px}
+.learn{background:var(--sky);border:1px solid var(--sky-b)}
+.learn ul{margin:0;padding-left:20px}
+.learn li{margin:9px 0}
+.upd{font-size:14px;color:#14633f;background:var(--green);border:1px solid var(--green-b);border-radius:12px;padding:8px 12px;margin:10px 0}
+.lead{font-size:18px}
+.fig{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin:16px 0}
+.fig h4{margin:0 0 4px;font-size:15px;line-height:1.35}
+.fig .fsub{font-size:13px;color:var(--muted);margin:0 0 10px}
+.csrc{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.45}
+.crow{display:grid;grid-template-columns:112px 1fr;gap:10px;align-items:center;margin:10px 0}
+@media(max-width:480px){.crow{grid-template-columns:92px 1fr}}
+.clab{font-size:14px;font-weight:600;line-height:1.3}
+.ctrk{background:#f6f8fa;border-radius:8px;height:32px}
+.cbar{height:100%;border-radius:8px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;font-weight:800;font-size:15px;background:#d9dee5;color:var(--ink)}
+.cbar.hi{background:var(--blue);color:#fff}
+.tn{display:grid;grid-template-columns:1fr 34px 1.2fr;gap:8px;align-items:stretch}
+@media(max-width:600px){.tn{grid-template-columns:1fr}.tn .tarr{transform:rotate(90deg);height:30px}}
+.tcard{border-radius:16px;padding:12px;border:1px solid}
+.tcard h5{margin:0 0 6px;font-size:13px;letter-spacing:.6px;text-transform:uppercase}
+.tcard.old{background:#f6f8fa;border-color:var(--line)} .tcard.old h5{color:var(--muted)}
+.tcard.new{background:var(--mint);border-color:var(--mint-b)} .tcard.new h5{color:#14633f}
+.it{background:#fff;border-radius:12px;padding:8px 10px;margin:7px 0;font-size:15px;line-height:1.4;border:1px solid var(--line)}
+.it small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.tarr{display:flex;align-items:center;justify-content:center;font-size:24px;color:var(--muted)}
+.lrow{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:8px;margin:8px 0}
+.lh{font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--muted);padding:0 4px}
+.lstage{font-weight:700;font-size:14px;line-height:1.3;padding:10px;border-radius:12px;background:#f6f8fa;display:flex;align-items:center}
+.lcn,.lsea{border-radius:12px;padding:8px 10px;border:1px solid}
+.lcn{background:var(--peach);border-color:var(--peach-b)}
+.lsea{background:var(--sky);border-color:var(--sky-b)}
+.lsea.est{background:#fff;border:2px dashed #7aa7d9}
+.lcn b,.lsea b{display:block;font-size:16px}
+.lcn small,.lsea small{display:block;font-size:12.5px;color:var(--muted);line-height:1.3;margin-top:2px}
+@media(max-width:520px){.lrow{grid-template-columns:1fr 1fr}.lstage{grid-column:1/-1}.lhs{display:none}}
+.vsr{margin:4px 0 16px}
+.vsr h5{margin:0 0 6px;font-size:14px}
+.vbar{display:grid;grid-template-columns:96px 1fr;gap:8px;align-items:center;margin:6px 0}
+.vbar .lab{font-size:13px;font-weight:700}
+.vtrk{background:#f6f8fa;border-radius:8px;height:28px}
+.vfill{height:100%;min-width:70px;border-radius:8px;display:flex;align-items:center;padding-left:9px;font-size:13.5px;font-weight:800;white-space:nowrap}
+.vfill.id{background:var(--lav-b);color:#4a3a8a}
+.vfill.my{background:var(--sky-b);color:#0b4a8f}
+.vx{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}
+@media(max-width:560px){.vx{grid-template-columns:1fr}}
+.vxc{border-radius:14px;padding:10px 12px;font-size:15px;line-height:1.45;border:1px solid}
+.vxc b.h{display:block;font-size:12px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:3px}
+.vxc.idx{background:var(--lav);border-color:var(--lav-b)} .vxc.idx b.h{color:#4a3a8a}
+.vxc.myx{background:var(--sky);border-color:var(--sky-b)} .vxc.myx b.h{color:#0b4a8f}
+.flow3{display:grid;grid-template-columns:1fr 26px 1fr 26px 1fr;gap:6px;align-items:stretch}
+@media(max-width:600px){.flow3{grid-template-columns:1fr}.flow3 .farr{transform:rotate(90deg);height:26px}}
+.fstep{border-radius:16px;padding:12px;border:1px solid;text-align:center}
+.fstep b{display:block;font-size:16px;line-height:1.3}
+.fstep small{display:block;color:var(--muted);font-size:13px;margin-top:4px;line-height:1.35}
+.f1{background:var(--sky);border-color:var(--sky-b)} .f2{background:var(--peach);border-color:var(--peach-b)} .f3{background:var(--mint);border-color:var(--mint-b)}
+.farr{display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--muted)}
+.tree{text-align:center}
+.q{display:inline-block;max-width:100%;background:var(--lav);border:1px solid var(--lav-b);border-radius:14px;padding:10px 14px;font-weight:700;color:#3b2f73;line-height:1.4}
+.tdown{font-size:20px;color:var(--muted);line-height:1.3}
+.tbr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px;text-align:left;align-items:start}
+@media(max-width:520px){.tbr{grid-template-columns:1fr}}
+.tb{border-radius:14px;padding:10px 12px;font-size:15px;line-height:1.45;border:1px solid}
+.tb .lbl{display:block;font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;margin-bottom:4px}
+.tb.no{background:var(--peach);border-color:var(--peach-b)} .tb.no .lbl{color:#8a4a14}
+.tb.yes{background:var(--green);border-color:var(--green-b)} .tb.yes .lbl{color:#14633f}
+.tb.go{background:#fff;border-color:var(--line)}
+.tb.yes .q{display:block;margin:4px 0 0;font-size:15px}
+h3.subh{display:flex;gap:10px;align-items:center}
+.mini{flex:none;width:26px;height:26px;border-radius:8px;background:var(--mint);border:1px solid var(--mint-b);color:#14633f;font-size:13px;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+/* Philippines part 1 additions */
+.tldr li b{white-space:nowrap}
+.cbar.mw{min-width:92px}
+.clab small{display:block;font-weight:500;color:var(--muted);font-size:12.5px}
+.vsr h5{font-size:14px}
+.vfill.y24{background:#d9dee5;color:var(--ink)}
+.vfill.y25{background:var(--sky-b);color:#0b4a8f}
+.vfill.y25.hi{background:var(--blue);color:#fff}
+.vbar .lab{color:var(--muted)}
+.calg{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;max-width:460px;margin:4px auto 0}
+.cw{font-size:11.5px;font-weight:700;color:var(--muted);text-align:center;padding:2px 0}
+.cd{border-radius:9px;background:#f6f8fa;text-align:center;font-size:14px;font-weight:600;padding:8px 0;line-height:1.2;border:1px solid transparent}
+.cd.e{background:transparent}
+.cd.dd{background:var(--blue);color:#fff}
+.cd.pd{background:var(--green);border-color:#2f7d57;color:#14633f;font-weight:800}
+.cd.xm{background:var(--peach);border-color:var(--peach-b);color:#8a4a14}
+.lgd{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;margin-top:12px;font-size:13.5px}
+.lgd>span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px}
+.s-dd{background:var(--blue)} .s-pd{background:var(--green);border:1px solid #2f7d57} .s-xm{background:var(--peach);border:1px solid var(--peach-b)}
+.glance{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:14px 0 4px;font-size:14.5px;line-height:1.35}
+.gc{padding:9px 9px;border-top:1px solid var(--line)}
+.gc:nth-child(-n+4){border-top:0}
+.gh{background:#f6f8fa;font-weight:800;font-size:13.5px}
+.gl{font-weight:600;color:var(--muted);font-size:13.5px}
+.gc.ph{background:#f7f3ff}
+.gh.ph{background:var(--lav)}
+.gh small{display:block;font-weight:700;font-size:10.5px;letter-spacing:.4px;text-transform:uppercase;color:#4a3a8a;margin-top:2px}
+@media(max-width:480px){.glance{font-size:13px;grid-template-columns:1.05fr 1fr 1fr 1fr}.gc{padding:8px 6px}.gl,.gh{font-size:12.5px}}
+.live{background:var(--mint);border:1px solid var(--mint-b)} .live h3{color:#14633f}
+.away{background:var(--peach);border:1px solid var(--peach-b)} .away h3{color:#8a4a14}
+.live li,.away li{font-size:15.5px}
+.doorsg{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+@media(max-width:640px){.doorsg{grid-template-columns:1fr}}
+.dcard{border-radius:18px;padding:14px 16px;border:1px solid var(--line);background:#fff;border-top-width:5px}
+.dcard h3{margin:8px 0 4px;font-size:17px;line-height:1.3;display:flex;gap:9px;align-items:flex-start}
+.dcard p{margin:6px 0 0;font-size:15.5px}
+.dl{flex:none;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;font-size:13px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;margin-top:1px}
+.dtag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.dchk{font-size:14px!important;color:var(--muted);border-top:1px dashed var(--line);padding-top:7px;margin-top:10px!important}
+.d-a{border-top-color:#2f7d57} .d-a .dtag{background:var(--green);color:#14633f}
+.d-b{border-top-color:var(--blue);background:var(--sky)} .d-b .dtag{background:var(--blue);color:#fff}
+.d-c{border-top-color:#c9802f} .d-c .dtag{background:var(--peach);color:#8a4a14}
+.d-d{border-top-color:#9aa7b4} .d-d .dtag{background:#eef1f4;color:var(--muted)}
+.tb.no .q{display:block;margin:4px 0 0;font-size:15px}
+.nextb{background:var(--lav);border:1px solid var(--lav-b)}
+.nextb h2{margin:0 0 6px;font-size:18px;color:#4a3a8a}
+.nextb p{margin:4px 0}
+.brand{white-space:nowrap}
+@media(max-width:480px){.top-in{padding:10px 12px}.brand{font-size:14px}.langs{gap:4px;flex-wrap:nowrap}.langs button{font-size:12.5px;padding:5px 8px}}
+/* Competition rules additions */
+.msgs ul{padding-left:0;margin:0}
+.msgs li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:8px 12px;margin:9px 0;font-size:15px;line-height:1.45}
+.msgs li small{color:var(--muted);font-size:12.5px}
+.glance .gc{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+.pairs{display:grid;grid-template-columns:1fr 28px 1fr;gap:8px;align-items:stretch}
+.pairs .ph5{font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;padding:0 4px;align-self:end}
+.pairs .ph5.o{color:#8a4a14} .pairs .ph5.n{color:#14633f}
+.pairs .po,.pairs .pn{border-radius:12px;padding:9px 11px;font-size:15px;line-height:1.4;border:1px solid}
+.pairs .po{background:var(--peach);border-color:var(--peach-b)}
+.pairs .pn{background:var(--green);border-color:var(--green-b)}
+.pairs .pa{display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:20px}
+@media(max-width:560px){.pairs{grid-template-columns:1fr 18px 1fr;gap:6px}.pairs .po,.pairs .pn{font-size:14px;padding:8px}.pairs .pa{font-size:16px}}
+.step h3 .tag{margin-left:6px}
+
+/* Voucher vs paylater additions */
+.rcpt{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.4}
+.rcpt th,.rcpt td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.rcpt th{font-size:12px;letter-spacing:.5px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.rcpt .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.rcpt tr.tot td{border-top:2px solid var(--ink);border-bottom:0;font-weight:800}
+.rcpt tr.keep td{background:var(--rose);color:#8a2b2b;font-weight:800;border-bottom:0}
+.rcpt tr.keep td:first-child{border-radius:10px 0 0 10px}
+.rcpt tr.keep td:last-child{border-radius:0 10px 10px 0}
+.prow{display:grid;grid-template-columns:170px 1fr 64px;gap:10px;align-items:center;margin:9px 0}
+@media(max-width:560px){.prow{grid-template-columns:1fr 64px;gap:3px 8px;margin:11px 0}.prow .plab{grid-column:1/-1}}
+.plab{font-size:14px;font-weight:600;line-height:1.3}
+.ptrk{position:relative;height:26px;background:#f6f8fa;border-radius:8px}
+.pfill{height:100%;border-radius:8px}
+.pfill.gy{background:#d9dee5} .pfill.gn{background:var(--green-b)} .pfill.am{background:var(--peach-b)} .pfill.rd{background:#efb3b3}
+.pref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--ink);opacity:.55}
+.pval{font-weight:800;font-size:14.5px;text-align:right;font-variant-numeric:tabular-nums}
+.pval.rd{color:#8a2b2b} .pval.gn{color:#14633f}
+.pkey{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin-top:10px}
+.pkey i{display:inline-block;width:22px;border-top:2px dashed var(--ink);opacity:.55}
+.vsrow{margin:12px 0}
+.vslab{font-size:14px;font-weight:600;margin-bottom:5px}
+.vstrk{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:14px;font-weight:800}
+.vstrk span{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.vss{background:var(--peach-b);color:#8a4a14}
+.vsp{background:var(--sky-b);color:#0b4a8f}
+.vkey{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);margin-top:8px}
+.vkey span{display:inline-flex;align-items:center;gap:6px}
+.vkey i{display:inline-block;width:14px;height:14px;border-radius:4px}
+.glance.g5r .gc:nth-child(-n+4){border-top:0}
+.cols .card li{font-size:15.5px}
+.tldr li b{white-space:normal}
+</style>
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <div class="brand">Reka Amorra</div>
+  <div class="langs" id="langs">
+    <button data-l="bm">BM</button><button data-l="id">ID</button><button data-l="en">EN</button>
+  </div>
+</div></div>
+
+<main>
+  <span class="kicker" data-k="kicker"></span>
+  <h1 data-k="title"></h1>
+  <p class="sub" data-k="sub"></p>
+  <div class="by" data-k="by"></div>
+  <div class="btnrow"><a class="btn li-link" href="https://www.linkedin.com/" target="_blank" rel="noopener" data-k="btn_comment"></a></div>
+
+  <div class="box tldr">
+    <h2>TL;DR</h2>
+    <ul><li data-k="tldr1"></li><li data-k="tldr2"></li><li data-k="tldr3"></li><li data-k="tldr4"></li><li data-k="tldr5"></li></ul>
+  </div>
+
+  <p class="lead" data-k="intro1"></p>
+  <p data-k="intro2"></p>
+  <p data-k="intro3"></p>
+
+  <div class="tiles">
+    <div class="tile t1"><b data-k="t1v"></b><span data-k="t1l"></span></div>
+    <div class="tile t2"><b data-k="t2v"></b><span data-k="t2l"></span></div>
+    <div class="tile t3"><b data-k="t3v"></b><span data-k="t3l"></span></div>
+  </div>
+  <p class="note" data-k="tile_note"></p>
+
+  <h2 class="sec"><span class="num">1</span><span data-k="s1_h"></span></h2>
+  <p data-k="s1_p1"></p>
+  <p data-k="s1_p2"></p>
+  <div class="fig">
+    <h4 data-k="rc_t"></h4>
+    <table class="rcpt">
+      <thead><tr><th data-k="rc_h1"></th><th class="n" data-k="rc_h2"></th></tr></thead>
+      <tbody>
+        <tr><td data-k="r1"></td><td class="n" data-k="rv1"></td></tr>
+        <tr><td data-k="r2"></td><td class="n" data-k="rv2"></td></tr>
+        <tr><td data-k="r3"></td><td class="n" data-k="rv3"></td></tr>
+        <tr class="tot"><td data-k="r4"></td><td class="n" data-k="rv4"></td></tr>
+        <tr class="keep"><td data-k="r5"></td><td class="n" data-k="rv5"></td></tr>
+      </tbody>
+    </table>
+    <p class="csrc" data-k="rc_src"></p>
+  </div>
+  <p data-k="s1_p3"></p>
+  <div class="fig">
+    <h4 data-k="ch_t"></h4>
+    <p class="fsub" data-k="ch_sub"></p>
+    <div class="prow"><div class="plab" data-k="c1"></div><div class="ptrk"><div class="pfill gy" style="width:90.91%"></div><i class="pref" style="left:90.909%"></i></div><div class="pval " data-k="v1"></div></div>
+    <div class="prow"><div class="plab" data-k="c2"></div><div class="ptrk"><div class="pfill gn" style="width:81.82%"></div><i class="pref" style="left:90.909%"></i></div><div class="pval gn" data-k="v2"></div></div>
+    <div class="prow"><div class="plab" data-k="c3"></div><div class="ptrk"><div class="pfill gn" style="width:81.82%"></div><i class="pref" style="left:90.909%"></i></div><div class="pval gn" data-k="v3"></div></div>
+    <div class="prow"><div class="plab" data-k="c4"></div><div class="ptrk"><div class="pfill am" style="width:89.18%"></div><i class="pref" style="left:90.909%"></i></div><div class="pval " data-k="v4"></div></div>
+    <div class="prow"><div class="plab" data-k="c5"></div><div class="ptrk"><div class="pfill rd" style="width:93.73%"></div><i class="pref" style="left:90.909%"></i></div><div class="pval rd" data-k="v5"></div></div>
+    <div class="prow"><div class="plab" data-k="c6"></div><div class="ptrk"><div class="pfill rd" style="width:96.55%"></div><i class="pref" style="left:90.909%"></i></div><div class="pval rd" data-k="v6"></div></div>
+    <div class="pkey"><i></i><span data-k="ch_ref"></span></div>
+    <p class="csrc" data-k="ch_src"></p>
+  </div>
+  <p data-k="s1_p4"></p>
+  <p data-k="s1_p5"></p>
+  <p class="wit" data-k="wit"></p>
+
+  <h2 class="sec"><span class="num">2</span><span data-k="s2_h"></span></h2>
+  <p data-k="s2_p1"></p>
+  <p data-k="s2_p2"></p>
+  <div class="fig">
+    <h4 data-k="vs_t"></h4>
+    <div class="vsrow"><div class="vslab" data-k="vs_r1"></div><div class="vstrk"><span class="vss" style="width:30%" data-k="vsa"></span><span class="vsp" style="width:70%" data-k="vsb"></span></div></div>
+    <div class="vsrow"><div class="vslab" data-k="vs_r2"></div><div class="vstrk"><span class="vss" style="width:70%" data-k="vsb"></span><span class="vsp" style="width:30%" data-k="vsa"></span></div></div>
+    <div class="vkey"><span><i style="background:var(--peach-b)"></i><span data-k="vs_s"></span></span><span><i style="background:var(--sky-b)"></i><span data-k="vs_p"></span></span></div>
+    <p class="csrc" data-k="vs_src"></p>
+  </div>
+  <p data-k="s2_p3"></p>
+  <p data-k="s2_p4"></p>
+  <p data-k="s2_p5"></p>
+
+  <h2 class="sec"><span class="num">3</span><span data-k="s3_h"></span></h2>
+  <p data-k="s3_p1"></p>
+  <p data-k="s3_p2"></p>
+  <div class="fig">
+    <h4 data-k="g_t"></h4>
+    <p class="fsub" data-k="g_sub"></p>
+    <div class="crow"><div class="clab" data-k="g1l"></div><div class="ctrk"><div class="cbar" style="width:48.3%" data-k="gv1"></div></div></div>
+    <div class="crow"><div class="clab" data-k="g2l"></div><div class="ctrk"><div class="cbar" style="width:63.3%" data-k="gv2"></div></div></div>
+    <div class="crow"><div class="clab" data-k="g3l"></div><div class="ctrk"><div class="cbar" style="width:81.6%" data-k="gv3"></div></div></div>
+    <div class="crow"><div class="clab" data-k="g4l"></div><div class="ctrk"><div class="cbar hi" style="width:100.0%" data-k="gv4"></div></div></div>
+    <p class="csrc" data-k="g_src"></p>
+  </div>
+  <p data-k="s3_p3"></p>
+  <div class="cols">
+    <div class="card live"><h3 data-k="rl_h1"></h3><ul><li data-k="b1"></li><li data-k="b2"></li><li data-k="b3"></li></ul></div>
+    <div class="card away"><h3 data-k="rl_h2"></h3><ul><li data-k="m1"></li><li data-k="m2"></li><li data-k="m3"></li></ul></div>
+  </div>
+  <p class="csrc" data-k="cols_src"></p>
+  <p data-k="s3_p4"></p>
+
+  <h2 class="sec"><span class="num">4</span><span data-k="s4_h"></span></h2>
+  <p data-k="s4_p1"></p>
+  <div class="glance g5r">
+    <div class="gc gh"></div>
+    <div class="gc gh" data-k="gl_my"></div>
+    <div class="gc gh" data-k="gl_id"></div>
+    <div class="gc gh ph"><span data-k="gl_ph"></span><small data-k="gl_tag"></small></div>
+    <div class="gc gl" data-k="gl_r1"></div>
+    <div class="gc" data-k="g1m"></div><div class="gc" data-k="g1i"></div><div class="gc ph" data-k="g1p"></div>
+    <div class="gc gl" data-k="gl_r2"></div>
+    <div class="gc" data-k="g2m"></div><div class="gc" data-k="g2i"></div><div class="gc ph" data-k="g2p"></div>
+    <div class="gc gl" data-k="gl_r3"></div>
+    <div class="gc" data-k="g3m"></div><div class="gc" data-k="g3i"></div><div class="gc ph" data-k="g3p"></div>
+    <div class="gc gl" data-k="gl_r4"></div>
+    <div class="gc" data-k="g4m"></div><div class="gc" data-k="g4i"></div><div class="gc ph" data-k="g4p"></div>
+    <div class="gc gl" data-k="gl_r5"></div>
+    <div class="gc" data-k="g5m"></div><div class="gc" data-k="g5i"></div><div class="gc ph" data-k="g5p"></div>
+  </div>
+  <p class="csrc" data-k="gl_src"></p>
+  <p data-k="s4_p2"></p>
+  <p data-k="s4_p3"></p>
+  <p data-k="s4_p4"></p>
+  <p data-k="s4_p5"></p>
+
+  <h2 class="sec"><span class="num">5</span><span data-k="s5_h"></span></h2>
+  <p data-k="s5_p1"></p>
+  <p data-k="s5_p2"></p>
+  <div class="fig">
+    <div class="pairs">
+      <div class="ph5 o" data-k="tn_old"></div><div></div><div class="ph5 n" data-k="tn_new"></div>
+      <div class="po" data-k="o1"></div><div class="pa">→</div><div class="pn" data-k="n1"></div>
+      <div class="po" data-k="o2"></div><div class="pa">→</div><div class="pn" data-k="n2"></div>
+      <div class="po" data-k="o3"></div><div class="pa">→</div><div class="pn" data-k="n3"></div>
+    </div>
+    <div class="csrc" data-k="tn_src"></div>
+  </div>
+  <p data-k="s5_p3"></p>
+
+  <h2 class="sec"><span class="num">6</span><span data-k="s6_h"></span></h2>
+  <p class="ownline" data-k="s6_note"></p>
+  <p data-k="s6_p1"></p>
+  <div class="steps">
+    <div class="step"><div class="badge">1</div><div><h3><span data-k="w1_t"></span><span class="tag own" data-k="tag_own"></span></h3><p data-k="w1_b"></p></div></div>
+    <div class="step"><div class="badge">2</div><div><h3><span data-k="w2_t"></span><span class="tag own" data-k="tag_own"></span></h3><p data-k="w2_b"></p></div></div>
+    <div class="step"><div class="badge">3</div><div><h3><span data-k="w3_t"></span><span class="tag own" data-k="tag_own"></span></h3><p data-k="w3_b"></p></div></div>
+    <div class="step"><div class="badge">4</div><div><h3><span data-k="w4_t"></span><span class="tag src" data-k="tag_src"></span></h3><p data-k="w4_b"></p></div></div>
+    <div class="step"><div class="badge">5</div><div><h3><span data-k="w5_t"></span><span class="tag own" data-k="tag_own"></span></h3><p data-k="w5_b"></p></div></div>
+    <div class="step"><div class="badge">6</div><div><h3><span data-k="w6_t"></span><span class="tag src" data-k="tag_src"></span></h3><p data-k="w6_b"></p></div></div>
+  </div>
+
+  <div class="box save">
+    <h2 data-k="save_h"></h2>
+    <label class="chk"><input type="checkbox" data-i="0"><span data-k="cc1"></span></label>
+    <label class="chk"><input type="checkbox" data-i="1"><span data-k="cc2"></span></label>
+    <label class="chk"><input type="checkbox" data-i="2"><span data-k="cc3"></span></label>
+    <label class="chk"><input type="checkbox" data-i="3"><span data-k="cc4"></span></label>
+    <label class="chk"><input type="checkbox" data-i="4"><span data-k="cc5"></span></label>
+    <label class="chk"><input type="checkbox" data-i="5"><span data-k="cc6"></span></label>
+  </div>
+
+  <h2 class="sec"><span class="num">7</span><span data-k="s10_h"></span></h2>
+  <div class="box unc"><ul><li data-k="u1"></li><li data-k="u2"></li><li data-k="u3"></li><li data-k="u4"></li><li data-k="u5"></li></ul></div>
+
+  <h2 class="sec"><span class="num">8</span><span data-k="rc_h"></span></h2>
+  <p data-k="rc_intro"></p>
+  <div class="recap" id="recap"></div>
+
+  <details>
+    <summary data-k="src_h"></summary>
+    <p class="note" data-k="src_note"></p>
+    <ul>
+      <li>Shopee Malaysia Help Centre: SPayLater charges (1.5% a month for 6 and 12 months, 0% for 3 months on eligible marketplace checkouts, 30.23% effective rate for 6 months, RM10 late charge, account frozen), read 11 Dec 2026: <a href="https://help.shopee.com.my/portal/4/article/169159-%5BSPayLater%5D-What-are-the-charges-to-use-SPayLater" target="_blank" rel="noopener">help.shopee.com.my</a></li>
+      <li>StashAway: Best BNPL in Malaysia 2026 (exclusions on SPayLater's 0% three-month offer): <a href="https://www.stashaway.my/r/best-buy-now-pay-later-malaysia" target="_blank" rel="noopener">stashaway.my</a></li>
+      <li>TikTok Shop Malaysia Seller University: 12.12 Champion Sale campaign guide (voucher Set C co-funding, 11 to 12 Dec): <a href="https://seller-my.tiktok.com/university/essay?knowledge_id=7086762825697045&lang=en" target="_blank" rel="noopener">seller-my.tiktok.com</a></li>
+      <li>RTM (9 Dec 2026): two BNPL providers get operating licences; 302 applications; 1 December cut-off: <a href="https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/dua-penyedia-perkhidmatan-bnpl-berjaya-peroleh-lesen-operasi/" target="_blank" rel="noopener">berita.rtm.gov.my</a></li>
+      <li>Consumer Credit Commission (SKP): Public Register of Authorised Entities: <a href="https://www.skp.gov.my/en/authorisation/authorisation/public-register-of-authorised-entities" target="_blank" rel="noopener">skp.gov.my</a></li>
+      <li>Malay Mail (12 Jun 2026): how the Consumer Credit Commission's conduct standards cover BNPL users: <a href="https://www.malaymail.com/news/malaysia/2026/06/12/same-players-new-rules-heres-how-consumer-credit-commission-regulations-safeguard-bnpl-users/223138" target="_blank" rel="noopener">malaymail.com</a></li>
+      <li>RinggitPlus (27 Nov 2026): SPayLater and AKPK survey of 18,100 users; conduct standard transition from 1 June 2026: <a href="https://ringgitplus.com/ms/blog/berita-kewangan-peribadi/lebih-70-responden-spaylater-anggap-bnpl-satu-satunya-pilihan-kredit-yang-ada.html" target="_blank" rel="noopener">ringgitplus.com</a></li>
+      <li>The Star (20 Oct 2026): BNPL transactions 173.9 million and RM14.7 billion in 1H 2026: <a href="https://www.thestar.com.my/news/nation/2026/10/20/buy-now-pay-later-transactions-surge-over-20-in-first-half-of-2026-parliament-heard" target="_blank" rel="noopener">thestar.com.my</a></li>
+      <li>New Straits Times (20 Oct 2026): 9.2 million active accounts, RM6.6 billion outstanding: <a href="https://www.nst.com.my/amp/news/nation/2026/10/1560074/bnpl-transactions-rise-225pct-rm147bil" target="_blank" rel="noopener">nst.com.my</a></li>
+      <li>The Star (15 Oct 2026): users aged 30 and below made 37.9% of BNPL transactions in 1H 2026: <a href="https://www.thestar.com.my/news/nation/2026/10/15/youths-rack-up-rm54bil-in-bnpl-transactions" target="_blank" rel="noopener">thestar.com.my</a></li>
+      <li>The Star (4 Aug 2025): RM9.3 billion in 1H 2025 against RM7.1 billion in 2H 2024: <a href="https://www.thestar.com.my/news/nation/2025/08/04/buy-now-pay-later-schemes-see-sharp-increase-in-usage-in-2025" target="_blank" rel="noopener">thestar.com.my</a></li>
+      <li>Malay Mail (31 Mar 2026): Bank Negara's Financial Stability Review, RM11.9 billion in 2H 2025: <a href="https://www.malaymail.com/news/malaysia/2026/03/31/bnm-says-new-consumer-credit-commission-will-oversee-bnpl-sector-amid-rising-debt-and-rapid-expansion/214493" target="_blank" rel="noopener">malaymail.com</a></li>
+      <li>Kontan (6 Jun 2026): OJK issues PADK No. 2/2026, age and income rules for BNPL multifinance: <a href="https://keuangan.kontan.co.id/news/ojk-terbitkan-padk-tentang-bnpl-multifinance-atur-batas-usia-dan-pendapatan-debitur" target="_blank" rel="noopener">kontan.co.id</a></li>
+      <li>Fortune IDN: PADK No. 2/2026 in force from 1 July 2026; repayment cap 40% in 2027 to 2028, 30% from 2029: <a href="https://www.fortuneidn.com/finance/batas-usia-penghasilan-debitur-paylater-dibatasi-ojk-demi-jaga-kua-00-5mjpg-ld1v0c" target="_blank" rel="noopener">fortuneidn.com</a></li>
+      <li>Bisnis.com (13 Jul 2026): limit on the number of BNPL platforms per borrower: <a href="https://finansial.bisnis.com/read/20260713/563/1987617/ojk-atur-batas-usia-dan-penghasilan-pengguna-paylater-demi-perkuat-kualitas-pembiayaan" target="_blank" rel="noopener">bisnis.com</a></li>
+      <li>Kontan (16 Nov 2026): OJK says all BNPL multifinance providers apply the age and income rule: <a href="https://keuangan.kontan.co.id/news/ojk-tegaskan-aturan-usia-dan-penghasilan-debitur-paylater-sudah-berlaku" target="_blank" rel="noopener">kontan.co.id</a></li>
+      <li>Bisnis.com (3 Oct 2025): paylater rates at Shopee, Tokopedia, TikTok and Blibli; SPayLater from 2.95% for 3, 6 and 12 months: <a href="https://finansial.bisnis.com/read/20251003/55/1917111/bunga-paylater-di-shopee-tokopedia-tiktok-blibli-per-oktober-2025" target="_blank" rel="noopener">bisnis.com</a></li>
+      <li>Metro TV (4 Mar 2026): SPayLater Indonesia late fee of 5% a month on the bill: <a href="https://www.metrotvnews.com/read/KRXCQ5z9-telat-bayar-spaylater-siap-siap-kena-denda-5bulan-dan-risiko-skor-slik-ojk" target="_blank" rel="noopener">metrotvnews.com</a></li>
+      <li>OJK press release (24 Jun 2026): POJK No. 6/2026 on financial influencers: <a href="https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/POJK-6-Tahun-2026-Perilaku-Penyampai-Informasi-Sektor-Jasa-Keuangan-Financial-Influencer.aspx" target="_blank" rel="noopener">ojk.go.id</a></li>
+      <li>Bisnis.com (24 Jun 2026): warnings also apply to online loan and BNPL promotions: <a href="https://finansial.bisnis.com/read/20260624/55/1982990/ojk-resmi-atur-finfluencer-konten-keuangan-menyesatkan-kini-bisa-kena-takedown" target="_blank" rel="noopener">bisnis.com</a></li>
+      <li>RMOL (25 Jun 2026): influencers must disclose commission from financial products: <a href="https://rmol.id/bisnis/read/2026/06/25/712112/ojk-perketat-aturan-influencer-keuangan" target="_blank" rel="noopener">rmol.id</a></li>
+      <li>Shopee Philippines Help Centre: SPayLater terms (1% to 5% monthly interest, 2.5% to 5% monthly late charge, ages 21 to 65, SEC-regulated): <a href="https://help.shopee.ph/portal/4/article/81313" target="_blank" rel="noopener">help.shopee.ph</a></li>
+      <li>Shopee Philippines Help Centre: how SPayLater instalments are calculated (interest on the checkout amount): <a href="https://help.shopee.ph/4/article/80986-How-does-the-SPayLater-payment-work" target="_blank" rel="noopener">help.shopee.ph</a></li>
+      <li>Daily Tribune (11 Dec 2025): SEC Memorandum Circular No. 14, caps from 1 April 2026: <a href="https://tribune.net.ph/2025/12/11/regulator-cuts-rates-on-small-loans" target="_blank" rel="noopener">tribune.net.ph</a></li>
+      <li>BusinessWorld: MC No. 14 covers loans of up to ₱10,000 with terms of up to four months: <a href="https://www.bworldonline.com/?p=718325" target="_blank" rel="noopener">bworldonline.com</a></li>
+    </ul>
+  </details>
+
+  <div class="btnrow"><a class="btn li-link" href="https://www.linkedin.com/" target="_blank" rel="noopener" data-k="btn_comment"></a></div>
+
+  <div class="bio"><div class="av">RA</div><div data-k="bio"></div></div>
+
+  <div class="disc">
+    <p data-k="disc"></p>
+    <p data-k="ainote"></p>
+  </div>
+  <footer data-k="copy"></footer>
+</main>
+
+<script>
+// Put the LinkedIn post link here once the post is live. The two "Comment on LinkedIn" buttons use it.
+var LINKEDIN_POST_URL = "";
+
+var BASE = "https://rekaamorra.github.io/research-briefs/";
+
+var D = {
+"en": {
+"kicker": "Creator Playbook · Money behind the sale",
+"title": "12.12 voucher plus paylater: how much of the discount do you actually keep?",
+"sub": "One RM200 basket, Shopee Malaysia's published SPayLater fees, and this month's new BNPL rules. Malaysia, Indonesia and the Philippines side by side, plus how I now write instalment prices in my posts.",
+"by": "By Reka Amorra · 12 Dec 2026 · 8 min read",
+"btn_comment": "Comment on LinkedIn",
+"tldr1": "A RM200 item with a RM20 voucher costs <b>RM180<\/b> if you pay now, <b>RM196.20<\/b> on SPayLater Malaysia's 6-month plan and <b>RM212.40<\/b> on the 12-month plan. The 12-month total is higher than the price before the voucher.",
+"tldr2": "On the 6-month plan you keep <b>RM3.80<\/b> of the RM20. One late bill costs RM10 on Shopee's fee page today, so a single slip leaves you paying more than RM200.",
+"tldr3": "Malaysia licensed its first BNPL providers this month: <b>SPayLater on 4 December<\/b> and TNG Digital on 8 December. New SKP conduct rules cover affordability checks, late charges and how merchants show BNPL.",
+"tldr4": "Indonesia now asks paylater users to be <b>18 or married, with at least Rp3 juta a month<\/b> in income. The Philippines capped the cost of small loans from April 2026.",
+"tldr5": "For affiliates: show the pay-now price, the monthly amount with the number of months, and the total. Not only the smallest number.",
+"intro1": "It is 12.12 today. My feed is full of vouchers, and under nearly every price there is a smaller grey line: \"or RM33/month\".",
+"intro2": "I wanted to know how much of the voucher is still there once the instalments are paid. So I took one simple basket, used Shopee Malaysia's published SPayLater fees, and did the sums. Then I checked what changed this month in Malaysia, and how Indonesia and the Philippines handle the same button.",
+"intro3": "This is not financial advice. The basket is an example, not a real product. The Malaysia and Indonesia parts come from markets I know; the Philippines column is researched, not lived.",
+"t1v": "RM3.80",
+"t1l": "Kept from a RM20 voucher on the 6-month plan, if every bill is paid on time",
+"t2v": "30.23%",
+"t2l": "Yearly effective rate of the 6-month SPayLater plan, from Shopee Malaysia's own page",
+"t3v": "173.9 million",
+"t3l": "BNPL transactions in Malaysia from January to June 2026",
+"tile_note": "Sources: my sums from Shopee Malaysia's SPayLater fee page; Ministry of Finance figures reported by The Star, Oct 2026.",
+"s1_h": "What a RM200 basket really costs",
+"s1_p1": "Say the item is RM200 and a voucher takes RM20 off. Pay now and you pay RM180. The whole RM20 stays with you.",
+"s1_p2": "Pick the 6-month plan and Shopee Malaysia charges 1.5% a month on the RM180, which is 9% in total, or RM16.20. Six payments of RM32.70 add up to RM196.20. You still pay less than RM200, but you kept RM3.80 of the RM20.",
+"rc_t": "One basket, paid two ways",
+"rc_h1": "On the receipt",
+"rc_h2": "RM",
+"r1": "Price before voucher",
+"r2": "Price after voucher, paid now",
+"r3": "6-month plan charge (1.5% × 6 months on RM180)",
+"r4": "Total on the 6-month plan, every bill on time",
+"r5": "What is left of the RM20 voucher",
+"rc_src": "My example basket. Charges from Shopee Malaysia's SPayLater fee page, read on 11 December 2026. Your checkout screen shows the exact amounts and due dates.",
+"s1_p3": "Here is the same basket across the plans you usually see at checkout.",
+"ch_t": "The longer the plan, the less of the voucher you keep",
+"ch_sub": "Total paid for a RM200 item with a RM20 voucher, in RM",
+"c1": "Price before voucher",
+"c2": "Pay now",
+"c3": "3 months at 0% (eligible Shopee orders)",
+"c4": "6 months",
+"c5": "6 months, one bill late",
+"c6": "12 months",
+"ch_ref": "Dashed line: RM200, the price before the voucher",
+"ch_src": "My sums from Shopee Malaysia's SPayLater fee page: 0% for 3 months on eligible Shopee marketplace checkouts, 1.5% a month for 6 and 12 months, and a RM10 late charge per late bill. The late bar assumes one bill paid late.",
+"s1_p4": "Two bars made me stop. The 12-month plan totals RM212.40, which is RM12.40 more than the price before the voucher. And on the 6-month plan, one late bill adds RM10, so the RM3.80 saving turns into paying RM6.20 more than RM200. Shopee also freezes the SPayLater account until the overdue amount is paid.",
+"s1_p5": "The 1.5% a month sounds small because it is charged on the full RM180 for all six months, even though you pay part of it back every month. Shopee's own page puts the effective rate of the 6-month plan at 30.23% a year.",
+"wit": "I used to read only the big number at checkout. Now I read the small grey line under it too. Less exciting, but cheaper.",
+"s2_h": "Who pays for the voucher",
+"s2_p1": "A voucher is not always paid by the platform. TikTok Shop Malaysia's seller guide for 12.12 shows how the cost of each voucher is shared.",
+"s2_p2": "Take its 11 to 12 December voucher: 12% off, RM50 minimum spend, capped at RM14. At the cap, a seller in the Bonus Extra Programme pays RM4.20. A seller outside it pays RM9.80. The buyer sees the same RM14 off either way.",
+"vs_t": "Same RM14 off for the buyer, a different bill for the seller",
+"vs_r1": "Seller in the Bonus Extra Programme",
+"vs_r2": "Seller not in it",
+"vs_s": "Seller pays",
+"vs_p": "Rest (platform, my assumption)",
+"vs_src": "Seller shares from TikTok Shop Malaysia's 12.12 Champion Sale guide (voucher Set C, 11 to 12 December). The guide shows only the seller's share; I assume the platform covers the rest.",
+"s2_p3": "This is a separate example from the Shopee basket. I put it here because it shows the voucher and the instalment are two different deals. The seller and the platform pay for the voucher so you buy today. The instalment is a loan from a credit company that moves part of the bill to later months.",
+"s2_p4": "Neither tells you whether this is the cheapest price for the item. For that you still compare the total, delivery included, with other shops.",
+"s2_p5": "My own guess is that when sellers carry more of each voucher, commission rates feel it too. I wrote about that squeeze in <a class=\"rlink\" data-p=\"affiliate-marketing/fee-squeeze-affiliates/\">Sellers are paying platforms more<\/a>.",
+"s3_h": "Malaysia: paylater now needs a licence",
+"s3_p1": "On 4 December, Monee Capital Malaysia, which runs SPayLater, became the first BNPL provider licensed under the Consumer Credit Act 2025. TNG Digital followed on 8 December. RTM reported that SKP, the Consumer Credit Commission, had 302 applications by 30 November and plans to finish them by the first quarter of 2027. Firms that did not apply cannot carry on from 1 December.",
+"s3_p2": "The market is big now. In the first half of 2026, Malaysians made 173.9 million BNPL transactions worth RM14.7 billion, and 9.2 million accounts were active. People aged 30 and below made 37.9% of the transactions.",
+"g_t": "BNPL spending in Malaysia doubled in 18 months",
+"g_sub": "Value of BNPL transactions per half year, RM billion",
+"g1l": "Jul to Dec 2024",
+"g2l": "Jan to Jun 2025",
+"g3l": "Jul to Dec 2025",
+"g4l": "Jan to Jun 2026",
+"g_src": "Ministry of Finance figures reported by The Star (Aug 2025 and Oct 2026). Bank Negara's Financial Stability Review gives RM11.9 billion for Jul to Dec 2025.",
+"s3_p3": "SKP's conduct standards came out on 5 June 2026, with six months for providers to comply. These are the parts that touch us, as reported by Malay Mail:",
+"rl_h1": "For buyers",
+"b1": "Providers must check affordability when your limit is above RM1,000.",
+"b2": "Your account is suspended after two missed payments in a row, until you settle.",
+"b3": "Late charges should only cover the real cost of recovering the overdue amount, with no fixed minimum.",
+"rl_h2": "For sellers and brands",
+"m1": "Providers must stop merchants from making BNPL the default payment option at checkout.",
+"m2": "A brand that offers BNPL under its own name must disclose it the way the provider does, and must not suggest SKP regulates the brand.",
+"m3": "Providers that did not apply for a licence by 30 November can no longer offer BNPL.",
+"cols_src": "Sources: Malay Mail (12 Jun 2026) on the conduct standards; RinggitPlus (27 Nov 2026) on the transition; RTM (9 Dec 2026) on licences.",
+"s3_p4": "One more number stayed with me. A 2026 survey by SPayLater and AKPK of 18,100 SPayLater users found that more than 70% see BNPL as their only credit option, and 79.3% earn RM5,000 a month or less. It covers SPayLater users only, so it is not the whole market. Still, it tells me who is often reading our posts at the checkout.",
+"s4_h": "Indonesia and the Philippines: same button, different rules",
+"s4_p1": "Most of my readers buy in Malaysia or Indonesia, and more of you now ask about the Philippines. SPayLater runs in all three countries, but the rules around it are not the same.",
+"gl_my": "Malaysia",
+"gl_id": "Indonesia",
+"gl_ph": "Philippines",
+"gl_tag": "researched",
+"gl_r1": "Who supervises paylater",
+"g1m": "SKP, under the Consumer Credit Act 2025",
+"g1i": "OJK",
+"g1p": "SEC (SPayLater is run by SeaMoney Credit)",
+"gl_r2": "Who can sign up",
+"g2m": "Affordability check for limits above RM1,000",
+"g2i": "18 or married, and Rp3 juta a month gross income, with proof",
+"g2p": "SPayLater: ages 21 to 65 with a valid ID",
+"gl_r3": "SPayLater instalment cost",
+"g3m": "1.5% a month; 0% for 3 months on eligible Shopee orders",
+"g3i": "From 2.95% for 3, 6 and 12 months (Bisnis, Oct 2025)",
+"g3p": "1% to 5% a month, set by your credit profile, plus a processing fee",
+"gl_r4": "Paying late",
+"g4m": "RM10 per late bill on Shopee's page; account frozen",
+"g4i": "5% of the bill per month (Metro TV, Mar 2026)",
+"g4p": "2.5% to 5% a month on the balance",
+"gl_r5": "What changed in 2026",
+"g5m": "First licences: SPayLater 4 Dec, TNG Digital 8 Dec",
+"g5i": "Age and income rule in force by 1 July 2026",
+"g5p": "Caps on small, short loans from 1 April 2026",
+"gl_src": "Sources: Shopee help centres for Malaysia and the Philippines; OJK's PADK No. 2/2026 as reported by Kontan and Fortune IDN; Bisnis.com; Metro TV; SEC Memorandum Circular No. 14 (2025). Full links at the end.",
+"s4_p2": "In Indonesia, OJK's rule PADK No. 2/2026 covers paylater from finance companies. You must be at least 18 or married, and earn on average at least Rp3 juta a month before tax, with a payslip or bank statement as proof. Repayments will be capped at 40% of income in 2027 and 2028, and 30% from 2029. The rule also limits how many paylater platforms one person can use. In November, OJK said every BNPL finance company already applies the age and income check.",
+"s4_p3": "Indonesia also has POJK No. 6/2026, the rule for financial influencers issued on 24 June 2026. Influencers who earn a commission from a financial product must say so, and Bisnis.com reports that promotions of online loans and BNPL also need a warning that the product may not suit everyone. If a paylater brand pays you to promote it, that rule is about you.",
+"s4_p4": "In the Philippines, SPayLater is run by SeaMoney Credit and supervised by the SEC. Shopee's help page puts the monthly interest at 1% to 5% of the item price, depending on your credit profile. On a ₱5,000 order over six months, that is ₱300 to ₱1,500 in interest before any processing fee.",
+"s4_p5": "The SEC's new caps from 1 April 2026 limit nominal interest to 6% a month, late penalties to 5% a month, and total charges to 100% of the amount borrowed. They cover loans of ₱10,000 or less with terms of up to four months. My reading is that a six-month shopping plan may fall outside them.",
+"s5_h": "How I write instalment prices in my posts now",
+"s5_p1": "Now to our own work. When we post a deal, most of us write the smallest number on the screen, and that is usually the monthly instalment. It is true, and it is also not the whole price.",
+"s5_p2": "I could not find a rule in Malaysia or the Philippines that tells affiliates how to show instalment prices. Malaysia's new standards are written for providers and merchants. So this part is my own practice, not the law.",
+"tn_old": "What I used to write",
+"tn_new": "What I write now",
+"o1": "\"Only RM33 a month!\"",
+"n1": "\"RM180 if you pay now. Or RM32.70 a month for 6 months, RM196.20 in total.\"",
+"o2": "\"0% instalment\"",
+"n2": "\"0% for 3 months on eligible Shopee orders. Check your plan at checkout.\"",
+"o3": "\"Paylater, no need to pay today\"",
+"n3": "\"Paying now keeps the whole voucher.\"",
+"tn_src": "The examples are mine, based on the basket above.",
+"s5_p3": "Showing the total may cost a few clicks. I would rather lose a click than have someone feel tricked in month four.",
+"s6_h": "What I am doing about it",
+"s6_note": "The following are my own analysis, not findings from the sources.",
+"s6_p1": "Four of these are my own habits. Two come straight from the sources.",
+"w1_t": "Show three numbers, not one",
+"w1_b": "The pay-now price, the monthly amount with the number of months, and the total. If the post is short, I keep the pay-now price and the total.",
+"w2_t": "Say which plan is 0%",
+"w2_b": "\"0% instalment\" on a banner may mean one plan only. On Shopee Malaysia it is 3 months on eligible marketplace orders. I name the plan and its length.",
+"w3_t": "Do the 12-month check",
+"w3_b": "If the 12-month total is higher than the price before the voucher, I say so in the post. On my example basket it is RM212.40 against RM200.",
+"w4_t": "Mention the late charge",
+"w4_b": "Shopee Malaysia's page shows RM10 for a late bill, and the account is frozen until it is paid. One line about this helps a buyer more than another \"limited time\" label.",
+"w5_t": "Lead with pay now, not paylater",
+"w5_b": "Malaysia's new standards stop merchants from making BNPL the default payment option. I follow the same idea in my posts: the pay-now price comes first.",
+"w6_t": "Check the licence and disclose the money",
+"w6_b": "Before I promote a paylater brand, I check SKP's public register in Malaysia. In Indonesia, POJK No. 6/2026 asks influencers to disclose commission on financial products. If a paylater brand pays me, I say so.",
+"tag_own": "My own",
+"tag_src": "From the sources",
+"save_h": "Save this: before you post an instalment price",
+"cc1": "My post shows the pay-now price after vouchers.",
+"cc2": "If I mention instalments, I give the monthly amount, the number of months and the total.",
+"cc3": "I say which plan is 0% and for how long, not just \"0%\".",
+"cc4": "I checked the real checkout screen today, not only the campaign banner.",
+"cc5": "If a paylater brand pays me, the post says so.",
+"cc6": "The paylater brand I name is licensed or registered where my readers are.",
+"s10_h": "What I could not confirm",
+"u1": "Whether Shopee's RM10 late charge will change. The page I read on 11 December 2026 still shows it, while the new standards say late charges should only cover actual recovery costs, with no fixed minimum.",
+"u2": "Indonesian SPayLater rates. I found media summaries (Bisnis.com, Metro TV) but not a current Shopee Indonesia fee page, and the summaries do not all agree.",
+"u3": "Whether the SEC caps reach six-month shopping plans in the Philippines. That is my reading of the four-month limit, and the Philippines column is researched, not lived.",
+"u4": "Who pays the rest of each TikTok Shop voucher. The guide shows only the seller's share.",
+"u5": "Whether the SPayLater and AKPK survey describes all BNPL users. It covers SPayLater users only.",
+"rc_h": "My earlier briefs",
+"rc_intro": "New here? These are my earlier pieces, grouped by problem. Pick the one that fits your week.",
+"g1": "Rules and account safety",
+"g2": "Money and commission",
+"g3": "Markets and platforms",
+"g4": "Content and products",
+"g5": "Learning series",
+"src_h": "Sources",
+"src_note": "Links open in their original language.",
+"bio": "Reka Amorra writes research briefs on affiliate marketing in Malaysia and Indonesia, and now the Philippines.",
+"disc": "Views are my own. Not affiliated with or representing any organisation, including Shopee, SPayLater, TikTok, TNG Digital, SKP, AKPK, OJK or the SEC. Not tax, legal or financial advice.",
+"ainote": "Research and drafting were assisted by AI tools. Facts were checked against the sources listed. The example basket, the analysis, the step cards and the checklist are my own.",
+"copy": "© 2026 Reka Amorra, Research brief",
+"rv1": "200.00",
+"rv2": "180.00",
+"rv3": "16.20",
+"rv4": "196.20",
+"rv5": "3.80",
+"v1": "200.00",
+"v2": "180.00",
+"v3": "180.00",
+"v4": "196.20",
+"v5": "206.20",
+"v6": "212.40",
+"gv1": "7.1",
+"gv2": "9.3",
+"gv3": "12.0",
+"gv4": "14.7",
+"vsa": "RM4.20",
+"vsb": "RM9.80"
+},
+"bm": {
+"kicker": "Creator Playbook · Wang di sebalik jualan",
+"title": "Baucar 12.12 dan paylater: berapa banyak diskaun yang sebenarnya tinggal?",
+"sub": "Satu bakul RM200, caj SPayLater yang disiarkan Shopee Malaysia, dan peraturan BNPL baharu bulan ini. Malaysia, Indonesia dan Filipina dibandingkan, serta cara saya kini menulis harga ansuran dalam post.",
+"by": "Oleh Reka Amorra · 12 Dis 2026 · 8 minit membaca",
+"btn_comment": "Komen di LinkedIn",
+"tldr1": "Barang RM200 dengan baucar RM20 berharga <b>RM180<\/b> jika dibayar sekarang, <b>RM196.20<\/b> dengan pelan 6 bulan SPayLater Malaysia dan <b>RM212.40<\/b> dengan pelan 12 bulan. Jumlah pelan 12 bulan itu lebih tinggi daripada harga sebelum baucar.",
+"tldr2": "Dengan pelan 6 bulan, yang tinggal daripada RM20 hanya <b>RM3.80<\/b>. Satu bil lewat dikenakan RM10 menurut halaman caj Shopee hari ini, jadi sekali terlepas, anda akhirnya membayar lebih daripada RM200.",
+"tldr3": "Malaysia melesenkan penyedia BNPL pertamanya bulan ini: <b>SPayLater pada 4 Disember<\/b> dan TNG Digital pada 8 Disember. Standard pelakuan baharu SKP merangkumi penilaian kemampuan, caj lewat dan cara peniaga memaparkan BNPL.",
+"tldr4": "Indonesia kini mensyaratkan pengguna paylater berumur <b>18 tahun atau sudah berkahwin, dengan pendapatan sekurang-kurangnya Rp3 juta sebulan<\/b>. Filipina mengehadkan kos pinjaman kecil mulai April 2026.",
+"tldr5": "Untuk affiliate: tunjukkan harga bayar sekarang, jumlah bulanan berserta bilangan bulan, dan jumlah keseluruhan. Bukan nombor yang paling kecil sahaja.",
+"intro1": "Hari ini 12.12. Suapan saya penuh dengan baucar, dan di bawah hampir setiap harga ada satu baris kelabu yang lebih kecil: \"atau RM33/bulan\".",
+"intro2": "Saya mahu tahu berapa banyak baucar itu yang masih tinggal selepas semua ansuran dibayar. Jadi saya ambil satu bakul mudah, guna caj SPayLater yang disiarkan Shopee Malaysia, dan kira sendiri. Kemudian saya semak apa yang berubah di Malaysia bulan ini, dan bagaimana Indonesia serta Filipina mengendalikan butang yang sama.",
+"intro3": "Ini bukan nasihat kewangan. Bakul ini contoh, bukan produk sebenar. Bahagian Malaysia dan Indonesia datang daripada pasaran yang saya kenal; lajur Filipina hasil kajian, bukan pengalaman sendiri.",
+"t1v": "RM3.80",
+"t1l": "Yang tinggal daripada baucar RM20 dengan pelan 6 bulan, jika semua bil dibayar tepat masa",
+"t2v": "30.23%",
+"t2l": "Kadar berkesan setahun bagi pelan 6 bulan SPayLater, menurut halaman Shopee Malaysia sendiri",
+"t3v": "173.9 juta",
+"t3l": "Transaksi BNPL di Malaysia dari Januari hingga Jun 2026",
+"tile_note": "Sumber: kiraan saya berdasarkan halaman caj SPayLater Shopee Malaysia; angka Kementerian Kewangan yang dilaporkan The Star, Okt 2026.",
+"s1_h": "Kos sebenar bakul RM200",
+"s1_p1": "Katakan barang itu RM200 dan baucar memotong RM20. Jika bayar sekarang, anda bayar RM180. Seluruh RM20 itu kekal dengan anda.",
+"s1_p2": "Jika anda pilih pelan 6 bulan, Shopee Malaysia mengenakan 1.5% sebulan ke atas RM180, iaitu 9% kesemuanya, atau RM16.20. Enam bayaran RM32.70 berjumlah RM196.20. Anda masih membayar kurang daripada RM200, tetapi yang tinggal daripada RM20 itu hanya RM3.80.",
+"rc_t": "Satu bakul, dua cara bayar",
+"rc_h1": "Di resit",
+"rc_h2": "RM",
+"r1": "Harga sebelum baucar",
+"r2": "Harga selepas baucar, bayar sekarang",
+"r3": "Caj pelan 6 bulan (1.5% × 6 bulan ke atas RM180)",
+"r4": "Jumlah pelan 6 bulan, semua bil tepat masa",
+"r5": "Baki baucar RM20 yang masih tinggal",
+"rc_src": "Bakul contoh saya. Caj daripada halaman caj SPayLater Shopee Malaysia, dibaca pada 11 Disember 2026. Skrin pembayaran anda menunjukkan amaun dan tarikh matang yang tepat.",
+"s1_p3": "Inilah bakul yang sama mengikut pelan yang biasa muncul semasa pembayaran.",
+"ch_t": "Makin panjang pelan, makin sedikit baucar yang tinggal",
+"ch_sub": "Jumlah dibayar untuk barang RM200 dengan baucar RM20, dalam RM",
+"c1": "Harga sebelum baucar",
+"c2": "Bayar sekarang",
+"c3": "3 bulan, 0% (pesanan Shopee yang layak)",
+"c4": "6 bulan",
+"c5": "6 bulan, satu bil lewat",
+"c6": "12 bulan",
+"ch_ref": "Garis putus-putus: RM200, harga sebelum baucar",
+"ch_src": "Kiraan saya daripada halaman caj SPayLater Shopee Malaysia: 0% untuk 3 bulan bagi pembayaran marketplace Shopee yang layak, 1.5% sebulan untuk 6 dan 12 bulan, dan caj lewat RM10 bagi setiap bil lewat. Bar bil lewat mengandaikan satu bil dibayar lewat.",
+"s1_p4": "Dua bar membuat saya berhenti sekejap. Pelan 12 bulan berjumlah RM212.40, iaitu RM12.40 lebih daripada harga sebelum baucar. Bagi pelan 6 bulan pula, satu bil lewat menambah RM10, jadi penjimatan RM3.80 bertukar menjadi bayaran RM6.20 lebih daripada RM200. Shopee juga membekukan akaun SPayLater sehingga amaun tertunggak dijelaskan.",
+"s1_p5": "Kadar 1.5% sebulan kedengaran kecil kerana ia dikira ke atas RM180 penuh selama enam bulan, walaupun sebahagian hutang dibayar balik setiap bulan. Halaman Shopee sendiri meletakkan kadar berkesan pelan 6 bulan pada 30.23% setahun.",
+"wit": "Dulu saya hanya baca nombor besar semasa pembayaran. Sekarang saya baca juga baris kelabu kecil di bawahnya. Kurang seronok, tetapi lebih murah.",
+"s2_h": "Siapa yang membayar baucar",
+"s2_p1": "Baucar tidak semestinya dibayar oleh platform. Panduan penjual 12.12 TikTok Shop Malaysia menunjukkan bagaimana kos setiap baucar dikongsi.",
+"s2_p2": "Ambil baucar 11 hingga 12 Disember: potongan 12%, belanja minimum RM50, had RM14. Pada had itu, penjual dalam Bonus Extra Programme menanggung RM4.20. Penjual di luar program itu menanggung RM9.80. Pembeli tetap nampak potongan RM14 yang sama.",
+"vs_t": "Pembeli dapat potongan RM14 yang sama, bil penjual berbeza",
+"vs_r1": "Penjual dalam Bonus Extra Programme",
+"vs_r2": "Penjual di luar program",
+"vs_s": "Ditanggung penjual",
+"vs_p": "Baki (platform, andaian saya)",
+"vs_src": "Bahagian penjual daripada panduan 12.12 Champion Sale TikTok Shop Malaysia (baucar Set C, 11 hingga 12 Disember). Panduan itu hanya menunjukkan bahagian penjual; saya andaikan platform menanggung bakinya.",
+"s2_p3": "Ini contoh berasingan daripada bakul Shopee tadi. Saya letakkan di sini kerana ia menunjukkan baucar dan ansuran ialah dua urus niaga yang berbeza. Penjual dan platform membayar baucar supaya anda membeli hari ini. Ansuran pula pinjaman daripada syarikat kredit yang mengalihkan sebahagian bil ke bulan-bulan berikutnya.",
+"s2_p4": "Kedua-duanya tidak memberitahu sama ada harga itu yang paling murah untuk barang tersebut. Untuk itu, anda masih perlu membandingkan jumlah keseluruhan, termasuk kos penghantaran, dengan kedai lain.",
+"s2_p5": "Tekaan saya sendiri: apabila penjual menanggung lebih banyak kos baucar, kadar komisen turut terasa. Saya pernah menulis tentang tekanan itu dalam <a class=\"rlink\" data-p=\"affiliate-marketing/fee-squeeze-affiliates/\">Penjual bayar caj platform makin mahal<\/a>.",
+"s3_h": "Malaysia: paylater kini perlukan lesen",
+"s3_p1": "Pada 4 Disember, Monee Capital Malaysia, pengendali SPayLater, menjadi penyedia BNPL pertama yang dilesenkan di bawah Akta Kredit Pengguna 2025. TNG Digital menyusul pada 8 Disember. RTM melaporkan SKP, iaitu Suruhanjaya Kredit Pengguna, menerima 302 permohonan setakat 30 November dan menyasarkan semuanya selesai menjelang suku pertama 2027. Syarikat yang tidak memohon tidak lagi boleh beroperasi mulai 1 Disember.",
+"s3_p2": "Pasaran ini sudah besar. Pada separuh pertama 2026, rakyat Malaysia membuat 173.9 juta transaksi BNPL bernilai RM14.7 bilion, dengan 9.2 juta akaun aktif. Golongan berumur 30 tahun ke bawah membuat 37.9% daripada transaksi itu.",
+"g_t": "Perbelanjaan BNPL di Malaysia berganda dalam 18 bulan",
+"g_sub": "Nilai transaksi BNPL bagi setiap separuh tahun, RM bilion",
+"g1l": "Jul hingga Dis 2024",
+"g2l": "Jan hingga Jun 2025",
+"g3l": "Jul hingga Dis 2025",
+"g4l": "Jan hingga Jun 2026",
+"g_src": "Angka Kementerian Kewangan yang dilaporkan The Star (Ogos 2025 dan Okt 2026). Tinjauan Kestabilan Kewangan Bank Negara memberikan RM11.9 bilion bagi Jul hingga Dis 2025.",
+"s3_p3": "Standard pelakuan SKP dikeluarkan pada 5 Jun 2026, dan penyedia diberi enam bulan untuk mematuhinya. Menurut laporan Malay Mail, inilah bahagian yang menyentuh kita:",
+"rl_h1": "Untuk pembeli",
+"b1": "Penyedia mesti menilai kemampuan anda apabila had kredit melebihi RM1,000.",
+"b2": "Akaun digantung selepas dua bayaran berturut-turut terlepas, sehingga semua tunggakan dijelaskan.",
+"b3": "Caj lewat hanya boleh menampung kos sebenar mengutip ansuran tertunggak, tanpa caj minimum tetap.",
+"rl_h2": "Untuk penjual dan jenama",
+"m1": "Penyedia mesti menghalang peniaga daripada menjadikan BNPL pilihan bayaran lalai semasa pembayaran.",
+"m2": "Jenama yang menawarkan BNPL atas namanya sendiri mesti membuat pendedahan seperti penyedia, dan tidak boleh memberi gambaran bahawa jenama itu dikawal selia SKP.",
+"m3": "Penyedia yang tidak memohon lesen sebelum 30 November tidak lagi boleh menawarkan BNPL.",
+"cols_src": "Sumber: Malay Mail (12 Jun 2026) tentang standard pelakuan; RinggitPlus (27 Nov 2026) tentang tempoh peralihan; RTM (9 Dis 2026) tentang lesen.",
+"s3_p4": "Ada satu lagi angka yang melekat dalam kepala saya. Tinjauan SPayLater dan AKPK pada 2026 ke atas 18,100 pengguna SPayLater mendapati lebih 70% menganggap BNPL satu-satunya pilihan kredit mereka, dan 79.3% berpendapatan RM5,000 sebulan atau kurang. Tinjauan ini hanya meliputi pengguna SPayLater, jadi ia bukan gambaran seluruh pasaran. Namun, ia memberi saya gambaran siapa yang sering membaca post kita ketika berada di skrin pembayaran.",
+"s4_h": "Indonesia dan Filipina: butang sama, peraturan berbeza",
+"s4_p1": "Kebanyakan pembaca saya membeli di Malaysia atau Indonesia, dan makin ramai bertanya tentang Filipina. SPayLater beroperasi di ketiga-tiga negara, tetapi peraturan di sekelilingnya tidak sama.",
+"gl_my": "Malaysia",
+"gl_id": "Indonesia",
+"gl_ph": "Filipina",
+"gl_tag": "hasil kajian",
+"gl_r1": "Siapa yang mengawasi paylater",
+"g1m": "SKP, di bawah Akta Kredit Pengguna 2025",
+"g1i": "OJK",
+"g1p": "SEC (SPayLater dikendalikan SeaMoney Credit)",
+"gl_r2": "Siapa boleh mendaftar",
+"g2m": "Penilaian kemampuan bagi had melebihi RM1,000",
+"g2i": "18 tahun atau berkahwin, pendapatan kasar Rp3 juta sebulan, dengan bukti",
+"g2p": "SPayLater: umur 21 hingga 65 dengan ID yang sah",
+"gl_r3": "Kos ansuran SPayLater",
+"g3m": "1.5% sebulan; 0% untuk 3 bulan bagi pesanan Shopee yang layak",
+"g3i": "Bermula 2.95% untuk 3, 6 dan 12 bulan (Bisnis, Okt 2025)",
+"g3p": "1% hingga 5% sebulan mengikut profil kredit, campur fi pemprosesan",
+"gl_r4": "Bayar lewat",
+"g4m": "RM10 setiap bil lewat menurut halaman Shopee; akaun dibekukan",
+"g4i": "5% daripada bil sebulan (Metro TV, Mac 2026)",
+"g4p": "2.5% hingga 5% sebulan ke atas baki",
+"gl_r5": "Apa yang berubah pada 2026",
+"g5m": "Lesen pertama: SPayLater 4 Dis, TNG Digital 8 Dis",
+"g5i": "Syarat umur dan pendapatan berkuat kuasa selewat-lewatnya 1 Julai 2026",
+"g5p": "Had kos pinjaman kecil jangka pendek mulai 1 April 2026",
+"gl_src": "Sumber: pusat bantuan Shopee Malaysia dan Filipina; PADK OJK No. 2/2026 seperti dilaporkan Kontan dan Fortune IDN; Bisnis.com; Metro TV; Memorandum Circular SEC No. 14 (2025). Pautan penuh di hujung.",
+"s4_p2": "Di Indonesia, peraturan OJK, PADK No. 2/2026, meliputi paylater daripada syarikat pembiayaan. Pengguna mesti berumur sekurang-kurangnya 18 tahun atau sudah berkahwin, dan berpendapatan purata sekurang-kurangnya Rp3 juta sebulan sebelum potongan, dengan slip gaji atau penyata bank sebagai bukti. Jumlah bayaran balik akan dihadkan kepada 40% pendapatan pada 2027 dan 2028, dan 30% mulai 2029. Peraturan ini juga mengehadkan bilangan platform paylater yang boleh digunakan oleh seorang pengguna. Pada November, OJK berkata semua syarikat pembiayaan BNPL sudah melaksanakan semakan umur dan pendapatan.",
+"s4_p3": "Indonesia juga ada POJK No. 6/2026, peraturan untuk influencer kewangan yang dikeluarkan pada 24 Jun 2026. Influencer yang menerima komisen daripada produk kewangan mesti mendedahkannya, dan Bisnis.com melaporkan promosi pinjaman dalam talian dan BNPL juga perlu disertakan amaran bahawa produk itu belum tentu sesuai untuk semua orang. Jika jenama paylater membayar anda untuk mempromosikannya, peraturan ini memang untuk anda.",
+"s4_p4": "Di Filipina, SPayLater dikendalikan oleh SeaMoney Credit dan diawasi SEC. Halaman bantuan Shopee menyatakan faedah bulanan 1% hingga 5% daripada harga barang, bergantung pada profil kredit anda. Bagi pesanan ₱5,000 selama enam bulan, faedahnya ₱300 hingga ₱1,500, belum termasuk fi pemprosesan.",
+"s4_p5": "Had baharu SEC mulai 1 April 2026 mengehadkan faedah nominal kepada 6% sebulan, penalti lewat kepada 5% sebulan, dan jumlah caj kepada 100% daripada amaun yang dipinjam. Had ini meliputi pinjaman ₱10,000 ke bawah dengan tempoh sehingga empat bulan. Bacaan saya, pelan beli-belah enam bulan mungkin berada di luar had itu.",
+"s5_h": "Cara saya menulis harga ansuran dalam post sekarang",
+"s5_p1": "Di sinilah ia menyentuh kerja kita. Apabila kita post sesuatu tawaran, kebanyakan kita menulis nombor paling kecil di skrin, dan biasanya itulah ansuran bulanan. Ia benar, tetapi ia bukan harga penuh.",
+"s5_p2": "Saya tidak menemui peraturan di Malaysia atau Filipina yang memberitahu affiliate cara memaparkan harga ansuran. Standard baharu Malaysia ditulis untuk penyedia dan peniaga. Jadi bahagian ini amalan saya sendiri, bukan undang-undang.",
+"tn_old": "Apa yang saya tulis dulu",
+"tn_new": "Apa yang saya tulis sekarang",
+"o1": "\"RM33 sebulan sahaja!\"",
+"n1": "\"RM180 jika bayar sekarang. Atau RM32.70 sebulan selama 6 bulan, jumlahnya RM196.20.\"",
+"o2": "\"Ansuran 0%\"",
+"n2": "\"0% untuk 3 bulan bagi pesanan Shopee yang layak. Semak pelan anda semasa pembayaran.\"",
+"o3": "\"Paylater, tak perlu bayar hari ini\"",
+"n3": "\"Bayar sekarang, seluruh baucar kekal dengan anda.\"",
+"tn_src": "Contoh saya sendiri, berdasarkan bakul di atas.",
+"s5_p3": "Menunjukkan jumlah penuh mungkin mengurangkan sedikit klik. Saya lebih rela hilang satu klik daripada ada orang rasa tertipu pada bulan keempat.",
+"s6_h": "Apa yang saya buat",
+"s6_note": "Berikut ialah analisis saya sendiri, bukan dapatan daripada sumber.",
+"s6_p1": "Empat daripadanya tabiat saya sendiri. Dua datang terus daripada sumber.",
+"w1_t": "Tunjuk tiga nombor, bukan satu",
+"w1_b": "Harga bayar sekarang, jumlah bulanan berserta bilangan bulan, dan jumlah keseluruhan. Jika post itu pendek, saya kekalkan harga bayar sekarang dan jumlah keseluruhan.",
+"w2_t": "Nyatakan pelan mana yang 0%",
+"w2_b": "\"Ansuran 0%\" pada sepanduk mungkin untuk satu pelan sahaja. Di Shopee Malaysia, ia untuk 3 bulan bagi pesanan marketplace yang layak. Saya sebut pelan dan tempohnya.",
+"w3_t": "Buat semakan 12 bulan",
+"w3_b": "Jika jumlah 12 bulan lebih tinggi daripada harga sebelum baucar, saya tulis dalam post. Bagi bakul contoh saya, RM212.40 berbanding RM200.",
+"w4_t": "Sebut caj lewat",
+"w4_b": "Halaman Shopee Malaysia menunjukkan RM10 bagi bil lewat, dan akaun dibekukan sehingga dijelaskan. Satu ayat tentang ini lebih membantu pembeli daripada satu lagi label \"masa terhad\".",
+"w5_t": "Dahulukan bayar sekarang, bukan paylater",
+"w5_b": "Standard baharu Malaysia menghalang peniaga menjadikan BNPL pilihan bayaran lalai. Saya ikut semangat yang sama dalam post: harga bayar sekarang didahulukan.",
+"w6_t": "Semak lesen dan dedahkan bayaran",
+"w6_b": "Sebelum mempromosikan jenama paylater, saya semak daftar awam SKP di Malaysia. Di Indonesia, POJK No. 6/2026 meminta influencer mendedahkan komisen produk kewangan. Jika jenama paylater membayar saya, saya nyatakannya.",
+"tag_own": "Saya sendiri",
+"tag_src": "Daripada sumber",
+"save_h": "Simpan ini: sebelum anda post harga ansuran",
+"cc1": "Post saya menunjukkan harga bayar sekarang selepas baucar.",
+"cc2": "Jika saya sebut ansuran, saya beri jumlah bulanan, bilangan bulan dan jumlah keseluruhan.",
+"cc3": "Saya nyatakan pelan mana yang 0% dan berapa lama, bukan sekadar \"0%\".",
+"cc4": "Saya sudah semak skrin pembayaran sebenar hari ini, bukan sepanduk kempen sahaja.",
+"cc5": "Jika jenama paylater membayar saya, post itu menyatakannya.",
+"cc6": "Jenama paylater yang saya sebut berlesen atau berdaftar di negara pembaca saya.",
+"s10_h": "Apa yang saya tidak dapat sahkan",
+"u1": "Sama ada caj lewat RM10 Shopee akan berubah. Halaman yang saya baca pada 11 Disember 2026 masih menunjukkannya, sedangkan standard baharu menyatakan caj lewat hanya boleh menampung kos kutipan sebenar, tanpa caj minimum tetap.",
+"u2": "Kadar SPayLater Indonesia. Saya menemui ringkasan media (Bisnis.com, Metro TV) tetapi bukan halaman caj Shopee Indonesia yang terkini, dan ringkasan itu tidak semuanya sama.",
+"u3": "Sama ada had SEC meliputi pelan beli-belah enam bulan di Filipina. Itu bacaan saya tentang had empat bulan, dan lajur Filipina hasil kajian, bukan pengalaman sendiri.",
+"u4": "Siapa yang menanggung baki setiap baucar TikTok Shop. Panduan itu hanya menunjukkan bahagian penjual.",
+"u5": "Sama ada tinjauan SPayLater dan AKPK menggambarkan semua pengguna BNPL. Tinjauan itu hanya meliputi pengguna SPayLater.",
+"rc_h": "Ringkasan saya sebelum ini",
+"rc_intro": "Baru di sini? Ini tulisan saya sebelum ini, disusun mengikut masalah. Pilih yang sesuai dengan minggu anda.",
+"g1": "Peraturan dan keselamatan akaun",
+"g2": "Pendapatan dan komisen",
+"g3": "Pasaran dan platform",
+"g4": "Kandungan dan produk",
+"g5": "Siri pembelajaran",
+"src_h": "Sumber",
+"src_note": "Pautan dibuka dalam bahasa asalnya.",
+"bio": "Reka Amorra menulis ringkasan penyelidikan tentang pemasaran affiliate di Malaysia dan Indonesia, dan kini Filipina.",
+"disc": "Pandangan ini ialah pandangan peribadi saya. Tidak bergabung dengan atau mewakili mana-mana organisasi, termasuk Shopee, SPayLater, TikTok, TNG Digital, SKP, AKPK, OJK atau SEC. Bukan nasihat cukai, undang-undang atau kewangan.",
+"ainote": "Kajian dan penulisan dibantu oleh alat AI. Fakta disemak dengan sumber yang disenaraikan. Bakul contoh, analisis, kad langkah dan senarai semak ialah pandangan saya sendiri.",
+"copy": "© 2026 Reka Amorra, Ringkasan penyelidikan",
+"rv1": "200.00",
+"rv2": "180.00",
+"rv3": "16.20",
+"rv4": "196.20",
+"rv5": "3.80",
+"v1": "200.00",
+"v2": "180.00",
+"v3": "180.00",
+"v4": "196.20",
+"v5": "206.20",
+"v6": "212.40",
+"gv1": "7.1",
+"gv2": "9.3",
+"gv3": "12.0",
+"gv4": "14.7",
+"vsa": "RM4.20",
+"vsb": "RM9.80"
+},
+"id": {
+"kicker": "Creator Playbook · Uang di balik promo",
+"title": "Voucher 12.12 plus paylater: berapa diskon yang benar-benar tersisa?",
+"sub": "Satu keranjang RM200, biaya SPayLater yang dipublikasikan Shopee Malaysia, dan aturan BNPL baru bulan ini. Malaysia, Indonesia, dan Filipina berdampingan, plus cara saya sekarang menulis harga cicilan di postingan.",
+"by": "Oleh Reka Amorra · 12 Des 2026 · 8 menit baca",
+"btn_comment": "Komentar di LinkedIn",
+"tldr1": "Barang RM200 dengan voucher RM20 jadi <b>RM180<\/b> kalau dibayar langsung, <b>RM196,20<\/b> dengan cicilan 6 bulan SPayLater Malaysia, dan <b>RM212,40<\/b> dengan cicilan 12 bulan. Total 12 bulan itu lebih mahal daripada harga sebelum voucher.",
+"tldr2": "Dengan cicilan 6 bulan, sisa voucher RM20 cuma <b>RM3,80<\/b>. Satu tagihan telat kena RM10 menurut halaman biaya Shopee saat ini, jadi sekali lupa, kamu malah bayar lebih dari RM200.",
+"tldr3": "Malaysia memberi izin penyedia BNPL pertamanya bulan ini: <b>SPayLater pada 4 Desember<\/b> dan TNG Digital pada 8 Desember. Standar perilaku baru dari SKP mencakup cek kemampuan bayar, denda telat, dan cara merchant menampilkan BNPL.",
+"tldr4": "Indonesia sekarang mewajibkan pengguna paylater berusia <b>18 tahun atau sudah menikah, dengan penghasilan minimal Rp3 juta sebulan<\/b>. Filipina membatasi biaya pinjaman kecil sejak April 2026.",
+"tldr5": "Untuk affiliate: tampilkan harga bayar langsung, cicilan per bulan beserta jumlah bulannya, dan totalnya. Jangan cuma angka yang paling kecil.",
+"intro1": "Hari ini 12.12. Linimasa saya penuh voucher, dan di bawah hampir setiap harga ada baris abu-abu kecil: \"atau RM33/bulan\".",
+"intro2": "Saya ingin tahu berapa sisa voucher itu setelah semua cicilan lunas. Jadi saya ambil satu keranjang sederhana, pakai biaya SPayLater yang dipublikasikan Shopee Malaysia, lalu hitung sendiri. Setelah itu saya cek apa yang berubah di Malaysia bulan ini, dan bagaimana Indonesia dan Filipina mengatur tombol yang sama.",
+"intro3": "Ini bukan saran keuangan. Keranjangnya contoh, bukan produk sungguhan. Bagian Malaysia dan Indonesia dari pasar yang saya kenal; kolom Filipina hasil riset, bukan pengalaman langsung.",
+"t1v": "RM3,80",
+"t1l": "Sisa voucher RM20 dengan cicilan 6 bulan, kalau semua tagihan dibayar tepat waktu",
+"t2v": "30,23%",
+"t2l": "Tingkat biaya efektif per tahun cicilan 6 bulan SPayLater, menurut halaman Shopee Malaysia sendiri",
+"t3v": "173,9 juta",
+"t3l": "Transaksi BNPL di Malaysia, Januari sampai Juni 2026",
+"tile_note": "Sumber: hitungan saya dari halaman biaya SPayLater Shopee Malaysia; data Kementerian Keuangan Malaysia yang dilaporkan The Star, Okt 2026.",
+"s1_h": "Biaya sebenarnya keranjang RM200",
+"s1_p1": "Misalnya harga barang RM200 dan voucher memotong RM20. Kalau bayar langsung, kamu bayar RM180. RM20 itu utuh di kantongmu.",
+"s1_p2": "Kalau pilih cicilan 6 bulan, Shopee Malaysia mengenakan 1,5% per bulan dari RM180, total 9% atau RM16,20. Enam kali bayar RM32,70 jadinya RM196,20. Kamu masih bayar di bawah RM200, tapi sisa voucher RM20 tinggal RM3,80.",
+"rc_t": "Satu keranjang, dua cara bayar",
+"rc_h1": "Di struk",
+"rc_h2": "RM",
+"r1": "Harga sebelum voucher",
+"r2": "Harga setelah voucher, bayar langsung",
+"r3": "Biaya cicilan 6 bulan (1,5% × 6 bulan dari RM180)",
+"r4": "Total cicilan 6 bulan, semua tagihan tepat waktu",
+"r5": "Sisa voucher RM20",
+"rc_src": "Keranjang contoh saya. Biaya dari halaman biaya SPayLater Shopee Malaysia, dibaca 11 Desember 2026. Layar checkout kamu menampilkan jumlah dan tanggal jatuh tempo yang pasti.",
+"s1_p3": "Ini keranjang yang sama untuk pilihan cicilan yang biasa muncul saat checkout.",
+"ch_t": "Makin panjang tenornya, makin sedikit voucher yang tersisa",
+"ch_sub": "Total bayar untuk barang RM200 dengan voucher RM20, dalam RM",
+"c1": "Harga sebelum voucher",
+"c2": "Bayar langsung",
+"c3": "3 bulan 0% (pesanan Shopee yang memenuhi syarat)",
+"c4": "6 bulan",
+"c5": "6 bulan, satu tagihan telat",
+"c6": "12 bulan",
+"ch_ref": "Garis putus-putus: RM200, harga sebelum voucher",
+"ch_src": "Hitungan saya dari halaman biaya SPayLater Shopee Malaysia: 0% untuk 3 bulan pada checkout marketplace Shopee yang memenuhi syarat, 1,5% per bulan untuk 6 dan 12 bulan, dan denda RM10 per tagihan telat. Batang telat mengasumsikan satu tagihan dibayar telat.",
+"s1_p4": "Dua batang bikin saya berhenti sebentar. Cicilan 12 bulan totalnya RM212,40, atau RM12,40 lebih mahal dari harga sebelum voucher. Lalu di cicilan 6 bulan, satu tagihan telat menambah RM10, jadi hemat RM3,80 berubah jadi bayar RM6,20 lebih dari RM200. Shopee juga membekukan akun SPayLater sampai tunggakan dilunasi.",
+"s1_p5": "Angka 1,5% per bulan terdengar kecil karena dihitung dari RM180 penuh selama enam bulan, padahal sebagian utang sudah kamu bayar tiap bulan. Halaman Shopee sendiri menyebut tingkat biaya efektif cicilan 6 bulan itu 30,23% per tahun.",
+"wit": "Dulu saya cuma baca angka besar saat checkout. Sekarang saya baca juga baris abu-abu kecil di bawahnya. Kurang seru, tapi lebih hemat.",
+"s2_h": "Siapa yang membayar voucher",
+"s2_p1": "Voucher tidak selalu dibayar platform. Panduan penjual 12.12 TikTok Shop Malaysia menunjukkan bagaimana biaya tiap voucher dibagi.",
+"s2_p2": "Ambil voucher 11 sampai 12 Desember: diskon 12%, minimal belanja RM50, maksimal potongan RM14. Pada batas itu, penjual yang ikut Bonus Extra Programme menanggung RM4,20. Penjual yang tidak ikut menanggung RM9,80. Pembeli tetap melihat potongan RM14 yang sama.",
+"vs_t": "Potongan RM14 yang sama untuk pembeli, tagihan berbeda untuk penjual",
+"vs_r1": "Penjual yang ikut Bonus Extra Programme",
+"vs_r2": "Penjual yang tidak ikut",
+"vs_s": "Ditanggung penjual",
+"vs_p": "Sisanya (platform, asumsi saya)",
+"vs_src": "Porsi penjual dari panduan 12.12 Champion Sale TikTok Shop Malaysia (voucher Set C, 11 sampai 12 Desember). Panduan hanya menampilkan porsi penjual; saya berasumsi platform menanggung sisanya.",
+"s2_p3": "Ini contoh terpisah dari keranjang Shopee tadi. Saya taruh di sini karena menunjukkan voucher dan cicilan itu dua transaksi berbeda. Penjual dan platform membayar voucher supaya kamu beli hari ini. Cicilan adalah pinjaman dari perusahaan pembiayaan yang memindahkan sebagian tagihan ke bulan-bulan berikutnya.",
+"s2_p4": "Keduanya tidak memberi tahu apakah harga itu yang termurah untuk barang tersebut. Untuk itu kamu tetap perlu membandingkan totalnya, termasuk ongkir, dengan toko lain.",
+"s2_p5": "Tebakan saya sendiri: kalau penjual menanggung porsi voucher lebih besar, tarif komisi ikut terasa. Saya pernah menulis soal tekanan itu di <a class=\"rlink\" data-p=\"affiliate-marketing/fee-squeeze-affiliates/\">Penjual bayar biaya platform makin mahal<\/a>.",
+"s3_h": "Malaysia: paylater sekarang wajib berizin",
+"s3_p1": "Pada 4 Desember, Monee Capital Malaysia, pengelola SPayLater, menjadi penyedia BNPL pertama yang mendapat izin di bawah Consumer Credit Act 2025. TNG Digital menyusul pada 8 Desember. RTM melaporkan SKP, komisi kredit konsumen Malaysia, menerima 302 permohonan per 30 November dan menargetkan semuanya selesai pada kuartal pertama 2027. Perusahaan yang tidak mengajukan permohonan tidak boleh beroperasi lagi sejak 1 Desember.",
+"s3_p2": "Pasarnya sudah besar. Pada semester pertama 2026, warga Malaysia melakukan 173,9 juta transaksi BNPL senilai RM14,7 miliar, dengan 9,2 juta akun aktif. Pengguna berusia 30 tahun ke bawah menyumbang 37,9% transaksi.",
+"g_t": "Belanja BNPL di Malaysia berlipat dua dalam 18 bulan",
+"g_sub": "Nilai transaksi BNPL per semester, miliar RM",
+"g1l": "Jul sampai Des 2024",
+"g2l": "Jan sampai Jun 2025",
+"g3l": "Jul sampai Des 2025",
+"g4l": "Jan sampai Jun 2026",
+"g_src": "Data Kementerian Keuangan Malaysia yang dilaporkan The Star (Agu 2025 dan Okt 2026). Kajian Stabilitas Keuangan Bank Negara Malaysia menyebut RM11,9 miliar untuk Jul sampai Des 2025.",
+"s3_p3": "Standar perilaku SKP terbit 5 Juni 2026, dengan waktu enam bulan bagi penyedia untuk menyesuaikan. Menurut laporan Malay Mail, ini bagian yang menyentuh kita:",
+"rl_h1": "Untuk pembeli",
+"b1": "Penyedia wajib mengecek kemampuan bayar kalau limitmu di atas RM1.000.",
+"b2": "Akun dibekukan setelah dua kali berturut-turut tidak membayar, sampai semua tunggakan lunas.",
+"b3": "Denda telat hanya boleh menutup biaya nyata menagih cicilan yang tertunggak, tanpa denda minimum tetap.",
+"rl_h2": "Untuk penjual dan brand",
+"m1": "Penyedia wajib mencegah merchant menjadikan BNPL pilihan bayar default saat checkout.",
+"m2": "Brand yang menawarkan BNPL atas namanya sendiri wajib mengungkapkannya seperti penyedia, dan tidak boleh memberi kesan brand itu diawasi SKP.",
+"m3": "Penyedia yang tidak mengajukan izin sebelum 30 November tidak boleh lagi menawarkan BNPL.",
+"cols_src": "Sumber: Malay Mail (12 Jun 2026) soal standar perilaku; RinggitPlus (27 Nov 2026) soal masa transisi; RTM (9 Des 2026) soal izin.",
+"s3_p4": "Ada satu angka lagi yang terus teringat. Survei SPayLater dan AKPK tahun 2026 terhadap 18.100 pengguna SPayLater menemukan lebih dari 70% menganggap BNPL satu-satunya pilihan kredit mereka, dan 79,3% berpenghasilan RM5.000 sebulan atau kurang. Survei ini hanya mencakup pengguna SPayLater, jadi bukan gambaran seluruh pasar. Tapi dari situ saya tahu siapa yang sering membaca postingan kita saat berada di layar checkout.",
+"s4_h": "Indonesia dan Filipina: tombolnya sama, aturannya beda",
+"s4_p1": "Sebagian besar pembaca saya belanja di Malaysia atau Indonesia, dan makin banyak yang bertanya soal Filipina. SPayLater ada di ketiga negara, tapi aturan di sekitarnya tidak sama.",
+"gl_my": "Malaysia",
+"gl_id": "Indonesia",
+"gl_ph": "Filipina",
+"gl_tag": "hasil riset",
+"gl_r1": "Siapa yang mengawasi paylater",
+"g1m": "SKP, di bawah Consumer Credit Act 2025",
+"g1i": "OJK",
+"g1p": "SEC (SPayLater dikelola SeaMoney Credit)",
+"gl_r2": "Siapa yang boleh daftar",
+"g2m": "Cek kemampuan bayar untuk limit di atas RM1.000",
+"g2i": "18 tahun atau menikah, penghasilan bruto Rp3 juta sebulan, dengan bukti",
+"g2p": "SPayLater: usia 21 sampai 65 dengan ID yang sah",
+"gl_r3": "Biaya cicilan SPayLater",
+"g3m": "1,5% per bulan; 0% untuk 3 bulan pada pesanan Shopee yang memenuhi syarat",
+"g3i": "Mulai 2,95% untuk 3, 6, dan 12 bulan (Bisnis, Okt 2025)",
+"g3p": "1% sampai 5% per bulan sesuai profil kredit, plus biaya pemrosesan",
+"gl_r4": "Kalau telat bayar",
+"g4m": "RM10 per tagihan telat menurut halaman Shopee; akun dibekukan",
+"g4i": "5% dari tagihan per bulan (Metro TV, Mar 2026)",
+"g4p": "2,5% sampai 5% per bulan dari sisa utang",
+"gl_r5": "Yang berubah di 2026",
+"g5m": "Izin pertama: SPayLater 4 Des, TNG Digital 8 Des",
+"g5i": "Aturan usia dan penghasilan berlaku paling lambat 1 Juli 2026",
+"g5p": "Batas biaya pinjaman kecil jangka pendek sejak 1 April 2026",
+"gl_src": "Sumber: pusat bantuan Shopee Malaysia dan Filipina; PADK OJK No. 2/2026 seperti dilaporkan Kontan dan Fortune IDN; Bisnis.com; Metro TV; SEC Memorandum Circular No. 14 (2025). Tautan lengkap di bagian akhir.",
+"s4_p2": "Di Indonesia, aturan OJK PADK No. 2/2026 berlaku untuk paylater dari perusahaan pembiayaan. Pengguna minimal berusia 18 tahun atau sudah menikah, dan berpenghasilan bruto rata-rata minimal Rp3 juta sebulan, dibuktikan dengan slip gaji atau mutasi rekening. Total cicilan akan dibatasi 40% dari penghasilan pada 2027 dan 2028, lalu 30% mulai 2029. Aturan ini juga membatasi berapa banyak platform paylater yang boleh dipakai satu orang. Pada November, OJK menyatakan semua perusahaan pembiayaan BNPL sudah menerapkan cek usia dan penghasilan.",
+"s4_p3": "Indonesia juga punya POJK No. 6/2026, aturan untuk influencer keuangan yang terbit 24 Juni 2026. Influencer yang dapat komisi dari produk keuangan wajib mengungkapkannya, dan Bisnis.com melaporkan promosi pinjol dan BNPL juga wajib disertai peringatan bahwa produknya belum tentu cocok untuk semua orang. Kalau brand paylater membayarmu untuk mempromosikannya, aturan ini memang untukmu.",
+"s4_p4": "Di Filipina, SPayLater dikelola SeaMoney Credit dan diawasi SEC. Halaman bantuan Shopee menyebut bunga bulanan 1% sampai 5% dari harga barang, tergantung profil kreditmu. Untuk pesanan ₱5.000 selama enam bulan, bunganya ₱300 sampai ₱1.500, belum termasuk biaya pemrosesan.",
+"s4_p5": "Batas baru SEC sejak 1 April 2026 membatasi bunga nominal 6% per bulan, denda telat 5% per bulan, dan total biaya maksimal 100% dari jumlah pinjaman. Batas ini berlaku untuk pinjaman ₱10.000 ke bawah dengan tenor sampai empat bulan. Menurut tafsiran saya, cicilan belanja enam bulan bisa jadi berada di luar batas itu.",
+"s5_h": "Cara saya menulis harga cicilan di postingan sekarang",
+"s5_p1": "Di sinilah urusannya dengan pekerjaan kita. Saat posting promo, kebanyakan dari kita menulis angka terkecil di layar, dan itu biasanya cicilan bulanan. Angkanya benar, tapi bukan harga lengkapnya.",
+"s5_p2": "Saya tidak menemukan aturan di Malaysia atau Filipina yang mengatur cara affiliate menampilkan harga cicilan. Standar baru Malaysia ditulis untuk penyedia dan merchant. Jadi bagian ini kebiasaan saya sendiri, bukan hukum.",
+"tn_old": "Yang dulu saya tulis",
+"tn_new": "Yang sekarang saya tulis",
+"o1": "\"Cuma RM33 sebulan!\"",
+"n1": "\"RM180 kalau bayar langsung. Atau RM32,70 sebulan selama 6 bulan, totalnya RM196,20.\"",
+"o2": "\"Cicilan 0%\"",
+"n2": "\"0% untuk 3 bulan pada pesanan Shopee yang memenuhi syarat. Cek pilihanmu saat checkout.\"",
+"o3": "\"Paylater aja, hari ini gak usah bayar\"",
+"n3": "\"Bayar langsung, voucher utuh buat kamu.\"",
+"tn_src": "Contoh dari saya, berdasarkan keranjang di atas.",
+"s5_p3": "Menampilkan total mungkin mengurangi beberapa klik. Saya lebih baik kehilangan satu klik daripada ada yang merasa tertipu di bulan keempat.",
+"s6_h": "Yang saya lakukan",
+"s6_note": "Berikut ini analisis saya sendiri, bukan temuan dari sumber.",
+"s6_p1": "Empat di antaranya kebiasaan saya sendiri. Dua langsung dari sumber.",
+"w1_t": "Tampilkan tiga angka, bukan satu",
+"w1_b": "Harga bayar langsung, cicilan per bulan beserta jumlah bulannya, dan totalnya. Kalau postingannya pendek, saya pertahankan harga bayar langsung dan totalnya.",
+"w2_t": "Sebutkan cicilan mana yang 0%",
+"w2_b": "\"Cicilan 0%\" di banner bisa jadi cuma untuk satu pilihan. Di Shopee Malaysia, itu 3 bulan untuk pesanan marketplace yang memenuhi syarat. Saya sebut tenornya dengan jelas.",
+"w3_t": "Cek total 12 bulan",
+"w3_b": "Kalau total 12 bulan lebih mahal dari harga sebelum voucher, saya tulis di postingan. Di keranjang contoh saya, RM212,40 dibanding RM200.",
+"w4_t": "Sebut denda telat",
+"w4_b": "Halaman Shopee Malaysia menyebut RM10 untuk tagihan telat, dan akun dibekukan sampai lunas. Satu kalimat soal ini lebih membantu pembeli daripada satu lagi label \"waktu terbatas\".",
+"w5_t": "Dahulukan bayar langsung, bukan paylater",
+"w5_b": "Standar baru Malaysia melarang merchant menjadikan BNPL pilihan bayar default. Saya pakai semangat yang sama di postingan: harga bayar langsung ditulis lebih dulu.",
+"w6_t": "Cek izin dan ungkapkan bayaran",
+"w6_b": "Sebelum mempromosikan brand paylater, saya cek daftar publik SKP di Malaysia. Di Indonesia, POJK No. 6/2026 meminta influencer mengungkapkan komisi dari produk keuangan. Kalau brand paylater membayar saya, saya bilang terus terang.",
+"tag_own": "Dari saya",
+"tag_src": "Dari sumber",
+"save_h": "Simpan ini: sebelum posting harga cicilan",
+"cc1": "Postingan saya menampilkan harga bayar langsung setelah voucher.",
+"cc2": "Kalau saya menyebut cicilan, saya cantumkan cicilan per bulan, jumlah bulan, dan totalnya.",
+"cc3": "Saya sebut cicilan mana yang 0% dan berapa lama, bukan cuma \"0%\".",
+"cc4": "Saya sudah cek layar checkout yang asli hari ini, bukan cuma banner kampanye.",
+"cc5": "Kalau brand paylater membayar saya, postingannya menyebutkan itu.",
+"cc6": "Brand paylater yang saya sebut berizin atau terdaftar di negara pembaca saya.",
+"s10_h": "Yang belum bisa saya pastikan",
+"u1": "Apakah denda telat RM10 Shopee akan berubah. Halaman yang saya baca pada 11 Desember 2026 masih mencantumkannya, sementara standar baru menyebut denda telat hanya boleh menutup biaya penagihan nyata, tanpa denda minimum tetap.",
+"u2": "Tarif SPayLater Indonesia. Saya menemukan ringkasan media (Bisnis.com, Metro TV) tapi tidak menemukan halaman biaya Shopee Indonesia yang terbaru, dan ringkasan itu tidak semuanya sama.",
+"u3": "Apakah batas SEC mencakup cicilan belanja enam bulan di Filipina. Itu tafsiran saya soal batas empat bulan, dan kolom Filipina hasil riset, bukan pengalaman langsung.",
+"u4": "Siapa yang menanggung sisa tiap voucher TikTok Shop. Panduannya hanya menampilkan porsi penjual.",
+"u5": "Apakah survei SPayLater dan AKPK menggambarkan semua pengguna BNPL. Survei itu hanya mencakup pengguna SPayLater.",
+"rc_h": "Ringkasan saya sebelumnya",
+"rc_intro": "Baru di sini? Ini tulisan saya sebelumnya, dikelompokkan per masalah. Pilih yang cocok dengan minggumu.",
+"g1": "Aturan dan keamanan akun",
+"g2": "Uang dan komisi",
+"g3": "Pasar dan platform",
+"g4": "Konten dan produk",
+"g5": "Seri belajar",
+"src_h": "Sumber",
+"src_note": "Tautan dibuka dalam bahasa aslinya.",
+"bio": "Reka Amorra menulis ringkasan riset tentang affiliate marketing di Malaysia dan Indonesia, dan sekarang Filipina.",
+"disc": "Ini pendapat pribadi saya. Tidak berafiliasi dengan atau mewakili organisasi mana pun, termasuk Shopee, SPayLater, TikTok, TNG Digital, SKP, AKPK, OJK, atau SEC. Bukan saran pajak, hukum, atau keuangan.",
+"ainote": "Riset dan penulisan dibantu alat AI. Fakta dicek dengan sumber yang dicantumkan. Keranjang contoh, analisis, kartu langkah, dan checklist adalah pendapat saya sendiri.",
+"copy": "© 2026 Reka Amorra, Ringkasan riset",
+"rv1": "200,00",
+"rv2": "180,00",
+"rv3": "16,20",
+"rv4": "196,20",
+"rv5": "3,80",
+"v1": "200,00",
+"v2": "180,00",
+"v3": "180,00",
+"v4": "196,20",
+"v5": "206,20",
+"v6": "212,40",
+"gv1": "7,1",
+"gv2": "9,3",
+"gv3": "12,0",
+"gv4": "14,7",
+"vsa": "RM4,20",
+"vsb": "RM9,80"
+}
+};
+
+var R = [
+{g:1,p:"affiliate-marketing/competition-law-affiliates/",
+ en:["Malaysia's competition law changed on 1 December. Here is what affiliates and resellers should check.","Price chats in seller groups, fixed resale prices and agent zones."],
+ bm:["Akta Persaingan Malaysia berubah pada 1 Disember. Ini perkara yang perlu disemak oleh affiliate dan reseller.","Sembang harga dalam kumpulan penjual, harga jualan tetap dan zon ejen."],
+ id:["UU Persaingan Malaysia berubah per 1 Desember. Ini yang perlu dicek affiliate dan reseller.","Obrolan harga di grup penjual, harga jual tetap, dan zona agen."],
+ zh:["马来西亚竞争法12月1日起修订生效。联盟营销者和转售商要检查这些事。","卖家群里的价格讨论、固定转售价和代理区域。"]},
+{g:1,p:"affiliate-marketing/tiktok-affiliate-rules-2026/",
+ en:["TikTok Shop affiliate rules, one year on","How accounts lose access, the commission squeeze and tax tracking."],
+ bm:["Peraturan affiliate TikTok Shop, setahun kemudian","Bagaimana akaun hilang akses, komisen makin mengecil dan rekod cukai."],
+ id:["Aturan affiliate TikTok Shop, setahun kemudian","Bagaimana akun kehilangan akses, komisi yang makin tipis, dan pencatatan pajak."],
+ zh:["TikTok Shop联盟规则，一年回顾","账号怎么失去资格、佣金被压缩，以及税务记录。"]},
+{g:1,p:"affiliate-marketing/affiliate-planner/",
+ en:["How close is my account to a ban?","A planner for TikTok Shop, Shopee and Lazada, with a self-check list."],
+ bm:["Berapa kesalahan lagi sebelum akaun saya kena ban?","Perancang untuk TikTok Shop, Shopee dan Lazada, dengan senarai semak diri."],
+ id:["Seberapa dekat akun saya dengan banned?","Planner untuk TikTok Shop, Shopee, dan Lazada, lengkap dengan cek mandiri."],
+ zh:["我的账号离封号还有多远？","适用于TikTok Shop、Shopee和Lazada的规划工具，附自查清单。"]},
+{g:1,p:"affiliate-marketing/youtube-inauthentic-content/",
+ en:["What YouTube will not pay for","The three kinds of videos YouTube will not pay for in 2026, with a flowchart."],
+ bm:["Apa yang YouTube tak akan bayar","Tiga jenis video yang YouTube tidak bayar pada 2026, dengan carta alir."],
+ id:["Apa yang tidak dibayar YouTube","Tiga jenis video yang tidak dibayar YouTube di 2026, dengan diagram alur."],
+ zh:["YouTube不会付钱的视频","2026年YouTube不付钱的三种视频，附流程图。"]},
+{g:1,p:"affiliate-marketing/calm-under-platform-change/",
+ en:["Platform changed the rules again?","Three small moves in your head for the first minute after a rule change."],
+ bm:["Platform tukar peraturan lagi?","Tiga langkah kecil dalam kepala untuk minit pertama selepas peraturan berubah."],
+ id:["Platform ganti aturan lagi?","Tiga langkah kecil di kepala untuk menit pertama setelah aturan berubah."],
+ zh:["平台又改规则了？","规则一变，最初一分钟里可以在脑中做的三件小事。"]},
+{g:2,p:"affiliate-marketing/commission-only-do-the-sums/",
+ en:["Before you say yes to commission-only, do the sums","How to read a commission-only deal before you sign."],
+ bm:["Sebelum setuju dengan komisen sahaja, kira dulu","Cara membaca tawaran komisen sahaja sebelum menandatanganinya."],
+ id:["Sebelum setuju komisi saja, hitung dulu","Cara membaca tawaran komisi saja sebelum tanda tangan."],
+ zh:["答应纯佣金合作之前，先算一算","签约前怎么看纯佣金的合作条件。"]},
+{g:2,p:"affiliate-marketing/why-commission-is-zero/",
+ en:["It sold. So why is my commission zero?","Where commission disappears between the sale and your bank account."],
+ bm:["Dah laku. Kenapa komisen saya kosong?","Di mana komisen hilang antara jualan dan akaun bank anda."],
+ id:["Sudah laku. Kenapa komisiku nol?","Di mana komisi hilang antara penjualan dan rekening bankmu."],
+ zh:["卖出去了，为什么佣金是零？","从成交到入账之间，佣金在哪里消失。"]},
+{g:2,p:"affiliate-marketing/fee-squeeze-affiliates/",
+ en:["Sellers are paying platforms more. Will affiliates feel it?","Seller fee rises in 2026 and what to check before 12.12."],
+ bm:["Penjual bayar caj platform makin mahal","Kenaikan caj penjual pada 2026 dan apa yang perlu disemak sebelum 12.12."],
+ id:["Penjual bayar biaya platform makin mahal","Kenaikan biaya penjual di 2026 dan apa yang perlu dicek sebelum 12.12."],
+ zh:["卖家向平台付的费用变高了","2026年卖家费用上涨，以及12.12前要查什么。"]},
+{g:3,p:"affiliate-marketing/philippines-part-1/",
+ en:["The Philippines buys more online than Malaysia. Here is how I would start there as an affiliate.","Part 1: the market, the platforms, the rules and four ways in."],
+ bm:["Filipina berbelanja dalam talian lebih banyak daripada Malaysia. Ini cara saya akan bermula di sana sebagai affiliate.","Bahagian 1: pasaran, platform, peraturan dan empat jalan masuk."],
+ id:["Orang Filipina belanja online lebih banyak dari Malaysia. Ini cara saya akan mulai di sana sebagai affiliate.","Bagian 1: pasar, platform, aturan, dan empat jalan masuk."],
+ zh:["菲律宾人的网购比马来西亚还多。如果我要在那里做联盟营销，我会这样开始。","第1部分：市场、平台、规则和四条入门路径。"]},
+{g:3,p:"affiliate-marketing/china-live-selling-shift/",
+ en:["Live selling in China has grown up","What changed in China and what it may mean for affiliates here."],
+ bm:["Jualan live di China sudah matang","Apa yang berubah di China dan maksudnya bagi affiliate di sini."],
+ id:["Jualan live di China sudah dewasa","Apa yang berubah di China dan artinya buat affiliate di sini."],
+ zh:["中国的直播带货已经成熟了","中国发生了哪些变化，对这里的联盟营销者意味着什么。"]},
+{g:3,p:"affiliate-marketing/tiktok-shop-app/",
+ en:["TikTok Shop now has its own app","What we know, what nobody has said about commission, and what to check."],
+ bm:["TikTok Shop kini ada aplikasi sendiri","Apa yang kita tahu, apa yang belum dijelaskan tentang komisen, dan apa yang perlu disemak."],
+ id:["TikTok Shop sekarang punya aplikasi sendiri","Yang sudah diketahui, yang belum dijelaskan soal komisi, dan apa yang perlu dicek."],
+ zh:["TikTok Shop有了自己的App","已知的事、佣金还没说清楚的地方，以及要查什么。"]},
+{g:3,p:"affiliate-marketing/1212-affiliate-plan/",
+ en:["12.12 is two weeks away. Here is my plan as an affiliate.","Last year's 12.12 calendar, what sold, and a two-week plan."],
+ bm:["12.12 tinggal dua minggu. Ini rancangan saya sebagai affiliate.","Kalendar 12.12 tahun lepas, apa yang laris, dan rancangan dua minggu."],
+ id:["12.12 tinggal dua minggu. Ini rencana saya sebagai affiliate.","Kalender 12.12 tahun lalu, apa yang laku, dan rencana dua minggu."],
+ zh:["距离12.12还有两周，这是我作为联盟营销者的计划","去年的12.12日历、热卖商品和两周计划。"]},
+{g:3,p:"affiliate-marketing/affiliate-malaysia-indonesia/",
+ en:["Two markets, two rulebooks","Market size, platforms, commissions and new rules in Malaysia and Indonesia."],
+ bm:["Dua pasaran, dua buku peraturan","Saiz pasaran, platform, komisen dan peraturan baharu di Malaysia dan Indonesia."],
+ id:["Dua pasar, dua buku aturan","Ukuran pasar, platform, komisi, dan aturan baru di Malaysia dan Indonesia."],
+ zh:["两个市场，两套规则","马来西亚和印尼的市场规模、平台、佣金和新规。"]},
+{g:3,p:"affiliate-marketing/platform-link-map/",
+ en:["Which marketplace links to which platform","A tappable map of how Shopee, Lazada and TikTok Shop link to social apps."],
+ bm:["Marketplace mana berhubung dengan platform mana","Peta yang boleh ditekan tentang hubungan Shopee, Lazada dan TikTok Shop dengan aplikasi sosial."],
+ id:["Marketplace mana terhubung ke platform mana","Peta interaktif cara Shopee, Lazada, dan TikTok Shop terhubung ke aplikasi sosial."],
+ zh:["哪个电商平台连到哪个社交平台","可点按的地图：Shopee、Lazada和TikTok Shop如何连接社交App。"]},
+{g:3,p:"affiliate-marketing/shopee-instagram-affiliate/",
+ en:["Shopee affiliate on Instagram","What you need, how to connect, and what Shopee has not said yet."],
+ bm:["Affiliate Shopee di Instagram","Apa yang diperlukan, cara menyambung, dan apa yang Shopee belum jelaskan."],
+ id:["Affiliate Shopee di Instagram","Apa yang dibutuhkan, cara menghubungkan, dan apa yang belum dijelaskan Shopee."],
+ zh:["在Instagram做Shopee联盟","需要什么、怎么连接，以及Shopee还没说清楚的地方。"]},
+{g:4,p:"affiliate-marketing/story-posts-research/",
+ en:["Story posts that help you sell","Four story post types, examples to edit and a 4-week plan."],
+ bm:["Post cerita yang membantu anda menjual","Empat jenis post cerita, contoh untuk disunting dan rancangan 4 minggu."],
+ id:["Postingan cerita yang membantu jualan","Empat jenis postingan cerita, contoh untuk diedit, dan rencana 4 minggu."],
+ zh:["帮你卖货的故事帖","四种故事帖、可改的范例和4周计划。"]},
+{g:4,p:"affiliate-marketing/where-affiliate-products-come-from/",
+ en:["Where do affiliate products come from?","How affiliates who last find their products and samples."],
+ bm:["Dari mana datangnya produk affiliate?","Bagaimana affiliate yang bertahan lama mendapat produk dan sampel."],
+ id:["Dari mana produk affiliate berasal?","Bagaimana affiliate yang bertahan lama mendapatkan produk dan sampel."],
+ zh:["联盟商品从哪里来？","做得长久的联盟营销者怎么找到商品和样品。"]},
+{g:5,p:"https://rekaamorra.github.io/learning-series/finance/indonesia-2026-market-sell-off/",
+ en:["Indonesia 2026: crisis prices, but a crisis economy?","A learner's read on the fall in Jakarta's stock index."],
+ bm:["Indonesia 2026: harga krisis, tetapi ekonomi krisis?","Bacaan seorang pelajar tentang kejatuhan indeks saham Jakarta."],
+ id:["Indonesia 2026: harga krisis, tapi ekonomi krisis?","Catatan pembelajar tentang jatuhnya indeks saham Jakarta."],
+ zh:["2026年印尼：危机价格，但真是危机经济吗？","一个学习者对雅加达股指下跌的解读。"]},
+{g:5,p:"https://rekaamorra.github.io/learning-series/finance/three-envelopes/",
+ en:["Three envelopes from 2000","What 26 years of US, Malaysian and Indonesian stocks teach."],
+ bm:["Tiga sampul surat dari tahun 2000","Pelajaran daripada 26 tahun saham AS, Malaysia dan Indonesia."],
+ id:["Tiga amplop dari tahun 2000","Pelajaran dari 26 tahun saham AS, Malaysia, dan Indonesia."],
+ zh:["来自2000年的三个信封","美国、马来西亚和印尼股市26年的启示。"]},
+{g:5,p:"https://rekaamorra.github.io/learning-series/finance/first-100k/",
+ en:["Why is the first $100,000 the hardest?","Charlie Munger's rule for building capital, in boxes and arrows."],
+ bm:["Kenapa $100,000 pertama paling susah?","Prinsip Charlie Munger tentang membina modal, dalam kotak dan anak panah."],
+ id:["Kenapa $100.000 pertama paling sulit?","Prinsip Charlie Munger soal membangun modal, digambar dengan kotak dan panah."],
+ zh:["为什么第一个10万美元最难？","用方框和箭头画出查理·芒格的资本积累法则。"]},
+{g:5,p:"https://rekaamorra.github.io/learning-series/social-studies/three-democracies/",
+ en:["Three democracies, three ways to fail","The US, Malaysia and Indonesia compared."],
+ bm:["Tiga demokrasi, tiga cara gagal","Perbandingan AS, Malaysia dan Indonesia."],
+ id:["Tiga demokrasi, tiga cara gagal","Perbandingan AS, Malaysia, dan Indonesia."],
+ zh:["三种民主，三种失败方式","比较美国、马来西亚和印尼。"]},
+{g:5,p:"https://rekaamorra.github.io/learning-series/finance/wash-dirty-money-22-ways/",
+ en:["22 ways to wash dirty money","What the law in Malaysia and Indonesia says, with real cases."],
+ bm:["22 cara mencuci wang haram","Apa kata undang-undang di Malaysia dan Indonesia, dengan kes sebenar."],
+ id:["22 cara mencuci uang kotor","Apa kata hukum di Malaysia dan Indonesia, dengan kasus nyata."],
+ zh:["洗黑钱的22种方式","马来西亚和印尼的法律怎么说，附真实案例。"]},
+{g:5,p:"https://rekaamorra.github.io/learning-series/psychology/bedtime-reset/",
+ en:["The 9-minute bedtime reset","A pen-and-paper routine before sleep, with a 7-day practice."],
+ bm:["Reset 9 minit sebelum tidur","Rutin pen dan kertas sebelum tidur, dengan latihan 7 hari."],
+ id:["Reset 9 menit sebelum tidur","Rutinitas pena dan kertas sebelum tidur, dengan latihan 7 hari."],
+ zh:["睡前9分钟重置","睡前用纸笔做的小练习，附7天实践。"]},
+{g:5,p:"https://rekaamorra.github.io/learning-series/finance/buffett-florida-1998/",
+ en:["Would you buy 10% of your own lifetime earnings?","Warren Buffett's 1998 University of Florida lecture, in plain words."],
+ bm:["Adakah anda akan membeli 10% pendapatan seumur hidup anda sendiri?","Syarahan Warren Buffett di University of Florida pada 1998, dalam bahasa mudah."],
+ id:["Maukah kamu membeli 10% penghasilan seumur hidupmu sendiri?","Kuliah Warren Buffett di University of Florida tahun 1998, dengan bahasa sederhana."],
+ zh:["你会买下自己一生收入的10%吗？","用简单的话讲沃伦·巴菲特1998年在佛罗里达大学的演讲。"]}
+];
+
+var HTML_LANG = {en:"en", bm:"ms", id:"id"};
+function linkLang(l){ return l; }
+var cur = "en";
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+function url(p){ return /^https?:/.test(p) ? p : BASE + p; }
+
+function renderRecap(l){
+  var box = document.getElementById("recap");
+  var out = "";
+  for(var g=1; g<=5; g++){
+    out += '<div class="rgroup g'+g+'"><h3>'+esc(D[l]["g"+g])+'</h3><ul>';
+    for(var i=0;i<R.length;i++){
+      if(R[i].g!==g) continue;
+      var t = R[i][l] || R[i].en;
+      out += '<li><a href="'+url(R[i].p)+'#'+linkLang(l)+'" target="_blank" rel="noopener">'+esc(t[0])+'</a><span>'+esc(t[1])+'</span></li>';
+    }
+    out += '</ul></div>';
+  }
+  box.innerHTML = out;
+}
+
+function fixLinks(l){
+  var a = document.querySelectorAll("a.rlink");
+  for(var i=0;i<a.length;i++){
+    a[i].href = url(a[i].getAttribute("data-p")) + "#" + linkLang(l);
+    a[i].target = "_blank"; a[i].rel = "noopener";
+  }
+}
+
+// LinkedIn comment buttons
+function setLi(){
+  var u = LINKEDIN_POST_URL || "https://www.linkedin.com/";
+  var a = document.querySelectorAll(".li-link");
+  for(var i=0;i<a.length;i++) a[i].href = u;
+}
+
+function apply(l){
+  if(!D[l]) l = "en";
+  cur = l;
+  document.documentElement.lang = HTML_LANG[l];
+  var els = document.querySelectorAll("[data-k]");
+  for(var i=0;i<els.length;i++){
+    var k = els[i].getAttribute("data-k");
+    if(D[l][k] !== undefined) els[i].innerHTML = D[l][k];
+  }
+  document.title = D[l].title;
+  var bs = document.querySelectorAll("#langs button");
+  for(var j=0;j<bs.length;j++){ bs[j].className = (bs[j].getAttribute("data-l")===l) ? "on" : ""; }
+  renderRecap(l);
+  fixLinks(l);
+  setLi();
+  try{ history.replaceState(null,"","#"+l); }catch(e){}
+}
+
+document.getElementById("langs").addEventListener("click", function(e){
+  var b = e.target.closest("button");
+  if(b) apply(b.getAttribute("data-l"));
+});
+
+var h = (location.hash || "").replace("#","");
+apply(D[h] ? h : "en");
+
+// Checklist: remembered on this device only (light convenience)
+(function(){
+  var KEY = "reka-voucher-paylater-checklist";
+  var boxes = document.querySelectorAll(".chk input");
+  var saved = {};
+  try{ saved = JSON.parse(localStorage.getItem(KEY)||"{}"); }catch(e){}
+  for(var i=0;i<boxes.length;i++){
+    (function(b){
+      var id = b.getAttribute("data-i");
+      b.checked = !!saved[id];
+      b.addEventListener("change", function(){
+        saved[id] = b.checked;
+        try{ localStorage.setItem(KEY, JSON.stringify(saved)); }catch(e){}
+      });
+    })(boxes[i]);
+  }
+})();
+
+</script>
+
+</body>
+</html>
