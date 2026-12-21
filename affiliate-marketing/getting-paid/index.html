@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where your commission goes before it reaches you | Reka Amorra</title>
+<meta name="description" content="Getting paid as an affiliate in Malaysia, Indonesia and the Philippines: middlemen, commission caps and tax paperwork. A practical brief by Reka Amorra.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Where your commission goes before it reaches you">
+<meta property="og:description" content="Middlemen in Malaysia, fixed caps in Indonesia, tax paperwork in the Philippines. What happens between 'sale confirmed' and your bank account.">
+<meta property="og:url" content="https://rekaamorra.github.io/research-briefs/affiliate-marketing/getting-paid/">
+<meta name="author" content="Reka Amorra">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f2a37;--muted:#5b6b7b;--accent:#2563a8;--line:#e6ebf1;--sky:#eef5fc;--mint:#eaf7f0;--blush:#fdeff1;--lav:#f3effb;--red:#b42318;--green:#16794a;--violet:#6941c6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+h1,h2,h3,.brand,.tile b,.step b{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+a{color:var(--accent)}
+.topbar{position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);z-index:5}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+.brand{font-weight:800;font-size:16px;letter-spacing:.2px}
+.brand span{color:var(--muted);font-weight:600}
+.langs{display:flex;gap:4px;background:var(--sky);padding:4px;border-radius:999px}
+.langs button{border:0;background:transparent;font:600 13px Inter,sans-serif;color:var(--muted);padding:6px 12px;border-radius:999px;cursor:pointer}
+.langs button.on{background:#fff;color:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+article{display:none}
+article.on{display:block}
+.kicker{margin:36px 0 10px;color:var(--accent);font:700 12px Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase}
+h1{font-size:40px;line-height:1.15;font-weight:800;margin:0 0 14px;letter-spacing:-.5px}
+.stand{color:var(--muted);font-size:19px;margin:0 0 16px}
+.byline{font-size:14px;color:var(--muted);padding-bottom:16px;border-bottom:3px solid var(--ink);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
+.byline strong{color:var(--ink)}
+.li-btn{display:inline-flex;align-items:center;gap:8px;background:#0a66c2;color:#fff;text-decoration:none;font:600 14px Inter,sans-serif;padding:8px 14px;border-radius:999px}
+.li-btn svg{width:16px;height:16px;fill:#fff}
+.li-row{margin:28px 0;text-align:center}
+.tldr{background:var(--sky);border-radius:18px;padding:20px 22px;margin:26px 0}
+.badge{display:inline-block;font:700 11px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--accent);color:#fff;margin-bottom:8px}
+.tldr ul{margin:6px 0 0;padding-left:20px}
+.tldr li{margin:6px 0}
+h2{font-size:26px;line-height:1.25;margin:44px 0 12px;display:flex;gap:12px;align-items:flex-start}
+h2 .num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+h3{font-size:19px;margin:26px 0 8px}
+p{margin:0 0 14px}
+.box{border-radius:16px;padding:16px 20px;margin:22px 0}
+.box .lab{font:700 11px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:6px}
+.lesson{background:var(--mint)}.lesson .lab{color:var(--green)}
+.watch{background:var(--blush)}.watch .lab{color:var(--red)}
+.data{background:var(--sky)}.data .lab{color:var(--accent)}
+.flow{border:1px solid var(--line);border-radius:18px;padding:18px;margin:26px 0}
+.flow .head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.flow .head b{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:17px}
+.flow .head small{color:var(--muted);font-style:italic}
+.step{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border-radius:12px;background:#f7f9fb;position:relative}
+.step+.step{margin-top:22px}
+.step+.step:before{content:"";position:absolute;left:27px;top:-20px;height:18px;border-left:2px dashed #b8c4d0}
+.step .n{flex:0 0 30px;height:30px;border-radius:50%;background:#fff;border:2px solid var(--accent);color:var(--accent);font:700 13px Inter,sans-serif;display:flex;align-items:center;justify-content:center}
+.step b{display:block;font-size:16px}
+.step span{font-size:15px;color:var(--muted)}
+.leak{display:inline-block;margin-top:6px;font:600 12px Inter,sans-serif;padding:3px 10px;border-radius:999px}
+.leak.my{background:#e3eefb;color:#1d4f8c}.leak.id{background:#fbe4e8;color:#a1253a}.leak.ph{background:#dff3e8;color:#16683f}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}
+.tile{background:#f7f9fb;border-radius:14px;padding:14px 12px;text-align:center}
+.tile b{display:block;font-size:24px;color:var(--accent);line-height:1.2}
+.tile span{display:block;font-size:13px;color:var(--muted);line-height:1.35;margin-top:4px}
+.chart{border:1px solid var(--line);border-radius:18px;padding:18px;margin:24px 0}
+.chart .t{font:700 16px "Plus Jakarta Sans",Inter,sans-serif;margin-bottom:10px}
+.chart svg{width:100%;height:auto;display:block}
+.chart .src{font-size:12px;color:var(--muted);margin-top:8px}
+.calc{background:var(--lav);border-radius:18px;padding:18px 20px;margin:22px 0}
+.calc .lab{font:700 11px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--violet);margin-bottom:10px}
+.calc .row{display:flex;gap:12px;flex-wrap:wrap}
+.calc label{flex:1 1 150px;font-size:14px;color:var(--muted)}
+.calc input{display:block;width:100%;margin-top:4px;padding:10px 12px;border:1px solid #d7cff0;border-radius:10px;font:600 16px Inter,sans-serif;color:var(--ink);background:#fff}
+.calc .out{margin-top:12px;font-size:16px}
+.calc .out b{color:var(--violet)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.card{border:1px solid var(--line);border-radius:16px;padding:16px;border-top-width:5px}
+.card.my{border-top-color:#6a9ad6}.card.id{border-top-color:#e58a9b}.card.ph{border-top-color:#6cc296}
+.card .tag{font:700 12px Inter,sans-serif;letter-spacing:1px;text-transform:uppercase;margin-bottom:8px}
+.card.my .tag{color:#1d4f8c}.card.id .tag{color:#a1253a}.card.ph .tag{color:#16683f}
+.card dt{font:600 12px Inter,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;margin-top:8px}
+.card dd{margin:2px 0 0;font-size:15px;line-height:1.45}
+.note{font-style:italic;color:var(--muted);font-size:15px;margin:0 0 12px}
+.takes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:16px 0 8px}
+.take{background:#fbfaff;border:1px solid #e6e0f6;border-radius:16px;padding:16px}
+.take .n{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--violet);color:#fff;font:700 13px Inter,sans-serif;align-items:center;justify-content:center;margin-bottom:8px}
+.take b{display:block;font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:16px;margin-bottom:4px}
+.take p{font-size:15px;line-height:1.5;margin:0}
+.check{border:2px dashed #9fc0e6;border-radius:18px;padding:18px 20px;margin:28px 0;background:#fff}
+.check .badge{background:var(--green)}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:16px;line-height:1.45;cursor:pointer;border-bottom:1px solid #f0f3f6}
+.check label:last-child{border-bottom:0}
+.check input{width:18px;height:18px;margin-top:3px;accent-color:var(--green);flex:0 0 18px}
+.check input:checked+span{color:var(--muted);text-decoration:line-through}
+.next{background:#f7f9fb;border-radius:16px;padding:16px 20px;margin:24px 0}
+.next ul{margin:6px 0 0;padding-left:20px}
+details{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
+summary{cursor:pointer;font:700 15px Inter,sans-serif}
+details ol{font-size:14px;line-height:1.55;color:var(--muted);padding-left:20px}
+details li{margin:6px 0}
+.bio{display:flex;gap:14px;align-items:center;margin:28px 0 10px;padding:16px;border-radius:16px;background:#f7f9fb}
+.av{flex:0 0 52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#cfe0f5,#e9dcf7);display:flex;align-items:center;justify-content:center;font:800 18px "Plus Jakarta Sans",Inter,sans-serif;color:var(--accent)}
+.bio p{margin:0;font-size:15px;line-height:1.5}
+footer{border-top:1px solid var(--line);margin-top:20px;padding:18px 0 40px;font-size:13px;color:var(--muted);line-height:1.55}
+footer .copy{margin-top:10px;font-weight:600;color:var(--ink)}
+@media (max-width:640px){
+ h1{font-size:31px}.stand{font-size:17px}h2{font-size:22px}
+ .tiles{grid-template-columns:repeat(2,1fr)}
+ .cards,.takes{grid-template-columns:1fr}
+ .brand span{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <div class="brand">Reka Amorra <span>· Research brief</span></div>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-l="en" class="on">EN</button><button data-l="bm">BM</button><button data-l="id">ID</button>
+  </div>
+</div></div>
+
+<main class="wrap">
+
+<!-- ===================== ENGLISH ===================== -->
+<article id="a-en" class="on" lang="en">
+<div class="kicker">Getting paid · Malaysia · Indonesia · Philippines</div>
+<h1>Where your commission goes before it reaches you</h1>
+<p class="stand">The sale is only the first step. Between the sale and your bank account, money can wait with a middleman, shrink against a cap, or sit behind paperwork. Here is how my three markets look this December.</p>
+<div class="byline"><span><strong>Reka Amorra</strong> · 21 December 2026 · 6 min read</span><a class="li-btn" href="#"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Comment on LinkedIn</a></div>
+
+<div class="tldr">
+  <span class="badge">TL;DR</span>
+  <ul>
+    <li><b>Malaysia:</b> creators say campaign platform Partipost owes them <b>more than RM500,000</b>, some for over a year and a half. Partipost says it aims to clear eligible Malaysian payouts by <b>31 December 2026</b>.</li>
+    <li><b>Indonesia:</b> Shopee's per-order commission caps stay fixed in rupiah. The rupiah went from about <b>Rp16,675 to Rp18,400 per US dollar</b> this year, so tools you pay for in dollars cost about <b>10% more</b>.</li>
+    <li><b>Philippines:</b> the BIR now covers anyone earning from <b>affiliate links</b>. They must register and show a <b>BIR seal</b> on their pages. The deadline was 31 October 2026.</li>
+    <li><b>My take:</b> keep a list of what you're owed, know where your cap kicks in, and sort the paperwork before you scale.</li>
+  </ul>
+</div>
+
+<p>You know the small happy moment when the app says "sale confirmed". After that comes the waiting part, and the money still has a few stops to make before it reaches you.</p>
+<p>I went through the news from the last few months in the three markets I write about. Each one shows a different place where affiliate money gets stuck or gets smaller. It's the boring side of this work. It's also the side that decides what you actually take home.</p>
+
+<div class="flow">
+  <div class="head"><b>The road from sale to your bank account</b><small>Illustration, not data</small></div>
+  <div class="step"><div class="n">1</div><div><b>Sale made</b><span>The buyer pays through your link or your campaign post.</span></div></div>
+  <div class="step"><div class="n">2</div><div><b>Checked</b><span>Returns, cancellations and campaign approval are cleared.</span></div></div>
+  <div class="step"><div class="n">3</div><div><b>Held</b><span>The platform, or an agency, holds the money until payout day.</span><br><em class="leak my">Malaysia: the middleman can be slow</em></div></div>
+  <div class="step"><div class="n">4</div><div><b>Counted</b><span>Your commission is worked out, with caps and fees.</span><br><em class="leak id">Indonesia: caps fixed in rupiah</em></div></div>
+  <div class="step"><div class="n">5</div><div><b>Taxed</b><span>Tax and registration rules apply to what you earn.</span><br><em class="leak ph">Philippines: BIR registration</em></div></div>
+  <div class="step"><div class="n">6</div><div><b>In your bank</b><span>What's left is what you take home.</span></div></div>
+</div>
+
+<h2><span class="num">01</span>Malaysia: when a middleman holds your money</h2>
+<p>With an agency or a campaign app, the brand pays the agency first, and the agency pays you after. If either side is slow, you wait.</p>
+<p>That is what Malaysian creators say happened with Partipost. In June 2026, Marketing-Interactive reported that creators claim they are owed more than RM500,000 in campaign fees. The Star put the figure at RM543,000. One creator said the delays started near the end of 2024, and some payments were reportedly late by more than a year and a half.</p>
+<div class="tiles">
+  <div class="tile"><b>RM500k+</b><span>claimed owed to Malaysian creators</span></div>
+  <div class="tile"><b>347</b><span>creators in the recovery WhatsApp group</span></div>
+  <div class="tile"><b>~15</b><span>police reports lodged</span></div>
+  <div class="tile"><b>31 Dec</b><span>Partipost's target to clear eligible payouts</span></div>
+</div>
+<p>Partipost's CEO apologised and said payouts had started. He blamed operational, administrative and client-side factors, and said the company aims to clear eligible Malaysian payouts by 31 December 2026, subject to verification. Creators also reported delays in Singapore, Hong Kong, the Philippines and Taiwan. None of the claims have been tested in court.</p>
+<p>Even when things go well, agency money takes time. Partipost's own help page says payouts are processed by hand, two to three months after a campaign's tracking period ends.</p>
+<div class="box lesson"><div class="lab">What I take from it</div>Platform commissions from Shopee, Lazada or TikTok Shop come from the platform itself. Agency jobs have one more link in the chain, and you can't see how healthy that link is. So I treat agency money as money I'm still waiting for, until it lands.</div>
+
+<h2><span class="num">02</span>Indonesia: the cap stays put, the rupiah doesn't</h2>
+<p>Shopee's commission caps are set in rupiah, and they don't change when the rupiah weakens.</p>
+<p>A Quasa guide that checked Shopee's scheme page on 25 November 2026 lists per-order caps on Shopee Live and Shopee Video of Rp10,000 for Affiliates and Rp50,000 for Partners, before Komisi XTRA. An Ecomobi guide from June 2026 described a different cap: up to 3.5% commission, capped at Rp7,000 per sale. The two guides may be describing different channels or dates, so check Shopee's own page for your account.</p>
+<p>Meanwhile the rupiah moved. It was about Rp16,675 per US dollar on 1 January 2026 and about Rp18,404 on 18 December, based on Databoks figures. Annual inflation was 3.01% in November.</p>
+<div class="chart">
+  <div class="t">A US$10 tool costs about Rp17,300 more than in January</div>
+  <svg viewBox="0 0 440 124" role="img" aria-label="US$10 in rupiah: Rp166,750 in January 2026, Rp184,045 in December 2026">
+    <text x="0" y="39" font-family="Inter" font-size="15" fill="#5b6b7b">Jan 2026</text>
+    <rect x="80" y="16" width="299" height="36" rx="6" fill="#c9d2db"/>
+    <text x="371" y="39" font-family="Inter" font-size="15" font-weight="700" fill="#1f2a37" text-anchor="end">Rp166,750</text>
+    <text x="0" y="97" font-family="Inter" font-size="15" fill="#1f2a37" font-weight="600">Dec 2026</text>
+    <rect x="80" y="74" width="330" height="36" rx="6" fill="#2563a8"/>
+    <text x="402" y="97" font-family="Inter" font-size="15" font-weight="700" fill="#fff" text-anchor="end">Rp184,045</text>
+  </svg>
+  <div class="src">US$10 multiplied by the rupiah rate on 1 January and 18 December 2026. Rates: Databoks (Katadata).</div>
+</div>
+<p>So if you pay for CapCut, Canva, an AI tool or a new phone in dollars, the same commission buys less of it than it did in January.</p>
+<h3>Know your cap point</h3>
+<p>A cap also creates a price point. Past that point, a higher price no longer adds to your commission. To find it, divide the cap by your commission rate. With Ecomobi's example, Rp7,000 ÷ 3.5% = Rp200,000. On an item above Rp200,000, your commission stays at Rp7,000.</p>
+<div class="calc" data-loc="en-MY" data-msg="Your cap point: {v}. Above this item price, your commission stops growing.">
+  <div class="lab">Cap point calculator</div>
+  <div class="row">
+    <label>Cap per order<input class="cap" type="number" inputmode="decimal" value="7000" min="0"></label>
+    <label>Commission rate (%)<input class="rate" type="number" inputmode="decimal" value="3.5" min="0" step="0.1"></label>
+  </div>
+  <div class="out"></div>
+</div>
+<div class="box watch"><div class="lab">One more leak</div>A guide citing Etalase says TikTok Shop video and LIVE affiliate access needs at least 600 followers. Below that, "Link-Share Only" mode earns no commission from video or LIVE. Check your mode before you spend a week filming.</div>
+
+<h2><span class="num">03</span>Philippines: paperwork is part of the payout</h2>
+<p>In the Philippines, the tax office now expects affiliates to show they are registered, right on their pages.</p>
+<p>The BIR issued RMC 38-2026 on 29 April 2026. PwC Philippines notes that it covers digital content creators, including anyone earning from livestreams, ads, sponsorships or affiliate links. They must post a BIR Registration Seal Badge on their websites, shop pages and social media business pages. Online sellers were given until 31 October 2026 to put it up.</p>
+<p>The seal lets you prove you're registered without posting your certificate of registration, which also keeps your personal details off the internet. Tax guides point to registering online through the BIR's ORUS system, and mention the 8% income tax option for eligible self-employed earners.</p>
+<p>The BIR has a reason to look closely. TikTok alone contributed about P237 billion to the Philippine economy in 2026 and supported around 393,000 jobs, according to InsiderPH.</p>
+<div class="box lesson"><div class="lab">What I take from it</div>For a Malaysian or Indonesian affiliate eyeing the Philippine market, I'd sort this first, before the content plan.</div>
+
+<h2><span class="num">04</span>Three markets, three leaks</h2>
+<div class="cards">
+  <div class="card my"><div class="tag">Malaysia</div><dl><dt>Where it leaks</dt><dd>Money held by an agency or campaign app</dd><dt>What to check</dt><dd>A written pay date before you post</dd></dl></div>
+  <div class="card id"><div class="tag">Indonesia</div><dl><dt>Where it leaks</dt><dd>Caps fixed in rupiah while the rupiah weakens</dd><dt>What to check</dt><dd>Your tier's cap on Shopee's own page, and your TikTok Shop mode</dd></dl></div>
+  <div class="card ph"><div class="tag">Philippines</div><dl><dt>Where it leaks</dt><dd>Tax and registration rules on affiliate income</dd><dt>What to check</dt><dd>BIR registration and the seal on your profile</dd></dl></div>
+</div>
+
+<h2><span class="num">05</span>What I'd do now</h2>
+<p class="note">The following are my own analysis, not findings from the sources.</p>
+<div class="takes">
+  <div class="take"><span class="n">1</span><b>Keep an "owed to me" list</b><p>One line per job: brand, agency, posting date, amount, promised pay date. Look at it every Friday. Anything past its date gets a polite written follow-up that same day.</p></div>
+  <div class="take"><span class="n">2</span><b>Ask three things before you post</b><p>Who pays me, on what date, and what happens if the brand pays the agency late? Get the answers in writing. A WhatsApp reply is better than nothing. An email or a contract is better still.</p></div>
+  <div class="take"><span class="n">3</span><b>Let platform commission be your base</b><p>Treat agency jobs as a top-up. My rough number: no single agency should carry more than about a quarter of your monthly income.</p></div>
+  <div class="take"><span class="n">4</span><b>Work out your cap point first</b><p>Cap ÷ rate tells you where a higher price stops paying you. Push items above it only if they sell much better.</p></div>
+  <div class="take"><span class="n">5</span><b>Check your dollar bills</b><p>List every subscription you pay in US dollars. Each one costs about 10% more in rupiah than in January. Cancel what you didn't open last month.</p></div>
+  <div class="take"><span class="n">6</span><b>Register before you scale (Philippines)</b><p>Sort BIR registration and the seal before you grow. A brand that needs a proper receipt will find it easier to pay a registered affiliate.</p></div>
+</div>
+
+<div class="check">
+  <span class="badge">Save this</span>
+  <h3 style="margin-top:4px">Before you accept a job or push a product</h3>
+  <label><input type="checkbox"><span>I know who pays me and when, in writing.</span></label>
+  <label><input type="checkbox"><span>The job is on my "owed to me" list.</span></label>
+  <label><input type="checkbox"><span>I know the commission rate and the cap for this product.</span></label>
+  <label><input type="checkbox"><span>The price is under my cap point, or I know why it's still worth it.</span></label>
+  <label><input type="checkbox"><span>(Indonesia) I'm in the right TikTok Shop mode to earn from video and LIVE.</span></label>
+  <label><input type="checkbox"><span>(Philippines) My BIR seal is on my profile.</span></label>
+  <label><input type="checkbox"><span>I've saved screenshots of the brief, the approval and the posting date.</span></label>
+</div>
+
+<div class="next"><b>Read next</b>
+  <ul>
+    <li><a href="../end-of-amateur-affiliate/">The end of the amateur affiliate?</a> (on agencies and scale)</li>
+    <li><a href="../fee-squeeze-affiliates/">When seller fees rise, affiliates feel it</a></li>
+    <li><a href="../competition-law-affiliates/">Competition law for affiliates and resellers</a></li>
+  </ul>
+</div>
+
+<div class="li-row"><a class="li-btn" href="#"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Comment on LinkedIn</a></div>
+
+<details><summary>Sources</summary>
+<ol class="srcs"></ol></details>
+
+<div class="bio"><div class="av">RA</div><p><b>Reka Amorra</b> writes practical briefs for small affiliates in Malaysia, Indonesia and the Philippines: what changed, and what to do about it.</p></div>
+<footer>
+The views in this brief are my own. I am not affiliated with, paid by or writing for any company named here. Claims about Partipost are as reported by the media and have not been tested in court. This is not legal, tax or financial advice. For your own case, check with a qualified adviser. Research and drafting were assisted by AI tools, and the facts were checked against the sources listed.
+<div class="copy">© 2026 Reka Amorra, Research brief</div>
+</footer>
+</article>
+
+<!-- ===================== BAHASA MALAYSIA ===================== -->
+<article id="a-bm" lang="ms">
+<div class="kicker">Bayaran komisi · Malaysia · Indonesia · Filipina</div>
+<h1>Ke mana komisi anda pergi sebelum sampai ke tangan anda</h1>
+<p class="stand">Jualan hanyalah langkah pertama. Antara jualan dan akaun bank anda, wang boleh tersangkut pada orang tengah, mengecil kerana had komisi, atau tertahan kerana urusan dokumen. Inilah gambaran tiga pasaran yang saya ikuti pada Disember ini.</p>
+<div class="byline"><span><strong>Reka Amorra</strong> · 21 Disember 2026 · Bacaan 6 minit</span><a class="li-btn" href="#"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Komen di LinkedIn</a></div>
+
+<div class="tldr">
+  <span class="badge">Ringkasnya</span>
+  <ul>
+    <li><b>Malaysia:</b> pencipta kandungan mendakwa platform kempen Partipost berhutang <b>lebih RM500,000</b> kepada mereka, ada yang sudah menunggu lebih setahun setengah. Partipost berkata ia mensasarkan bayaran layak di Malaysia selesai menjelang <b>31 Disember 2026</b>.</li>
+    <li><b>Indonesia:</b> had komisi setiap pesanan di Shopee kekal dalam rupiah. Rupiah pula jatuh daripada kira-kira <b>Rp16,675 kepada Rp18,400 setiap dolar AS</b> tahun ini, jadi alat yang dibayar dalam dolar kini kira-kira <b>10% lebih mahal</b>.</li>
+    <li><b>Filipina:</b> BIR kini meliputi sesiapa yang memperoleh pendapatan daripada <b>pautan afiliasi</b>. Mereka perlu berdaftar dan memaparkan <b>lencana BIR</b> di halaman mereka. Tarikh akhirnya 31 Oktober 2026.</li>
+    <li><b>Pandangan saya:</b> simpan senarai wang yang belum dibayar, kenal pasti titik had komisi anda, dan bereskan urusan dokumen sebelum berkembang.</li>
+  </ul>
+</div>
+
+<p>Anda tentu kenal rasa gembira kecil apabila aplikasi memaparkan "jualan disahkan". Selepas itu datang bahagian menunggu, kerana wang itu masih perlu melalui beberapa hentian sebelum sampai kepada anda.</p>
+<p>Saya meneliti berita beberapa bulan kebelakangan ini di tiga pasaran yang saya tulis. Setiap satu menunjukkan tempat berbeza di mana wang afiliasi tersangkut atau mengecil. Inilah sisi kerja ini yang paling membosankan. Namun sisi inilah yang menentukan berapa banyak yang benar-benar anda bawa pulang.</p>
+
+<div class="flow">
+  <div class="head"><b>Perjalanan wang dari jualan ke akaun bank anda</b><small>Ilustrasi, bukan data</small></div>
+  <div class="step"><div class="n">1</div><div><b>Jualan berlaku</b><span>Pembeli membayar melalui pautan atau hantaran kempen anda.</span></div></div>
+  <div class="step"><div class="n">2</div><div><b>Disemak</b><span>Pemulangan, pembatalan dan kelulusan kempen diselesaikan.</span></div></div>
+  <div class="step"><div class="n">3</div><div><b>Ditahan</b><span>Platform atau agensi memegang wang itu sehingga hari bayaran.</span><br><em class="leak my">Malaysia: orang tengah boleh lambat</em></div></div>
+  <div class="step"><div class="n">4</div><div><b>Dikira</b><span>Komisi anda dikira, termasuk had dan caj.</span><br><em class="leak id">Indonesia: had tetap dalam rupiah</em></div></div>
+  <div class="step"><div class="n">5</div><div><b>Dicukai</b><span>Peraturan cukai dan pendaftaran terpakai pada pendapatan anda.</span><br><em class="leak ph">Filipina: pendaftaran BIR</em></div></div>
+  <div class="step"><div class="n">6</div><div><b>Masuk ke bank</b><span>Baki itulah yang anda bawa pulang.</span></div></div>
+</div>
+
+<h2><span class="num">01</span>Malaysia: apabila orang tengah memegang wang anda</h2>
+<p>Dalam kerja melalui agensi atau aplikasi kempen, jenama membayar agensi dahulu, kemudian barulah agensi membayar anda. Jika salah satu pihak lambat, anda turut menunggu.</p>
+<p>Itulah yang didakwa berlaku kepada pencipta kandungan Malaysia dengan Partipost. Pada Jun 2026, Marketing-Interactive melaporkan bahawa mereka mendakwa masih belum menerima lebih RM500,000 bayaran kempen. The Star meletakkan angka RM543,000. Seorang pencipta kandungan berkata kelewatan bermula sekitar hujung 2024, dan ada bayaran yang dilaporkan lewat lebih setahun setengah.</p>
+<div class="tiles">
+  <div class="tile"><b>RM500 ribu+</b><span>didakwa terhutang kepada pencipta kandungan Malaysia</span></div>
+  <div class="tile"><b>347</b><span>pencipta kandungan dalam kumpulan WhatsApp tuntutan</span></div>
+  <div class="tile"><b>~15</b><span>laporan polis dibuat</span></div>
+  <div class="tile"><b>31 Dis</b><span>sasaran Partipost menyelesaikan bayaran layak</span></div>
+</div>
+<p>Ketua Pegawai Eksekutif Partipost memohon maaf dan berkata bayaran sudah mula dibuat. Beliau menyalahkan faktor operasi, pentadbiran dan pihak pelanggan, serta berkata syarikat mensasarkan bayaran layak di Malaysia selesai menjelang 31 Disember 2026, tertakluk kepada pengesahan. Kelewatan turut dilaporkan di Singapura, Hong Kong, Filipina dan Taiwan. Semua dakwaan ini belum diuji di mahkamah.</p>
+<p>Walaupun semuanya lancar, wang daripada agensi tetap mengambil masa. Halaman bantuan Partipost sendiri menyatakan bayaran diproses secara manual, dua hingga tiga bulan selepas tempoh penjejakan kempen tamat.</p>
+<div class="box lesson"><div class="lab">Pengajaran bagi saya</div>Komisi platform daripada Shopee, Lazada atau TikTok Shop datang terus daripada platform itu. Kerja agensi ada satu lagi mata rantai, dan anda tidak dapat melihat sama ada mata rantai itu sihat atau tidak. Jadi, saya menganggap wang agensi sebagai wang yang masih ditunggu sehingga ia benar-benar masuk. Jangan sampai bagai menanti buah yang tidak gugur.</div>
+
+<h2><span class="num">02</span>Indonesia: had kekal, rupiah tidak</h2>
+<p>Had komisi Shopee ditetapkan dalam rupiah, dan ia tidak berubah apabila rupiah melemah.</p>
+<p>Panduan Quasa yang menyemak halaman skim Shopee pada 25 November 2026 menyenaraikan had setiap pesanan bagi Shopee Live dan Shopee Video sebanyak Rp10,000 untuk Affiliate dan Rp50,000 untuk Partner, sebelum Komisi XTRA. Panduan Ecomobi pada Jun 2026 pula menyebut had yang berbeza: komisi sehingga 3.5%, dihadkan Rp7,000 setiap jualan. Kedua-dua panduan mungkin merujuk saluran atau tarikh yang berlainan, jadi semak halaman Shopee sendiri untuk akaun anda.</p>
+<p>Dalam masa yang sama, rupiah bergerak. Kadarnya kira-kira Rp16,675 setiap dolar AS pada 1 Januari 2026 dan kira-kira Rp18,404 pada 18 Disember, berdasarkan angka Databoks. Inflasi tahunan pula 3.01% pada November.</p>
+<div class="chart">
+  <div class="t">Alat bernilai US$10 kini kira-kira Rp17,300 lebih mahal berbanding Januari</div>
+  <svg viewBox="0 0 440 124" role="img" aria-label="US$10 dalam rupiah: Rp166,750 pada Januari 2026, Rp184,045 pada Disember 2026">
+    <text x="0" y="39" font-family="Inter" font-size="15" fill="#5b6b7b">Jan 2026</text>
+    <rect x="80" y="16" width="299" height="36" rx="6" fill="#c9d2db"/>
+    <text x="371" y="39" font-family="Inter" font-size="15" font-weight="700" fill="#1f2a37" text-anchor="end">Rp166,750</text>
+    <text x="0" y="97" font-family="Inter" font-size="15" fill="#1f2a37" font-weight="600">Dis 2026</text>
+    <rect x="80" y="74" width="330" height="36" rx="6" fill="#2563a8"/>
+    <text x="402" y="97" font-family="Inter" font-size="15" font-weight="700" fill="#fff" text-anchor="end">Rp184,045</text>
+  </svg>
+  <div class="src">US$10 didarab dengan kadar rupiah pada 1 Januari dan 18 Disember 2026. Kadar: Databoks (Katadata).</div>
+</div>
+<p>Maknanya, jika anda membayar CapCut, Canva, alat AI atau telefon baharu dalam dolar, komisi yang sama kini membeli lebih sedikit berbanding Januari.</p>
+<h3>Kenal pasti titik had anda</h3>
+<p>Had komisi juga mewujudkan satu paras harga. Melepasi paras itu, harga yang lebih tinggi tidak lagi menambah komisi anda. Untuk mencarinya, bahagikan had dengan kadar komisi anda. Mengikut contoh Ecomobi, Rp7,000 ÷ 3.5% = Rp200,000. Bagi barang berharga melebihi Rp200,000, komisi anda kekal Rp7,000.</p>
+<div class="calc" data-loc="en-MY" data-msg="Titik had anda: {v}. Melepasi harga barang ini, komisi anda berhenti meningkat.">
+  <div class="lab">Kalkulator titik had</div>
+  <div class="row">
+    <label>Had setiap pesanan<input class="cap" type="number" inputmode="decimal" value="7000" min="0"></label>
+    <label>Kadar komisi (%)<input class="rate" type="number" inputmode="decimal" value="3.5" min="0" step="0.1"></label>
+  </div>
+  <div class="out"></div>
+</div>
+<div class="box watch"><div class="lab">Satu lagi kebocoran</div>Panduan yang memetik Etalase menyatakan akses afiliasi video dan LIVE TikTok Shop memerlukan sekurang-kurangnya 600 pengikut. Di bawah jumlah itu, mod "Link-Share Only" tidak memberi komisi daripada video atau LIVE. Semak mod anda sebelum menghabiskan seminggu merakam video.</div>
+
+<h2><span class="num">03</span>Filipina: urusan dokumen sebahagian daripada bayaran</h2>
+<p>Di Filipina, pejabat cukai kini mahu afiliasi menunjukkan bahawa mereka berdaftar, terus di halaman mereka.</p>
+<p>BIR mengeluarkan RMC 38-2026 pada 29 April 2026. PwC Filipina menyatakan ia meliputi pencipta kandungan digital, termasuk sesiapa yang memperoleh pendapatan daripada siaran langsung, iklan, tajaan atau pautan afiliasi. Mereka perlu memaparkan Lencana Meterai Pendaftaran BIR di laman web, halaman kedai dan halaman perniagaan media sosial. Penjual dalam talian diberi tempoh sehingga 31 Oktober 2026 untuk memaparkannya.</p>
+<p>Lencana ini membolehkan anda membuktikan pendaftaran tanpa memaparkan sijil pendaftaran, sekali gus menjauhkan butiran peribadi anda daripada internet. Panduan cukai mencadangkan pendaftaran dalam talian melalui sistem ORUS milik BIR, dan menyebut pilihan cukai pendapatan 8% bagi individu bekerja sendiri yang layak.</p>
+<p>BIR ada sebab untuk memerhati dengan teliti. TikTok sahaja menyumbang kira-kira P237 bilion kepada ekonomi Filipina pada 2026 dan menyokong sekitar 393,000 pekerjaan, menurut InsiderPH.</p>
+<div class="box lesson"><div class="lab">Pengajaran bagi saya</div>Bagi afiliasi Malaysia atau Indonesia yang berminat dengan pasaran Filipina, saya akan bereskan perkara ini dahulu, sebelum merancang kandungan.</div>
+
+<h2><span class="num">04</span>Tiga pasaran, tiga kebocoran</h2>
+<div class="cards">
+  <div class="card my"><div class="tag">Malaysia</div><dl><dt>Di mana bocor</dt><dd>Wang dipegang agensi atau aplikasi kempen</dd><dt>Apa yang perlu disemak</dt><dd>Tarikh bayaran bertulis sebelum anda membuat hantaran</dd></dl></div>
+  <div class="card id"><div class="tag">Indonesia</div><dl><dt>Di mana bocor</dt><dd>Had tetap dalam rupiah ketika rupiah melemah</dd><dt>Apa yang perlu disemak</dt><dd>Had bagi peringkat anda di halaman Shopee sendiri, dan mod TikTok Shop anda</dd></dl></div>
+  <div class="card ph"><div class="tag">Filipina</div><dl><dt>Di mana bocor</dt><dd>Peraturan cukai dan pendaftaran atas pendapatan afiliasi</dd><dt>Apa yang perlu disemak</dt><dd>Pendaftaran BIR dan lencana di profil anda</dd></dl></div>
+</div>
+
+<h2><span class="num">05</span>Apa yang saya akan lakukan sekarang</h2>
+<p class="note">Yang berikut ialah analisis saya sendiri, bukan dapatan daripada sumber.</p>
+<div class="takes">
+  <div class="take"><span class="n">1</span><b>Simpan senarai "belum dibayar"</b><p>Satu baris bagi setiap kerja: jenama, agensi, tarikh hantaran, jumlah dan tarikh bayaran yang dijanjikan. Semak setiap Jumaat. Apa-apa yang melepasi tarikhnya, hantar susulan bertulis yang sopan pada hari yang sama.</p></div>
+  <div class="take"><span class="n">2</span><b>Tanya tiga perkara sebelum membuat hantaran</b><p>Siapa yang membayar saya, pada tarikh apa, dan apa yang berlaku jika jenama lewat membayar agensi? Dapatkan jawapan secara bertulis. Balasan WhatsApp lebih baik daripada tiada. E-mel atau kontrak lebih baik lagi.</p></div>
+  <div class="take"><span class="n">3</span><b>Jadikan komisi platform sebagai asas</b><p>Anggap kerja agensi sebagai tambahan. Angka kasar saya: tiada satu agensi pun patut menyumbang lebih kira-kira suku daripada pendapatan bulanan anda.</p></div>
+  <div class="take"><span class="n">4</span><b>Kira titik had dahulu</b><p>Had ÷ kadar menunjukkan paras harga yang selepasnya harga lebih tinggi tidak lagi membayar anda. Promosikan barang di atas paras itu hanya jika ia jauh lebih laku.</p></div>
+  <div class="take"><span class="n">5</span><b>Semak bil dalam dolar</b><p>Senaraikan setiap langganan yang dibayar dalam dolar AS. Setiap satu kini kira-kira 10% lebih mahal dalam rupiah berbanding Januari. Batalkan yang tidak dibuka bulan lalu.</p></div>
+  <div class="take"><span class="n">6</span><b>Daftar sebelum berkembang (Filipina)</b><p>Bereskan pendaftaran BIR dan lencananya sebelum anda berkembang. Jenama yang memerlukan resit yang betul lebih mudah membayar afiliasi yang berdaftar.</p></div>
+</div>
+
+<div class="check">
+  <span class="badge">Simpan ini</span>
+  <h3 style="margin-top:4px">Sebelum menerima kerja atau mempromosikan produk</h3>
+  <label><input type="checkbox"><span>Saya tahu siapa yang membayar dan bila, secara bertulis.</span></label>
+  <label><input type="checkbox"><span>Kerja ini sudah ada dalam senarai "belum dibayar" saya.</span></label>
+  <label><input type="checkbox"><span>Saya tahu kadar komisi dan had bagi produk ini.</span></label>
+  <label><input type="checkbox"><span>Harganya di bawah titik had saya, atau saya tahu mengapa ia masih berbaloi.</span></label>
+  <label><input type="checkbox"><span>(Indonesia) Saya berada dalam mod TikTok Shop yang betul untuk mendapat komisi daripada video dan LIVE.</span></label>
+  <label><input type="checkbox"><span>(Filipina) Lencana BIR saya ada di profil.</span></label>
+  <label><input type="checkbox"><span>Saya sudah menyimpan tangkapan skrin taklimat, kelulusan dan tarikh hantaran.</span></label>
+</div>
+
+<div class="next"><b>Bacaan seterusnya</b>
+  <ul>
+    <li><a href="../end-of-amateur-affiliate/#bm">Berakhirnya era afiliasi amatur?</a> (tentang agensi dan skala)</li>
+    <li><a href="../fee-squeeze-affiliates/#bm">Apabila caj penjual naik, afiliasi turut terasa</a></li>
+    <li><a href="../competition-law-affiliates/#bm">Undang-undang persaingan untuk afiliasi dan penjual semula</a></li>
+  </ul>
+</div>
+
+<div class="li-row"><a class="li-btn" href="#"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Komen di LinkedIn</a></div>
+
+<details><summary>Sumber</summary>
+<ol class="srcs"></ol></details>
+
+<div class="bio"><div class="av">RA</div><p><b>Reka Amorra</b> menulis ringkasan praktikal untuk afiliasi kecil di Malaysia, Indonesia dan Filipina: apa yang berubah dan apa yang perlu dilakukan.</p></div>
+<footer>
+Pandangan dalam ringkasan ini ialah pandangan peribadi saya. Saya tidak bergabung dengan, tidak dibayar oleh dan tidak menulis bagi pihak mana-mana syarikat yang disebut. Dakwaan terhadap Partipost adalah seperti yang dilaporkan media dan belum diuji di mahkamah. Ini bukan nasihat undang-undang, cukai atau kewangan. Untuk kes anda sendiri, rujuk penasihat yang bertauliah. Kajian dan penulisan dibantu oleh alat AI, dan fakta telah disemak dengan sumber yang disenaraikan.
+<div class="copy">© 2026 Reka Amorra, Research brief</div>
+</footer>
+</article>
+
+<!-- ===================== BAHASA INDONESIA ===================== -->
+<article id="a-id" lang="id">
+<div class="kicker">Pembayaran komisi · Malaysia · Indonesia · Filipina</div>
+<h1>Ke mana komisimu pergi sebelum sampai ke tanganmu</h1>
+<p class="stand">Penjualan baru langkah pertama. Di antara penjualan dan rekening bankmu, uang bisa tertahan di perantara, menyusut karena batas komisi, atau tertunda karena urusan dokumen. Begini gambaran tiga pasar yang saya ikuti di bulan Desember ini.</p>
+<div class="byline"><span><strong>Reka Amorra</strong> · 21 Desember 2026 · Baca 6 menit</span><a class="li-btn" href="#"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Komentar di LinkedIn</a></div>
+
+<div class="tldr">
+  <span class="badge">Singkatnya</span>
+  <ul>
+    <li><b>Malaysia:</b> para kreator mengklaim platform kampanye Partipost masih berutang <b>lebih dari RM500.000</b> kepada mereka, sebagian sudah menunggu lebih dari satu setengah tahun. Partipost menyatakan menargetkan pembayaran yang memenuhi syarat di Malaysia lunas paling lambat <b>31 Desember 2026</b>.</li>
+    <li><b>Indonesia:</b> batas komisi per pesanan di Shopee tetap dalam rupiah. Sementara itu rupiah melemah dari sekitar <b>Rp16.675 ke Rp18.400 per dolar AS</b> tahun ini, jadi tools yang kamu bayar pakai dolar sekarang sekitar <b>10% lebih mahal</b>.</li>
+    <li><b>Filipina:</b> BIR sekarang mencakup siapa pun yang dapat penghasilan dari <b>link afiliasi</b>. Mereka wajib terdaftar dan memasang <b>segel BIR</b> di halaman mereka. Tenggatnya 31 Oktober 2026.</li>
+    <li><b>Pendapat saya:</b> catat uang yang belum dibayar, ketahui titik batas komisimu, dan bereskan dokumen sebelum usahamu membesar.</li>
+  </ul>
+</div>
+
+<p>Kamu pasti tahu rasa senang kecil saat aplikasi menampilkan "pesanan selesai". Setelah itu tinggal menunggu, karena uangnya masih harus melewati beberapa pemberhentian sebelum sampai ke kamu.</p>
+<p>Saya menelusuri berita beberapa bulan terakhir di tiga pasar yang biasa saya tulis. Masing-masing menunjukkan titik berbeda tempat uang afiliasi tertahan atau menyusut. Ini sisi paling membosankan dari pekerjaan ini. Tapi justru sisi inilah yang menentukan berapa yang benar-benar kamu bawa pulang.</p>
+
+<div class="flow">
+  <div class="head"><b>Perjalanan uang dari penjualan ke rekeningmu</b><small>Ilustrasi, bukan data</small></div>
+  <div class="step"><div class="n">1</div><div><b>Terjadi penjualan</b><span>Pembeli membayar lewat link atau postingan kampanyemu.</span></div></div>
+  <div class="step"><div class="n">2</div><div><b>Diperiksa</b><span>Retur, pembatalan, dan persetujuan kampanye diselesaikan.</span></div></div>
+  <div class="step"><div class="n">3</div><div><b>Ditahan</b><span>Platform atau agensi memegang uangnya sampai hari pembayaran.</span><br><em class="leak my">Malaysia: perantara bisa lambat</em></div></div>
+  <div class="step"><div class="n">4</div><div><b>Dihitung</b><span>Komisimu dihitung, termasuk batas dan biaya.</span><br><em class="leak id">Indonesia: batas tetap dalam rupiah</em></div></div>
+  <div class="step"><div class="n">5</div><div><b>Dipajaki</b><span>Aturan pajak dan pendaftaran berlaku atas penghasilanmu.</span><br><em class="leak ph">Filipina: pendaftaran BIR</em></div></div>
+  <div class="step"><div class="n">6</div><div><b>Masuk rekening</b><span>Sisanya itulah yang kamu bawa pulang.</span></div></div>
+</div>
+
+<h2><span class="num">01</span>Malaysia: saat perantara memegang uangmu</h2>
+<p>Kalau lewat agensi atau aplikasi kampanye, brand membayar agensi dulu, baru agensi membayar kamu. Kalau salah satunya lambat, kamu ikut menunggu.</p>
+<p>Itulah yang menurut para kreator Malaysia terjadi dengan Partipost. Pada Juni 2026, Marketing-Interactive melaporkan para kreator mengklaim masih belum menerima lebih dari RM500.000 bayaran kampanye. The Star menyebut angka RM543.000. Seorang kreator mengatakan keterlambatan dimulai menjelang akhir 2024, dan ada pembayaran yang dilaporkan telat lebih dari satu setengah tahun.</p>
+<div class="tiles">
+  <div class="tile"><b>RM500 rb+</b><span>diklaim terutang ke kreator Malaysia</span></div>
+  <div class="tile"><b>347</b><span>kreator di grup WhatsApp penagihan</span></div>
+  <div class="tile"><b>~15</b><span>laporan polisi dibuat</span></div>
+  <div class="tile"><b>31 Des</b><span>target Partipost melunasi pembayaran yang memenuhi syarat</span></div>
+</div>
+<p>CEO Partipost meminta maaf dan mengatakan pembayaran sudah mulai diproses. Ia menyebut faktor operasional, administrasi, dan dari sisi klien, serta mengatakan perusahaan menargetkan pembayaran yang memenuhi syarat di Malaysia lunas paling lambat 31 Desember 2026, setelah verifikasi. Keterlambatan juga dilaporkan di Singapura, Hong Kong, Filipina, dan Taiwan. Semua klaim ini belum diuji di pengadilan.</p>
+<p>Bahkan kalau semuanya lancar, uang dari agensi tetap butuh waktu. Halaman bantuan Partipost sendiri menyebut pembayaran diproses manual, dua sampai tiga bulan setelah periode pelacakan kampanye berakhir.</p>
+<div class="box lesson"><div class="lab">Yang saya ambil dari sini</div>Komisi platform dari Shopee, Lazada, atau TikTok Shop datang langsung dari platformnya. Kerja lewat agensi punya satu mata rantai tambahan, dan kamu tidak bisa melihat sehat atau tidaknya mata rantai itu. Jadi saya menganggap uang agensi sebagai uang yang masih ditunggu, sampai benar-benar masuk.</div>
+
+<h2><span class="num">02</span>Indonesia: batasnya diam, rupiahnya bergerak</h2>
+<p>Batas komisi Shopee ditetapkan dalam rupiah, dan tidak ikut berubah saat rupiah melemah.</p>
+<p>Panduan Quasa yang mengecek halaman skema Shopee pada 25 November 2026 mencantumkan batas per pesanan di Shopee Live dan Shopee Video sebesar Rp10.000 untuk Affiliate dan Rp50.000 untuk Partner, sebelum Komisi XTRA. Panduan Ecomobi dari Juni 2026 menyebut batas yang berbeda: komisi hingga 3,5%, maksimal Rp7.000 per penjualan. Bisa jadi keduanya membahas kanal atau periode yang berbeda, jadi cek halaman Shopee sendiri untuk akunmu.</p>
+<p>Sementara itu rupiah bergerak. Kursnya sekitar Rp16.675 per dolar AS pada 1 Januari 2026 dan sekitar Rp18.404 pada 18 Desember, berdasarkan data Databoks. Inflasi tahunan November tercatat 3,01%.</p>
+<div class="chart">
+  <div class="t">Tools seharga US$10 sekarang sekitar Rp17.300 lebih mahal dibanding Januari</div>
+  <svg viewBox="0 0 440 124" role="img" aria-label="US$10 dalam rupiah: Rp166.750 pada Januari 2026, Rp184.045 pada Desember 2026">
+    <text x="0" y="39" font-family="Inter" font-size="15" fill="#5b6b7b">Jan 2026</text>
+    <rect x="80" y="16" width="299" height="36" rx="6" fill="#c9d2db"/>
+    <text x="371" y="39" font-family="Inter" font-size="15" font-weight="700" fill="#1f2a37" text-anchor="end">Rp166.750</text>
+    <text x="0" y="97" font-family="Inter" font-size="15" fill="#1f2a37" font-weight="600">Des 2026</text>
+    <rect x="80" y="74" width="330" height="36" rx="6" fill="#2563a8"/>
+    <text x="402" y="97" font-family="Inter" font-size="15" font-weight="700" fill="#fff" text-anchor="end">Rp184.045</text>
+  </svg>
+  <div class="src">US$10 dikalikan kurs rupiah pada 1 Januari dan 18 Desember 2026. Kurs: Databoks (Katadata).</div>
+</div>
+<p>Artinya, kalau kamu bayar CapCut, Canva, tools AI, atau HP baru pakai dolar, komisi yang sama sekarang dapat lebih sedikit dibanding Januari.</p>
+<h3>Kenali titik batasmu</h3>
+<p>Batas komisi juga menciptakan satu titik harga. Lewat dari titik itu, harga yang lebih tinggi tidak lagi menambah komisimu. Caranya, bagi batas dengan persentase komisimu. Pakai contoh Ecomobi: Rp7.000 ÷ 3,5% = Rp200.000. Untuk barang di atas Rp200.000, komisimu tetap Rp7.000.</p>
+<div class="calc" data-loc="id-ID" data-msg="Titik batasmu: {v}. Di atas harga barang ini, komisimu berhenti naik.">
+  <div class="lab">Kalkulator titik batas</div>
+  <div class="row">
+    <label>Batas per pesanan<input class="cap" type="number" inputmode="decimal" value="7000" min="0"></label>
+    <label>Persentase komisi (%)<input class="rate" type="number" inputmode="decimal" value="3.5" min="0" step="0.1"></label>
+  </div>
+  <div class="out"></div>
+</div>
+<div class="box watch"><div class="lab">Satu kebocoran lagi</div>Panduan yang mengutip Etalase menyebut akses afiliasi video dan LIVE TikTok Shop butuh minimal 600 followers. Di bawah itu, mode "Link-Share Only" tidak memberi komisi dari video atau LIVE. Cek mode kamu sebelum menghabiskan seminggu bikin video.</div>
+
+<h2><span class="num">03</span>Filipina: urusan dokumen jadi bagian dari pembayaran</h2>
+<p>Di Filipina, kantor pajak sekarang ingin afiliator menunjukkan bahwa mereka terdaftar, langsung di halaman mereka.</p>
+<p>BIR menerbitkan RMC 38-2026 pada 29 April 2026. Menurut PwC Filipina, aturan ini mencakup kreator konten digital, termasuk siapa pun yang mendapat penghasilan dari live streaming, iklan, sponsor, atau link afiliasi. Mereka wajib memasang BIR Registration Seal Badge di situs web, halaman toko, dan halaman bisnis media sosial. Penjual online diberi waktu sampai 31 Oktober 2026 untuk memasangnya.</p>
+<p>Segel ini membuatmu bisa membuktikan sudah terdaftar tanpa memajang sertifikat pendaftaran, jadi data pribadimu juga tidak tersebar di internet. Panduan pajak menyarankan pendaftaran online lewat sistem ORUS milik BIR, dan menyebut opsi pajak penghasilan 8% bagi pekerja mandiri yang memenuhi syarat.</p>
+<p>BIR punya alasan untuk mengawasi dengan serius. TikTok saja menyumbang sekitar P237 miliar ke ekonomi Filipina pada 2026 dan menopang sekitar 393.000 lapangan kerja, menurut InsiderPH.</p>
+<div class="box lesson"><div class="lab">Yang saya ambil dari sini</div>Buat afiliator Malaysia atau Indonesia yang melirik pasar Filipina, saya akan bereskan ini dulu, sebelum menyusun rencana konten.</div>
+
+<h2><span class="num">04</span>Tiga pasar, tiga kebocoran</h2>
+<div class="cards">
+  <div class="card my"><div class="tag">Malaysia</div><dl><dt>Bocornya di mana</dt><dd>Uang dipegang agensi atau aplikasi kampanye</dd><dt>Yang perlu dicek</dt><dd>Tanggal bayar tertulis sebelum kamu posting</dd></dl></div>
+  <div class="card id"><div class="tag">Indonesia</div><dl><dt>Bocornya di mana</dt><dd>Batas tetap dalam rupiah saat rupiah melemah</dd><dt>Yang perlu dicek</dt><dd>Batas untuk level akunmu di halaman Shopee sendiri, dan mode TikTok Shop-mu</dd></dl></div>
+  <div class="card ph"><div class="tag">Filipina</div><dl><dt>Bocornya di mana</dt><dd>Aturan pajak dan pendaftaran atas penghasilan afiliasi</dd><dt>Yang perlu dicek</dt><dd>Pendaftaran BIR dan segel di profilmu</dd></dl></div>
+</div>
+
+<h2><span class="num">05</span>Yang akan saya lakukan sekarang</h2>
+<p class="note">Berikut ini analisis saya sendiri, bukan temuan dari sumber.</p>
+<div class="takes">
+  <div class="take"><span class="n">1</span><b>Buat daftar "belum dibayar"</b><p>Satu baris per pekerjaan: brand, agensi, tanggal posting, jumlah, dan tanggal bayar yang dijanjikan. Cek setiap Jumat. Yang sudah lewat tanggalnya, kirim pengingat tertulis yang sopan hari itu juga.</p></div>
+  <div class="take"><span class="n">2</span><b>Tanyakan tiga hal sebelum posting</b><p>Siapa yang membayar saya, tanggal berapa, dan bagaimana kalau brand telat membayar agensi? Minta jawabannya secara tertulis. Balasan WhatsApp lebih baik daripada tidak ada. Email atau kontrak lebih baik lagi.</p></div>
+  <div class="take"><span class="n">3</span><b>Jadikan komisi platform sebagai pondasi</b><p>Anggap kerja agensi sebagai tambahan. Angka kasar saya: jangan sampai satu agensi menyumbang lebih dari sekitar seperempat penghasilan bulananmu.</p></div>
+  <div class="take"><span class="n">4</span><b>Hitung titik batas dulu</b><p>Batas ÷ persentase menunjukkan di harga berapa kenaikan harga berhenti menambah komisimu. Promosikan barang di atasnya hanya kalau barang itu jauh lebih laku.</p></div>
+  <div class="take"><span class="n">5</span><b>Cek tagihan dalam dolar</b><p>Catat semua langganan yang kamu bayar dalam dolar AS. Masing-masing sekarang sekitar 10% lebih mahal dalam rupiah dibanding Januari. Batalkan yang bulan lalu tidak kamu buka.</p></div>
+  <div class="take"><span class="n">6</span><b>Daftar dulu sebelum membesar (Filipina)</b><p>Bereskan pendaftaran BIR dan segelnya sebelum usahamu membesar. Brand yang butuh kuitansi resmi akan lebih mudah membayar afiliator yang terdaftar.</p></div>
+</div>
+
+<div class="check">
+  <span class="badge">Simpan ini</span>
+  <h3 style="margin-top:4px">Sebelum menerima job atau mempromosikan produk</h3>
+  <label><input type="checkbox"><span>Saya tahu siapa yang membayar dan kapan, secara tertulis.</span></label>
+  <label><input type="checkbox"><span>Pekerjaan ini sudah masuk daftar "belum dibayar" saya.</span></label>
+  <label><input type="checkbox"><span>Saya tahu persentase komisi dan batas untuk produk ini.</span></label>
+  <label><input type="checkbox"><span>Harganya di bawah titik batas saya, atau saya tahu kenapa tetap layak.</span></label>
+  <label><input type="checkbox"><span>(Indonesia) Saya di mode TikTok Shop yang benar untuk dapat komisi dari video dan LIVE.</span></label>
+  <label><input type="checkbox"><span>(Filipina) Segel BIR saya sudah terpasang di profil.</span></label>
+  <label><input type="checkbox"><span>Saya sudah menyimpan tangkapan layar brief, persetujuan, dan tanggal posting.</span></label>
+</div>
+
+<div class="next"><b>Baca juga</b>
+  <ul>
+    <li><a href="../end-of-amateur-affiliate/#id">Akhir era afiliator amatir?</a> (soal agensi dan skala)</li>
+    <li><a href="../fee-squeeze-affiliates/#id">Saat biaya seller naik, afiliator ikut kena</a></li>
+    <li><a href="../competition-law-affiliates/#id">Hukum persaingan usaha untuk afiliator dan reseller</a></li>
+  </ul>
+</div>
+
+<div class="li-row"><a class="li-btn" href="#"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Komentar di LinkedIn</a></div>
+
+<details><summary>Sumber</summary>
+<ol class="srcs"></ol></details>
+
+<div class="bio"><div class="av">RA</div><p><b>Reka Amorra</b> menulis panduan praktis untuk afiliator kecil di Malaysia, Indonesia, dan Filipina: apa yang berubah dan apa yang perlu dilakukan.</p></div>
+<footer>
+Pandangan dalam tulisan ini adalah pendapat pribadi saya. Saya tidak berafiliasi dengan, tidak dibayar oleh, dan tidak menulis atas nama perusahaan mana pun yang disebut. Klaim terkait Partipost sesuai laporan media dan belum diuji di pengadilan. Ini bukan nasihat hukum, pajak, atau keuangan. Untuk kasusmu sendiri, konsultasikan dengan penasihat yang berkompeten. Riset dan penulisan dibantu alat AI, dan fakta sudah dicek dengan sumber yang tercantum.
+<div class="copy">© 2026 Reka Amorra, Research brief</div>
+</footer>
+</article>
+
+</main>
+
+<script>
+/* Paste the LinkedIn post link here after posting. Until then the buttons stay hidden. */
+var LINKEDIN_POST_URL = "PASTE_LINKEDIN_POST_LINK_HERE";
+
+var SOURCES = [
+ ["Marketing-Interactive, \"Partipost breaks silence as creators pursue legal action over delayed payments\", 22 June 2026","https://www.marketing-interactive.com/partipost-breaks-silence-as-creators-pursue-legal-action-over-delayed-payments"],
+ ["Marketing-Interactive, \"Partipost faces creator backlash over alleged payment delays across SEA\", 2026","https://www.marketing-interactive.com/partipost-faces-creator-backlash-over-alleged-payment-delays-across-sea"],
+ ["Partipost Help Centre, \"When will I get paid?\"","https://partipost.freshdesk.com/support/solutions/articles/36000184475-when-will-i-get-paid-"],
+ ["Quasa, \"Shopee atau TikTok Shop Affiliate, jalur mana yang cocok untuk pemula?\", 27 November 2026 (third-party guide; Shopee scheme checked 25 Nov 2026)","https://quasa.io/id/media/shopee-atau-tiktok-shop-affiliate-jalur-mana-yang-cocok-untuk-pemula"],
+ ["Ecomobi (Lynn Do), guide on global affiliate programmes for Indonesian creators, 5 June 2026 (third-party guide)","https://ecomobi.com/global-affiliate-programs-earn-usd-indonesia/"],
+ ["Databoks (Katadata), rupiah rate, 18 December 2026","https://databoks.katadata.co.id/en/market/statistics/32ec67c22c32882/rupiah-exchange-rate-strengthens-to-idr-184045-per-us-dollar-friday-18-december-2026"],
+ ["Databoks (Katadata), rupiah rate, 9 December 2026 (1 January 2026 level)","https://databoks.katadata.co.id/en/market/statistics/32ec67c22c32882/rupiah-exchange-rate-weakens-to-idr-183787-per-us-dollar-wednesday-09-december-2026"],
+ ["Databoks (Katadata), rupiah rate and macro panel, 11 December 2026 (November inflation)","https://databoks.katadata.co.id/en/market/statistics/32ec67c22c32882/rupiah-exchange-rate-weakens-to-idr-183876-per-us-dollar-friday-11-december-2026"],
+ ["PwC Philippines, \"RMC 38-2026: The 'Blue Check' for Online Sellers\", 14 May 2026","https://www.pwc.com/ph/en/tax/tax-publications/taxwise-or-otherwise/2026/rmc-38-2026-the-blue-check-for-online-sellers.html"],
+ ["The Philippine Star (KPMG), \"BIR's blue check: The badge for online sellers\", 23 June 2026","https://www.philstar.com/sports/2026/06/23/2537056/birs-blue-check-badge-online-sellers"],
+ ["Marketing-Interactive, \"Philippine tax authority rolls out verification seal for online merchants and creators\", 2026","https://www.marketing-interactive.com/philippine-tax-authority-rolls-out-verification-seal-for-online-merchants-and-creators"],
+ ["Daily Tribune, \"Online sellers get 31 Oct deadline for BIR seal\", 29 September 2026","https://tribune.net.ph/story/2026/09/29/online-sellers-get-31-oct-deadline-for-bir-seal"],
+ ["Grant Thornton Philippines, \"BIR prescribes mandatory display of Registration Seal Badge for online businesses\"","https://www.grantthornton.com.ph/insights/articles-and-updates1/tax-notes/bir-prescribes-mandatory-display-of-registration-seal-badge-for-online-businesses/"],
+ ["Respicio & Co., \"BIR registration and electronic invoicing requirements for online e-commerce sellers in the Philippines\"","https://www.respicio.ph/commentaries/bir-registration-and-electronic-invoicing-requirements-for-online-e-commerce-sellers-in-the-philippines"],
+ ["Beancount, \"The Philippines' BIR is now watching freelancer and influencer income\", 13 August 2026 (third-party guide)","https://beancount.io/blog/2026/08/13/philippines-bir-freelancer-influencer-tax-2026-guide.md"],
+ ["InsiderPH, \"TikTok's economic footprint grows beyond digital commerce\", 4 December 2026","https://insiderph.com/tiktoks-economic-footprint-grows-beyond-digital-commerce"]
+];
+
+(function(){
+  // sources
+  var html = SOURCES.map(function(s){return '<li>'+s[0]+'. <a href="'+s[1]+'" target="_blank" rel="noopener">Link</a></li>';}).join('');
+  document.querySelectorAll('.srcs').forEach(function(ol){ol.innerHTML = html;});
+
+  // LinkedIn buttons
+  var ok = /^https?:\/\//.test(LINKEDIN_POST_URL);
+  document.querySelectorAll('.li-btn').forEach(function(a){
+    if(ok){a.href = LINKEDIN_POST_URL; a.target = '_blank'; a.rel = 'noopener';}
+    else {a.style.display = 'none';}
+  });
+  if(!ok){document.querySelectorAll('.li-row').forEach(function(r){r.style.display='none';});}
+
+  // language toggle (English opens by default; #bm or #id switches)
+  var langs = {en:'en', bm:'ms', id:'id'};
+  function setLang(l, push){
+    if(!langs[l]) l = 'en';
+    document.querySelectorAll('article').forEach(function(a){a.classList.toggle('on', a.id === 'a-'+l);});
+    document.querySelectorAll('.langs button').forEach(function(b){b.classList.toggle('on', b.dataset.l === l);});
+    document.documentElement.lang = langs[l];
+    if(push){ history.replaceState(null, '', l === 'en' ? location.pathname + location.search : '#'+l); window.scrollTo(0,0); }
+  }
+  document.querySelectorAll('.langs button').forEach(function(b){
+    b.addEventListener('click', function(){ setLang(b.dataset.l, true); });
+  });
+  setLang((location.hash || '').replace('#','').toLowerCase(), false);
+  window.addEventListener('hashchange', function(){ setLang(location.hash.replace('#','').toLowerCase(), false); });
+
+  // cap point calculators
+  document.querySelectorAll('.calc').forEach(function(c){
+    var cap = c.querySelector('.cap'), rate = c.querySelector('.rate'), out = c.querySelector('.out');
+    function run(){
+      var cv = parseFloat(cap.value), rv = parseFloat(rate.value);
+      if(!(cv > 0) || !(rv > 0)){ out.textContent = '—'; return; }
+      var v = Math.round(cv / (rv / 100));
+      out.innerHTML = c.dataset.msg.replace('{v}', '<b>' + v.toLocaleString(c.dataset.loc) + '</b>');
+    }
+    cap.addEventListener('input', run); rate.addEventListener('input', run); run();
+  });
+})();
+</script>
+</body>
+</html>
