@@ -1,0 +1,1522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 50 SEA Shopping Apps: Which Ones Actually Pay Affiliates in 2026 | Reka Amorra</title>
+<meta name="description" content="A live-audited breakdown of Southeast Asia's Top 50 shopping apps for creators in Malaysia, Indonesia, and the Philippines — direct programs, affiliate networks, payout thresholds, regional bans, and verified closures as of December 2026.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Top 50 SEA Shopping Apps: Which Ones Actually Pay Affiliates in 2026">
+<meta property="og:description" content="13 direct programs, 13 via networks, 24 referral, grocery or closed. Live-audited for MY, ID, and PH creators as of December 2026.">
+<meta property="og:url" content="https://rekaamorra.github.io/research-briefs/affiliate-marketing/top-50-sea-shopping-apps-affiliate/">
+<meta name="author" content="Reka Amorra">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1f2a37;
+  --muted:#5b6b7b;
+  --accent:#2563a8;
+  --line:#e6ebf1;
+  --sky:#eef5fc;
+  --mint:#eaf7f0;
+  --blush:#fdeff1;
+  --lav:#f3effb;
+  --peach:#fff4eb;
+  --red:#b42318;
+  --green:#16794a;
+  --violet:#6941c6;
+  --amber:#b45309;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:#fff;
+  color:var(--ink);
+  font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+h1,h2,h3,.brand,.tile b,.step b,.take b,.take h3,.chart .t{font-family:"Plus Jakarta Sans",Inter,sans-serif}
+a{color:var(--accent);overflow-wrap:anywhere}
+
+/* Sticky Topbar & EN/BM/ID Toggle */
+.topbar{
+  position:sticky;
+  top:0;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+  z-index:20;
+}
+.topbar .wrap{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  min-height:56px;
+  padding-top:6px;
+  padding-bottom:6px;
+}
+.brand{font-weight:800;font-size:15px;letter-spacing:.2px;color:var(--ink);white-space:nowrap}
+.brand span{color:var(--muted);font-weight:600}
+.langs{display:flex;gap:4px;background:var(--sky);padding:4px;border-radius:999px;flex-shrink:0}
+.langs button{
+  border:0;
+  background:transparent;
+  font:700 12.5px Inter,sans-serif;
+  color:var(--muted);
+  padding:6px 11px;
+  border-radius:999px;
+  cursor:pointer;
+}
+.langs button.on{background:#fff;color:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+
+article{display:none}
+article.on{display:block}
+
+/* Header & Byline */
+.kicker{
+  margin:32px 0 10px;
+  color:var(--accent);
+  font:700 12px Inter,sans-serif;
+  letter-spacing:1.4px;
+  text-transform:uppercase;
+}
+h1{font-size:clamp(28px,6vw,40px);line-height:1.15;font-weight:800;margin:0 0 14px;letter-spacing:-.5px}
+.stand{color:var(--muted);font-size:18.5px;line-height:1.5;margin:0 0 18px}
+.byline{
+  font-size:14px;
+  color:var(--muted);
+  padding-bottom:14px;
+  border-bottom:3px solid var(--ink);
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 14px;
+  align-items:center;
+  justify-content:space-between;
+}
+.byline strong{color:var(--ink)}
+
+/* Share & Action Row */
+.social-wrap{margin:18px 0 22px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.sh-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  background:#fff;
+  color:var(--accent);
+  border:1.5px solid var(--accent);
+  text-decoration:none;
+  font:600 13.5px Inter,sans-serif;
+  padding:8px 14px;
+  border-radius:999px;
+  cursor:pointer;
+  line-height:1.1;
+}
+.sh-btn:hover{background:var(--sky)}
+.sh-btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.sh-btn.primary:hover{opacity:.92;background:var(--accent)}
+.sh-btn.wa{background:#ecfdf5;color:#065f46;border-color:#6ee7b7}
+.sh-btn.wa:hover{background:#d1fae5}
+.sh-btn svg{width:15px;height:15px;flex-shrink:0}
+.share-menu{
+  display:none;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:10px;
+  padding:12px;
+  background:#f8fafc;
+  border:1px solid var(--line);
+  border-radius:12px;
+}
+.share-menu.open{display:flex}
+.share-chip{
+  display:inline-flex;
+  align-items:center;
+  height:34px;
+  padding:0 12px;
+  font:600 12.5px Inter,sans-serif;
+  color:var(--ink);
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:999px;
+  text-decoration:none;
+  cursor:pointer;
+}
+.share-chip:hover{border-color:var(--accent);color:var(--accent)}
+.share-chip.wa{background:#ecfdf5;border-color:#a7f3d0;color:#065f46}
+
+/* Credit & TL;DR Boxes */
+.credit{
+  background:#f8fafc;
+  border:1px solid var(--line);
+  border-left:4px solid var(--ink);
+  border-radius:12px;
+  padding:13px 16px;
+  margin:22px 0 16px;
+  font-size:14px;
+  line-height:1.55;
+  color:var(--muted);
+}
+.credit strong{color:var(--ink)}
+.tldr{background:var(--sky);border-radius:18px;padding:20px 22px;margin:18px 0 26px}
+.badge{
+  display:inline-block;
+  font:700 11px Inter,sans-serif;
+  letter-spacing:1.2px;
+  text-transform:uppercase;
+  padding:4px 10px;
+  border-radius:999px;
+  background:var(--accent);
+  color:#fff;
+  margin-bottom:8px;
+}
+.tldr ul{margin:6px 0 0;padding-left:20px}
+.tldr li{margin:7px 0}
+
+/* Headings & Text */
+h2{font-size:25px;line-height:1.25;margin:42px 0 12px;display:flex;gap:12px;align-items:flex-start}
+h2 .num{
+  flex:0 0 34px;
+  height:34px;
+  border-radius:50%;
+  background:var(--accent);
+  color:#fff;
+  font:800 14px Inter,sans-serif;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-top:1px;
+}
+h3{font-size:18px;margin:0 0 6px;line-height:1.3}
+p{margin:0 0 14px}
+
+/* Stat Tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}
+.tile{background:#f7f9fb;border:1px solid var(--line);border-radius:14px;padding:14px 12px;text-align:center}
+.tile.blue{background:var(--sky);border-color:#d4e4f7}
+.tile.lav{background:var(--lav);border-color:#dfd6f6}
+.tile.blush{background:var(--blush);border-color:#f4d3d8}
+.tile b{display:block;font-size:26px;color:var(--ink);line-height:1.15}
+.tile.blue b{color:var(--accent)}
+.tile.lav b{color:var(--violet)}
+.tile.blush b{color:var(--red)}
+.tile span{display:block;font-size:13px;color:var(--muted);line-height:1.35;margin-top:4px}
+
+/* Charts & SVGs */
+.chart{
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:18px;
+  margin:24px 0;
+  background:#fff;
+}
+.chart .t{font-size:17px;font-weight:800;margin-bottom:4px;color:var(--ink)}
+.chart .sub{font-size:13.5px;color:var(--muted);margin-bottom:12px}
+.chart svg{width:100%;max-width:100%;height:auto;display:block}
+.chart .src{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.45}
+
+/* Responsive Tables */
+.table-wrap{
+  width:100%;
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+  border:1px solid var(--line);
+  border-radius:16px;
+  margin:20px 0;
+  background:#fff;
+}
+table.cmp{width:100%;border-collapse:collapse;min-width:560px;font-size:14.5px;line-height:1.45}
+table.cmp th,table.cmp td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+table.cmp thead th{
+  background:#f7f9fb;
+  font:700 12.5px "Plus Jakarta Sans",Inter,sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.6px;
+  color:var(--ink);
+}
+table.cmp tbody tr:last-child td{border-bottom:0}
+.pill{
+  display:inline-block;
+  font:700 11px Inter,sans-serif;
+  letter-spacing:.4px;
+  text-transform:uppercase;
+  padding:2px 8px;
+  border-radius:999px;
+  margin-right:4px;
+  margin-bottom:4px;
+}
+.pill.live{background:var(--mint);color:var(--green)}
+.pill.warn{background:var(--peach);color:var(--amber)}
+.pill.closed{background:var(--blush);color:var(--red)}
+.pill.id{background:var(--sky);color:var(--accent)}
+
+/* Cards & Takes */
+.takes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}
+.take{
+  background:#fbfaff;
+  border:1px solid #e6e0f6;
+  border-radius:16px;
+  padding:16px;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+.take.dir{background:#f8fbff;border-color:#d7e5f5}
+.take .n{
+  display:inline-flex;
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  background:var(--violet);
+  color:#fff;
+  font:700 13px Inter,sans-serif;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:2px;
+}
+.take b,.take h3{display:block;font-size:16.5px;font-weight:800;margin:0;color:var(--ink)}
+.take p{font-size:14.5px;line-height:1.5;margin:0;color:var(--ink)}
+.take .meta{font-size:13.5px;color:var(--muted)}
+.take .links{margin-top:4px;font-size:14px;font-weight:600}
+
+/* Callout Boxes */
+.box{border-radius:16px;padding:18px 20px;margin:22px 0}
+.box .lab{font:700 11.5px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:8px}
+.lesson{background:var(--mint);border:1px solid #cbead9}.lesson .lab{color:var(--green)}
+.watch{background:var(--blush);border:1px solid #f4cfd5}.watch .lab{color:var(--red)}
+.data{background:var(--peach);border:1px solid #f6dcc4}.data .lab{color:var(--amber)}
+.box ul{margin:6px 0 0;padding-left:20px}
+.box li{margin:7px 0;font-size:15px;line-height:1.5}
+
+.li-row{margin:24px 0;display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+
+/* Interactive Save This Checklist */
+.check{
+  border:2px dashed #9fc0e6;
+  border-radius:18px;
+  padding:18px 20px;
+  margin:28px 0;
+  background:#fff;
+}
+.check-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.check .badge{background:var(--green);margin-bottom:0}
+.check-count{font:600 13px Inter,sans-serif;color:var(--muted)}
+.check label{
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  padding:9px 0;
+  font-size:15.5px;
+  line-height:1.45;
+  cursor:pointer;
+  border-bottom:1px solid #f0f3f6;
+}
+.check label:last-of-type{border-bottom:0}
+.check input{width:18px;height:18px;margin-top:3px;accent-color:var(--green);flex:0 0 18px;cursor:pointer}
+.check input:checked+span{color:var(--muted);text-decoration:line-through}
+
+/* Sources & Footer */
+details{border-top:1px solid var(--line);margin-top:30px;padding-top:14px}
+summary{cursor:pointer;font:700 15px Inter,sans-serif;color:var(--ink)}
+details ol{font-size:13.5px;line-height:1.55;color:var(--muted);padding-left:20px;margin-top:12px}
+details li{margin:7px 0;overflow-wrap:anywhere}
+
+footer.bio{
+  margin:34px 0 44px;
+  padding:20px;
+  border-radius:16px;
+  background:#f7f9fb;
+  border:1px solid var(--line);
+  font-size:13.5px;
+  line-height:1.55;
+  color:var(--muted);
+}
+.bio-head{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.av{
+  flex:0 0 48px;
+  height:48px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#cfe0f5,#e9dcf7);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font:800 17px "Plus Jakarta Sans",Inter,sans-serif;
+  color:var(--ink);
+}
+.bio-head p{margin:0;color:var(--ink);font-weight:600;font-size:14.5px}
+footer.bio p{margin:0 0 8px}
+footer.bio .copy{margin:10px 0 0;font-weight:600;color:var(--ink)}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  .topbar .wrap{padding-left:12px;padding-right:12px}
+  .brand{font-size:13.5px}
+  .langs button{padding:5px 9px;font-size:12px}
+  .kicker{margin-top:24px}
+  h2{font-size:21px;margin-top:34px}
+  h2 .num{flex:0 0 30px;height:30px;font-size:13px}
+  .tiles{grid-template-columns:1fr;gap:8px}
+  .takes{grid-template-columns:1fr}
+  .tldr,.box,.chart,.check{padding:15px}
+  .sh-btn{font-size:13px;padding:8px 12px}
+}
+@media print{
+  @page{margin:14mm}
+  body{font-size:11.5pt;line-height:1.5;color:#000;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .topbar,.social-wrap,.li-row,.share-menu{display:none !important}
+  .wrap{max-width:100%;padding:0}
+  article{display:none !important}
+  article.on{display:block !important}
+  h1{font-size:22pt}
+  h2{font-size:15pt;margin-top:20px;break-after:avoid;page-break-after:avoid}
+  .tldr,.credit,.box,.chart,.take,.tile,.check,.bio,.table-wrap{break-inside:avoid;page-break-inside:avoid}
+  .table-wrap{overflow:visible;border:1px solid #cbd5e1}
+  table.cmp{min-width:0;width:100%;font-size:9.5pt}
+  .takes{grid-template-columns:repeat(2,1fr);gap:10px}
+  .tiles{grid-template-columns:repeat(3,1fr)}
+  a{color:#1d4ed8;text-decoration:underline}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">Reka Amorra <span>· Creator Playbook</span></div>
+    <nav class="langs" aria-label="Language selector">
+      <button type="button" data-l="en" class="on" aria-pressed="true">EN</button>
+      <button type="button" data-l="bm" aria-pressed="false">BM</button>
+      <button type="button" data-l="id" aria-pressed="false">ID</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ===================== ENGLISH ===================== -->
+<article id="a-en" class="on" lang="en">
+  <div class="kicker">Affiliate Marketing · Southeast Asia · Live-Audited Dec 2026</div>
+  <h1>Top 50 SEA Shopping Apps: Which Ones Actually Pay Affiliates in 2026</h1>
+  <p class="stand">Most "Top 50 shopping app" lists count downloads — not whether a creator in Malaysia, Indonesia, or the Philippines can actually sign up, link products, and get paid. Every portal, network, and closure below was live-audited on 27 December 2026.</p>
+  <div class="byline">
+    <span>By <strong>Reka Amorra</strong> · Research Brief</span>
+    <span>Live-audited: <strong>27 December 2026</strong> · 7 min read</span>
+  </div>
+
+  <div class="social-wrap">
+    <div class="btns">
+      <button type="button" class="sh-btn primary" onclick="shareArticle('share-en')">Share Brief</button>
+      <a class="sh-btn wa" data-share="wa" target="_blank" rel="noopener" href="https://web.whatsapp.com/send">WhatsApp</a>
+      <button type="button" class="sh-btn" onclick="printArticle()">Print / Save as PDF</button>
+    </div>
+    <div class="share-menu" id="share-en">
+      <a class="share-chip wa" data-share="wa" target="_blank" rel="noopener" href="https://web.whatsapp.com/send">WhatsApp</a>
+      <a class="share-chip" data-share="li" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/">LinkedIn</a>
+      <a class="share-chip" data-share="mail" href="mailto:?subject=Top%2050%20SEA%20Shopping%20Apps">Email</a>
+      <button type="button" class="share-chip" onclick="copyLink(this)">Copy Link</button>
+    </div>
+  </div>
+
+  <div class="credit">
+    <strong>Source Credit &amp; Audit Note:</strong> The Top 50 Southeast Asia shopping app ranking baseline draws on <strong>Business of Apps</strong> regional download data. Every outbound sign-up URL, affiliate program status, regulatory restriction, and platform closure in this playbook was independently live-checked via HTTP and browser inspection on <strong>27 December 2026</strong>.
+  </div>
+
+  <div class="tldr">
+    <span class="badge">TL;DR</span>
+    <ul>
+      <li><strong>Only half the Top 50 pay real creator commissions:</strong> 13 run direct affiliate portals, 13 pay via networks, and 24 are referral-only, grocery/quick-commerce, or <strong>closed/defunct</strong> (BeautyMNL, Bukalapak physical marketplace, and Sendo).</li>
+      <li><strong>Start with the Big 3 in your home country:</strong> Shopee, TikTok Shop (operating in Indonesia as the merged <strong>Shop | Tokopedia</strong> ecosystem), and Lazada cover the vast majority of buyer checkout trust.</li>
+      <li><strong>Country bans &amp; network exits changed the map in 2025–2026:</strong> ACCESSTRADE closed Malaysia &amp; Singapore on <strong>31 Oct 2025</strong> (Indonesia stays live). Temu is banned in Indonesia; SHEIN exited local Indonesia ops in Jul 2021; AliExpress faces Indonesia's US$100 import floor (Permendag No. 31/2023).</li>
+      <li><strong>Payout friction differs sharply by country:</strong> Lazada's payout floor is MYR 60 in Malaysia, Rp10,000 in Indonesia, and ₱1,200 + BIR invoice compliance in the Philippines.</li>
+    </ul>
+  </div>
+
+  <h2><span class="num">01</span> The Top 50 Breakdown: Where Commissions Actually Exist</h2>
+  <p>Download charts mix full-scale marketplaces, grocery runners, brand apps, and legacy names that have already shut down. Once we strip out defunct platforms (BeautyMNL, Bukalapak's physical marketplace, and Sendo) and referral-only grocery apps, only <strong>26 of the Top 50</strong> offer structured creator affiliate programs — split evenly between direct portals and affiliate networks.</p>
+
+  <div class="tiles">
+    <div class="tile blue"><b>13</b><span>Direct Affiliate Portals<br>(26% of Top 50)</span></div>
+    <div class="tile lav"><b>13</b><span>Via Affiliate Networks<br>(26% of Top 50)</span></div>
+    <div class="tile blush"><b>24</b><span>Referral / Closed / Grocery<br>(48% of Top 50)</span></div>
+  </div>
+
+  <div class="chart">
+    <div class="t">Top 50 SEA Shopping Apps by Affiliate Access (Live-Audited Dec 2026)</div>
+    <div class="sub">Adjusted for confirmed closures: BeautyMNL (PH), Bukalapak physical marketplace (ID), and Sendo (VN).</div>
+    <svg viewBox="0 0 680 190" role="img" aria-label="Stacked bar chart of Top 50 SEA shopping apps: 13 Direct, 13 Via Networks, 24 Referral, Closed or Grocery">
+      <rect x="10" y="18" width="171.6" height="44" rx="8" fill="#2563a8"/>
+      <rect x="176" y="18" width="177.2" height="44" fill="#6941c6"/>
+      <rect x="353.2" y="18" width="316.8" height="44" rx="8" fill="#e2a8b1"/>
+      <rect x="353.2" y="18" width="10" height="44" fill="#e2a8b1"/>
+      <rect x="171" y="18" width="10" height="44" fill="#6941c6"/>
+      <text x="95" y="45" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">13 Direct (26%)</text>
+      <text x="265" y="45" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">13 Networks (26%)</text>
+      <text x="511" y="45" fill="#6b1622" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">24 Referral / Closed / Grocery (48%)</text>
+
+      <rect x="10" y="82" width="14" height="14" rx="3" fill="#2563a8"/>
+      <text x="32" y="94" fill="#1f2a37" font-family="Inter,sans-serif" font-size="12.5" font-weight="700">13 Direct (26%)</text>
+      <text x="32" y="110" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="10.8">Shopee, TikTok Shop / Shop | Tokopedia, Lazada, Temu, SHEIN, AliExpress, Amazon.sg, Blibli, PG Mall, Tiki</text>
+
+      <rect x="10" y="124" width="14" height="14" rx="3" fill="#6941c6"/>
+      <text x="32" y="136" fill="#1f2a37" font-family="Inter,sans-serif" font-size="12.5" font-weight="700">13 Via Networks (26%)</text>
+      <text x="32" y="152" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="11.5">Zalora, Sephora, Watsons, Decathlon, Nike, Uniqlo, Adidas &amp; retail via Involve Asia / impact.com / ACCESSTRADE ID</text>
+
+      <rect x="10" y="166" width="14" height="14" rx="3" fill="#e2a8b1"/>
+      <text x="32" y="178" fill="#1f2a37" font-family="Inter,sans-serif" font-size="12.5" font-weight="700">24 Referral / Closed / Grocery (48%)</text>
+      <text x="275" y="178" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="11.5">Quick-commerce + retired (BeautyMNL, Bukalapak physical, Sendo)</text>
+    </svg>
+    <div class="src">Source: Business of Apps SEA shopping app baseline, re-classified via live portal &amp; closure audit by Reka Amorra (27 Dec 2026).</div>
+  </div>
+
+  <h2><span class="num">02</span> The Big 3 Across Malaysia, Indonesia &amp; the Philippines</h2>
+  <p>Before chasing secondary apps, lock down the three marketplaces where buyers already keep saved payment methods and addresses. In Indonesia, note that TikTok Shop and Tokopedia operate under a merged backend (<strong>Shop | Tokopedia</strong>).</p>
+
+  <div class="table-wrap">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th>Platform</th>
+          <th>Malaysia (MY)</th>
+          <th>Indonesia (ID)</th>
+          <th>Philippines (PH)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Shopee Affiliate</strong><br><span class="pill live">Live</span></td>
+          <td>Open via app &amp; <a href="https://affiliate.shopee.com.my/" target="_blank" rel="noopener">affiliate.shopee.com.my</a>. Local MY bank account matching IC required; Shopee Video &amp; Live push highest extra commissions.</td>
+          <td>Open via app &amp; <a href="https://affiliate.shopee.co.id/" target="_blank" rel="noopener">affiliate.shopee.co.id</a>. Local bank + KTP/NPWP matching required to avoid payout holds.</td>
+          <td>Open via app &amp; <a href="https://affiliate.shopee.ph/" target="_blank" rel="noopener">affiliate.shopee.ph</a>. Requires active public social post within last 14 days; strict one-account rule.</td>
+        </tr>
+        <tr>
+          <td><strong>TikTok Shop Affiliate</strong><br><span class="pill live">Live</span></td>
+          <td>Native TikTok Shop Creator Center (<a href="https://seller-my.tiktok.com/" target="_blank" rel="noopener">seller-my.tiktok.com</a>). Yellow basket on short videos &amp; LIVE streams; fast mobile checkout.</td>
+          <td><strong>Merged "Shop | Tokopedia" ecosystem</strong> (<a href="https://seller-id.tokopedia.com/" target="_blank" rel="noopener">seller-id.tokopedia.com</a>). Standalone <a href="https://affiliate.tokopedia.com/" target="_blank" rel="noopener">affiliate.tokopedia.com</a> still loads, but integrated sellers &amp; dual-listed catalogues run through the unified Shop | Tokopedia Affiliate Center.</td>
+          <td>Native TikTok Shop Creator Center (<a href="https://seller-ph.tiktok.com/" target="_blank" rel="noopener">seller-ph.tiktok.com</a>). Strong live-selling &amp; short-video conversion; BIR tax compliance applies as earnings scale.</td>
+        </tr>
+        <tr>
+          <td><strong>Lazada (LazAffiliates)</strong><br><span class="pill live">Live</span></td>
+          <td>Open via app &amp; <a href="https://www.lazada.com.my/lazada-affiliate-program/" target="_blank" rel="noopener">lazada.com.my</a> (also via Involve Asia). Payout floor: <strong>MYR 60</strong>. Details must be entered in English matching MyKad &amp; bank.</td>
+          <td>Open via app &amp; <a href="https://www.lazada.co.id/lazada-affiliate-program/" target="_blank" rel="noopener">lazada.co.id</a>. Very low payout threshold: <strong>Rp10,000</strong>. Bank holder name must strictly match KTP.</td>
+          <td>Open via app &amp; <a href="https://www.lazada.com.ph/lazadaaffiliateprogram" target="_blank" rel="noopener">lazada.com.ph/lazadaaffiliateprogram</a>. Payout floor: <strong>₱1,200 + BIR invoice</strong> compliance required before bank release.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2><span class="num">03</span> Beyond the Big 3: Cross-Border &amp; Niche Programs</h2>
+  <p>Cross-border apps offer higher headline percentages than domestic marketplaces, but regulatory walls across Southeast Asia mean an app that converts in Kuala Lumpur or Manila can be completely blocked in Jakarta.</p>
+
+  <div class="takes">
+    <div class="take">
+      <div><span class="pill live">Live MY &amp; PH</span><span class="pill closed">Banned ID</span></div>
+      <h3>Temu Affiliate</h3>
+      <p>Active in Malaysia and the Philippines with aggressive new-user download bonuses and up to 30% order commission via <a href="https://www.temu.com/affiliate_recruit.html" target="_blank" rel="noopener">Temu Affiliate Recruit →</a>.</p>
+      <p class="meta"><strong>Indonesia caveat:</strong> Officially blocked from Google Play &amp; Apple App Store in Indonesia since late 2024 to protect local MSMEs. No Indonesia operation or affiliate program.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Live MY &amp; PH</span><span class="pill warn">Restricted ID</span></div>
+      <h3>AliExpress Affiliate Portals</h3>
+      <p>Strong for niche gadgets, tools, and hobby gear in MY &amp; PH via <a href="https://portals.aliexpress.com/affiportals/web/portals.htm" target="_blank" rel="noopener">AliExpress Affiliate Portals →</a> (or Involve Asia).</p>
+      <p class="meta"><strong>Indonesia caveat:</strong> Restricted by <strong>Permendag No. 31/2023</strong>, which sets a <strong>US$100 minimum unit price</strong> on direct cross-border retail imports — effectively blocking low-ticket AliExpress consumer orders.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Live MY &amp; PH</span><span class="pill closed">No Local ID Ops</span></div>
+      <h3>SHEIN</h3>
+      <p>High-converting fashion &amp; haul traffic in Malaysia and the Philippines via Involve Asia, Admitad, or SHEIN's in-app Creator Center.</p>
+      <p class="meta"><strong>Indonesia caveat:</strong> SHEIN voluntarily <strong>ceased localized Indonesia operations in July 2021</strong>. Do not target Indonesian domestic shoppers with SHEIN links.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Live SG / Global</span></div>
+      <h3>Amazon Associates (SG &amp; OneLink)</h3>
+      <p>Amazon has no domestic store in MY, ID, or PH, making <a href="https://affiliate-program.amazon.sg/" target="_blank" rel="noopener">Amazon.sg</a> the nearest regional store. MY, ID, and PH creators can sign up (usually receiving SGD/USD via Wise or Payoneer) and route international clicks using <a href="https://affiliate-program.amazon.com/help/node/topic/G62UTXAN2H3MRGJL" target="_blank" rel="noopener">OneLink →</a>.</p>
+      <p class="meta">Best fit for English-language tech, books, expat, or global audiences rather than local RM/Rp/₱ deal hunters.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Live Networks</span></div>
+      <h3>Affiliate Networks (Multi-Brand)</h3>
+      <p>Networks unlock 13+ of the Top 50 apps (Zalora, Sephora, Watsons, Decathlon, Nike, Uniqlo) plus travel &amp; finance under one consolidated payout threshold instead of managing separate brand approvals.</p>
+      <p class="meta">Use <strong>Involve Asia</strong> for MY/ID/PH/SG/VN retail, <strong>impact.com</strong> for global SaaS &amp; brand programs (70+ currencies), and <strong>ACCESSTRADE Indonesia</strong> for ID-only campaigns.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Local Specialists</span></div>
+      <h3>Blibli (ID) · PG Mall (MY) · Tiki (VN)</h3>
+      <p><strong>Blibli Affiliate</strong> is live in Indonesia via the Blibli app (<em>Komisi Affiliate</em>). <strong>PG Mall</strong> (<a href="https://www.pgmall.my/" target="_blank" rel="noopener">pgmall.my</a>) runs Malaysia's ConsuMerchant referral cashback model. <strong>Tiki</strong> remains live in Vietnam only (<a href="https://tiki.vn/khuyen-mai/tiki-tiep-thi-lien-ket" target="_blank" rel="noopener">Tiki Affiliate VN →</a>; legacy <code>/affiliate</code> path is 404).</p>
+    </div>
+  </div>
+
+  <section id="directory-en">
+    <h2><span class="num">04</span> Official Sign-Up Directory (Live Links Only)</h2>
+    <p>Skip middleman blogs and dead country portals. Every link below was verified HTTP 200 and accepting new creator registrations on 27 December 2026.</p>
+
+    <div class="takes">
+      <div class="take dir">
+        <div><span class="pill live">MY · ID · PH · SG · VN</span></div>
+        <h3>Involve Asia</h3>
+        <p>One dashboard for 500+ SEA brands with centralised payouts across Malaysia, Indonesia, the Philippines, Singapore, and Vietnam.</p>
+        <p class="links"><a href="https://app.involve.asia/v2/create-account" target="_blank" rel="noopener">Create Account →</a> · <a href="https://involve.asia/top-affiliate-programs/" target="_blank" rel="noopener">Browse Programs</a></p>
+      </div>
+
+      <div class="take dir">
+        <div><span class="pill id">Indonesia Only</span></div>
+        <h3>ACCESSTRADE Indonesia</h3>
+        <p>Active SEA CPA network for Indonesian publishers (PT. Interspace Indonesia) with local bank payouts. <em>Note: MY &amp; SG closed Oct 2025.</em></p>
+        <p class="links"><a href="https://accesstrade.co.id" target="_blank" rel="noopener">Indonesia Portal →</a> · <a href="https://accesstrade.co.id/publisher/register" target="_blank" rel="noopener">Publisher Sign-Up</a></p>
+      </div>
+
+      <div class="take dir">
+        <div><span class="pill live">Global · 70+ Currencies</span></div>
+        <h3>impact.com</h3>
+        <p>Global partnership marketplace connecting creators with 6,500+ vetted brands and automated payouts in 70+ currencies.</p>
+        <p class="links"><a href="https://impact.com/partners/affiliate-partners/" target="_blank" rel="noopener">Join Marketplace →</a> · <a href="https://help.impact.com/partner/what-would-you-like-to-learn-about/getting-started/sign-up-as-a-partner-on-impactcom" target="_blank" rel="noopener">Sign-Up Guide</a></p>
+      </div>
+
+      <div class="take dir">
+        <div><span class="pill live">SG Store + Global OneLink</span></div>
+        <h3>Amazon Associates</h3>
+        <p>Closest regional store for MY/SG is Amazon.sg; link international stores (US, UK, JP, AU, SG &amp; more) via OneLink.</p>
+        <p class="links"><a href="https://affiliate-program.amazon.sg/" target="_blank" rel="noopener">Amazon.sg →</a> · <a href="https://affiliate-program.amazon.com/help/node/topic/G62UTXAN2H3MRGJL" target="_blank" rel="noopener">OneLink Help →</a></p>
+      </div>
+    </div>
+
+    <div class="li-row">
+      <button type="button" class="sh-btn" onclick="printArticle()">Print / Save as PDF</button>
+    </div>
+
+    <div class="box watch">
+      <div class="lab">Closure &amp; Sunset Notes (Verified 27 Dec 2026 — Do Not Apply)</div>
+      <ul>
+        <li><strong>ACCESSTRADE Malaysia &amp; Singapore:</strong> Closed operations on <strong>31 October 2025</strong>. Both country homepages carry official service termination notices, and the publisher sign-up portal disables MY/SG registrations (redirecting to Indonesia only).</li>
+        <li><strong>BeautyMNL (Philippines):</strong> Defunct since approximately <strong>August 2023</strong> following merchant payment defaults and investor pullout. The apex domain shows only a static holding page and <code>www.</code> returns 404.</li>
+        <li><strong>Bukalapak (Indonesia):</strong> Permanently closed its <strong>physical-goods marketplace in February 2025</strong> (final physical order deadline 9 Feb 2025). The platform pivoted strictly to virtual products (pulsa, bill payments, vouchers) and Mitra Bukalapak O2O; traditional retail affiliate links no longer apply.</li>
+        <li><strong>Sendo (Vietnam):</strong> Shut down its general e-commerce marketplace on <strong>15 April 2025</strong>, and subsequently closed <strong>Sendo Farm on 10 July 2026</strong> — completing FPT's exit from B2C e-commerce.</li>
+      </ul>
+    </div>
+  </section>
+
+  <h2><span class="num">05</span> Start-to-Payout Decision Flowchart</h2>
+  <p>Pick your entry lane based on where your audience actually lives and pays — not whichever program advertises the biggest percentage banner.</p>
+
+  <div class="chart">
+    <div class="t">Creator Decision Flow: From First Link to Bank Payout</div>
+    <div class="sub">Choose your primary market path, clear local tax/bank gates early, and avoid dead or region-blocked portals.</div>
+    <svg viewBox="0 0 680 355" role="img" aria-label="Start-to-payout decision flowchart for SEA affiliate creators">
+      <defs>
+        <marker id="arr-en" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#5b6b7b"/>
+        </marker>
+      </defs>
+
+      <!-- Step 1 -->
+      <rect x="140" y="10" width="400" height="48" rx="10" fill="#1f2a37"/>
+      <text x="340" y="31" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">1. WHERE DO YOUR BUYERS CHECK OUT?</text>
+      <text x="340" y="47" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Match platform to audience currency &amp; local regulation</text>
+
+      <!-- Lines from Step 1 -->
+      <line x1="250" y1="58" x2="115" y2="96" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-en)"/>
+      <line x1="340" y1="58" x2="340" y2="96" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-en)"/>
+      <line x1="430" y1="58" x2="565" y2="96" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-en)"/>
+
+      <!-- 3 Market Lanes -->
+      <rect x="10" y="100" width="210" height="84" rx="10" fill="#eef5fc" stroke="#2563a8" stroke-width="1.5"/>
+      <text x="115" y="121" fill="#2563a8" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">MALAYSIA (MY)</text>
+      <text x="115" y="139" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Shopee MY · TikTok Shop MY</text>
+      <text x="115" y="155" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Lazada (MYR 60) · Involve Asia</text>
+      <text x="115" y="171" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="10.8" text-anchor="middle">+ Temu / SHEIN / PG Mall</text>
+
+      <rect x="235" y="100" width="210" height="84" rx="10" fill="#fdeff1" stroke="#b42318" stroke-width="1.5"/>
+      <text x="340" y="121" fill="#b42318" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">INDONESIA (ID)</text>
+      <text x="340" y="139" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Shopee ID · Shop | Tokopedia</text>
+      <text x="340" y="155" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Lazada (Rp10k) · Blibli · Involve</text>
+      <text x="340" y="171" fill="#b42318" font-family="Inter,sans-serif" font-size="10.2" font-weight="600" text-anchor="middle">+ ACCESSTRADE ID · No Temu/SHEIN</text>
+
+      <rect x="460" y="100" width="210" height="84" rx="10" fill="#eaf7f0" stroke="#16794a" stroke-width="1.5"/>
+      <text x="565" y="121" fill="#16794a" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">PHILIPPINES (PH)</text>
+      <text x="565" y="139" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Shopee PH · TikTok Shop PH</text>
+      <text x="565" y="155" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Lazada (₱1,200) · Involve Asia</text>
+      <text x="565" y="171" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="10.8" text-anchor="middle">+ Temu / SHEIN (Skip BeautyMNL)</text>
+
+      <!-- Lines to Step 3 -->
+      <line x1="115" y1="184" x2="250" y2="220" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-en)"/>
+      <line x1="340" y1="184" x2="340" y2="220" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-en)"/>
+      <line x1="565" y1="184" x2="430" y2="220" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-en)"/>
+
+      <!-- Step 3: Compliance Gate -->
+      <rect x="20" y="224" width="640" height="52" rx="10" fill="#fff4eb" stroke="#b45309" stroke-width="1.5"/>
+      <text x="340" y="245" fill="#b45309" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">2. CLEAR PAYOUT &amp; TAX GATE BEFORE SCALING TRAFFIC</text>
+      <text x="340" y="263" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.2" text-anchor="middle">Exact ID-to-bank match (MY/ID/PH) · NPWP (ID) · BIR invoice readiness (PH) · Wise/Payoneer (SG/Global)</text>
+
+      <!-- Line to Step 4 -->
+      <line x1="340" y1="276" x2="340" y2="300" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-en)"/>
+
+      <!-- Step 4: Payout -->
+      <rect x="100" y="304" width="480" height="42" rx="10" fill="#16794a"/>
+      <text x="340" y="329" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">3. VERIFY FIRST WITHDRAWAL → ADD 1 NETWORK</text>
+    </svg>
+    <div class="src">Reka Amorra Creator Playbook workflow (updated 27 Dec 2026).</div>
+  </div>
+
+  <h2><span class="num">06</span> What I Would Do</h2>
+  <div class="takes">
+    <div class="take">
+      <span class="n">1</span>
+      <b>Run a 2+1 stack, never 10 dashboards</b>
+      <p>Pick two local Big 3 direct portals (Shopee + TikTok Shop / Shop | Tokopedia, or Shopee + Lazada) plus one aggregator network (Involve Asia for MY/ID/PH, or impact.com for global SaaS/brands).</p>
+    </div>
+    <div class="take">
+      <span class="n">2</span>
+      <b>Delete dead links before publishing</b>
+      <p>Scrub ACCESSTRADE MY/SG, BeautyMNL, Bukalapak physical-product links, and Sendo from your link-in-bio and old blog posts. Dead links leak trust and earn zero.</p>
+    </div>
+    <div class="take">
+      <span class="n">3</span>
+      <b>Separate MY/PH from Indonesia cross-border picks</b>
+      <p>If you publish trilingual or regional content, never push Temu, SHEIN, or sub-US$100 AliExpress items to Indonesian viewers — route ID traffic to Shopee ID, Shop | Tokopedia, Lazada ID, or Blibli instead.</p>
+    </div>
+    <div class="take">
+      <span class="n">4</span>
+      <b>Trigger one small withdrawal first</b>
+      <p>Do not scale ad spend or content sprints until your first bank payout clears — especially in the Philippines (BIR invoice checks on Lazada) and Indonesia (KTP/NPWP bank name matching).</p>
+    </div>
+  </div>
+
+  <div class="check" data-check="en">
+    <div class="check-head">
+      <span class="badge">Save This · Launch Checklist</span>
+      <span class="check-count">0 / 6 done</span>
+    </div>
+    <label><input type="checkbox"><span>I registered on at least two live Big 3 direct portals for my home market (Shopee, TikTok Shop / Shop | Tokopedia, or Lazada).</span></label>
+    <label><input type="checkbox"><span>I opened one live network account (Involve Asia for MY/ID/PH, impact.com for global, or ACCESSTRADE Indonesia for ID only).</span></label>
+    <label><input type="checkbox"><span>I removed any legacy links to closed programs (ACCESSTRADE MY/SG, BeautyMNL, Bukalapak physical goods, Sendo).</span></label>
+    <label><input type="checkbox"><span>My Indonesian content excludes Temu, SHEIN, and sub-US$100 AliExpress links (Permendag No. 31/2023).</span></label>
+    <label><input type="checkbox"><span>My bank account holder name matches my legal ID (MyKad / KTP / PH government ID) and my tax/BIR invoice setup is checked.</span></label>
+    <label><input type="checkbox"><span>I tested one live product link on mobile and confirmed tracking clicks before scaling content.</span></label>
+  </div>
+
+  <details>
+    <summary>Sources &amp; Live Verification Log (Audited 27 December 2026)</summary>
+    <ol class="srcs"></ol>
+  </details>
+
+  <footer class="bio">
+    <div class="bio-head">
+      <div class="av">RA</div>
+      <p>Reka Amorra writes practical, live-checked research briefs on affiliate marketing in Malaysia, Indonesia, and the Philippines.</p>
+    </div>
+    <p>Views are my own. Not affiliated with or representing any organisation, including Shopee, Lazada, TikTok, Tokopedia, Involve Asia, ACCESSTRADE, impact.com, or Amazon. Not tax, legal, or financial advice.</p>
+    <p>Research and drafting were assisted by AI tools. Every live URL, redirect, regulatory rule, and closure note was verified against primary portals and reporting on 27 December 2026.</p>
+    <p class="copy">&copy; 2026 Reka Amorra · Research Brief</p>
+  </footer>
+</article>
+
+<!-- ===================== BAHASA MELAYU ===================== -->
+<article id="a-bm" lang="ms">
+  <div class="kicker">Pemasaran Afiliasi · Asia Tenggara · Semakan Langsung Dis 2026</div>
+  <h1>50 Aplikasi Beli-Belah Teratas Asia Tenggara: Mana Satu Benar-Benar Membayar Afiliasi pada 2026</h1>
+  <p class="stand">Kebanyakan senarai "50 aplikasi beli-belah teratas" hanya mengira muat turun — bukan sama ada pencipta kandungan di Malaysia, Indonesia, atau Filipina benar-benar boleh mendaftar, berkongsi pautan, dan menerima bayaran. Setiap portal, rangkaian, dan penutupan di bawah telah diaudit secara langsung pada 27 Disember 2026.</p>
+  <div class="byline">
+    <span>Oleh <strong>Reka Amorra</strong> · Ringkasan Penyelidikan</span>
+    <span>Semakan langsung: <strong>27 Disember 2026</strong> · 7 min bacaan</span>
+  </div>
+
+  <div class="social-wrap">
+    <div class="btns">
+      <button type="button" class="sh-btn primary" onclick="shareArticle('share-bm')">Kongsi Artikel</button>
+      <a class="sh-btn wa" data-share="wa" target="_blank" rel="noopener" href="https://web.whatsapp.com/send">WhatsApp</a>
+      <button type="button" class="sh-btn" onclick="printArticle()">Cetak / Simpan PDF</button>
+    </div>
+    <div class="share-menu" id="share-bm">
+      <a class="share-chip wa" data-share="wa" target="_blank" rel="noopener" href="https://web.whatsapp.com/send">WhatsApp</a>
+      <a class="share-chip" data-share="li" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/">LinkedIn</a>
+      <a class="share-chip" data-share="mail" href="mailto:?subject=50%20Aplikasi%20Beli-Belah%20Asia%20Tenggara">E-mel</a>
+      <button type="button" class="share-chip" onclick="copyLink(this)">Salin Pautan</button>
+    </div>
+  </div>
+
+  <div class="credit">
+    <strong>Kredit Sumber &amp; Nota Audit:</strong> Asas senarai 50 aplikasi beli-belah teratas Asia Tenggara merujuk data muat turun serantau <strong>Business of Apps</strong>. Setiap pautan pendaftaran, status program afiliasi, sekatan peraturan, dan penutupan platform dalam panduan ini disemak secara langsung melalui HTTP dan pelayar web pada <strong>27 Disember 2026</strong>.
+  </div>
+
+  <div class="tldr">
+    <span class="badge">Ringkasan Pantas (TL;DR)</span>
+    <ul>
+      <li><strong>Hanya separuh daripada 50 teratas membayar komisen afiliasi sebenar:</strong> 13 menawarkan portal langsung, 13 melalui rangkaian afiliasi, dan 24 ialah aplikasi rujukan sahaja, barangan runcit, atau <strong>sudah ditutup</strong> (BeautyMNL, pasaran fizikal Bukalapak, dan Sendo).</li>
+      <li><strong>Mulakan dengan 3 Utama di negara anda:</strong> Shopee, TikTok Shop (beroperasi di Indonesia sebagai ekosistem gabungan <strong>Shop | Tokopedia</strong>), dan Lazada menguasai kepercayaan pembayaran pembeli.</li>
+      <li><strong>Penutupan rangkaian &amp; sekatan negara mengubah landskap 2025–2026:</strong> ACCESSTRADE menamatkan operasi Malaysia &amp; Singapura pada <strong>31 Okt 2025</strong> (hanya Indonesia masih aktif). Temu disekat di Indonesia; SHEIN menghentikan operasi tempatan Indonesia pada Jul 2021; AliExpress tertakluk kepada harga minimum import US$100 di Indonesia (Permendag No. 31/2023).</li>
+      <li><strong>Ambang bayaran berbeza mengikut negara:</strong> Pengeluaran Lazada bermula pada MYR 60 di Malaysia, Rp10,000 di Indonesia, dan ₱1,200 + invois BIR di Filipina.</li>
+    </ul>
+  </div>
+
+  <h2><span class="num">01</span> Pecahan 50 Teratas: Di Mana Komisen Sebenar Wujud</h2>
+  <p>Carta muat turun mencampurkan pasaran besar, aplikasi barangan runcit, kedai jenama, dan platform lama yang telah gulung tikar. Selepas mengasingkan platform yang ditutup (BeautyMNL, pasaran barangan fizikal Bukalapak, dan Sendo) serta aplikasi rujukan sahaja, hanya <strong>26 daripada 50 teratas</strong> menawarkan program afiliasi pencipta berstruktur.</p>
+
+  <div class="tiles">
+    <div class="tile blue"><b>13</b><span>Portal Afiliasi Langsung<br>(26% daripada 50)</span></div>
+    <div class="tile lav"><b>13</b><span>Melalui Rangkaian Afiliasi<br>(26% daripada 50)</span></div>
+    <div class="tile blush"><b>24</b><span>Rujukan / Ditutup / Runcit<br>(48% daripada 50)</span></div>
+  </div>
+
+  <div class="chart">
+    <div class="t">50 Aplikasi Beli-Belah Teratas Asia Tenggara Mengikut Akses Afiliasi (Dis 2026)</div>
+    <div class="sub">Dilaraskan mengikut penutupan disahkan: BeautyMNL (PH), pasaran fizikal Bukalapak (ID), dan Sendo (VN).</div>
+    <svg viewBox="0 0 680 190" role="img" aria-label="Carta bar bertindan 50 aplikasi beli-belah Asia Tenggara: 13 Langsung, 13 Rangkaian, 24 Rujukan, Ditutup atau Runcit">
+      <rect x="10" y="18" width="171.6" height="44" rx="8" fill="#2563a8"/>
+      <rect x="176" y="18" width="177.2" height="44" fill="#6941c6"/>
+      <rect x="353.2" y="18" width="316.8" height="44" rx="8" fill="#e2a8b1"/>
+      <rect x="353.2" y="18" width="10" height="44" fill="#e2a8b1"/>
+      <rect x="171" y="18" width="10" height="44" fill="#6941c6"/>
+      <text x="95" y="45" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">13 Langsung (26%)</text>
+      <text x="265" y="45" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">13 Rangkaian (26%)</text>
+      <text x="511" y="45" fill="#6b1622" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">24 Rujukan / Ditutup / Runcit (48%)</text>
+
+      <rect x="10" y="82" width="14" height="14" rx="3" fill="#2563a8"/>
+      <text x="32" y="94" fill="#1f2a37" font-family="Inter,sans-serif" font-size="12.5" font-weight="700">13 Langsung (26%)</text>
+      <text x="32" y="110" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="10.8">Shopee, TikTok Shop / Shop | Tokopedia, Lazada, Temu, SHEIN, AliExpress, Amazon.sg, Blibli, PG Mall, Tiki</text>
+
+      <rect x="10" y="124" width="14" height="14" rx="3" fill="#6941c6"/>
+      <text x="32" y="136" fill="#1f2a37" font-family="Inter,sans-serif" font-size="12.5" font-weight="700">13 Rangkaian (26%)</text>
+      <text x="32" y="152" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="11.5">Zalora, Sephora, Watsons, Decathlon, Nike, Uniqlo, Adidas melalui Involve Asia / impact.com / ACCESSTRADE ID</text>
+
+      <rect x="10" y="166" width="14" height="14" rx="3" fill="#e2a8b1"/>
+      <text x="32" y="178" fill="#1f2a37" font-family="Inter,sans-serif" font-size="12.5" font-weight="700">24 Rujukan / Ditutup / Runcit (48%)</text>
+      <text x="275" y="178" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="11.5">Runcit pantas + tamat operasi (BeautyMNL, Bukalapak fizikal, Sendo)</text>
+    </svg>
+    <div class="src">Sumber: Asas data Business of Apps, dikelaskan semula melalui audit langsung oleh Reka Amorra (27 Dis 2026).</div>
+  </div>
+
+  <h2><span class="num">02</span> Perbandingan 3 Utama: Malaysia, Indonesia &amp; Filipina</h2>
+  <p>Sebelum mengejar aplikasi kecil, kukuhkan tiga pasaran utama di mana pembeli sudah menyimpan kad dan alamat mereka. Di Indonesia, TikTok Shop dan Tokopedia beroperasi di bawah sistem gabungan <strong>Shop | Tokopedia</strong>.</p>
+
+  <div class="table-wrap">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th>Platform</th>
+          <th>Malaysia (MY)</th>
+          <th>Indonesia (ID)</th>
+          <th>Filipina (PH)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Shopee Affiliate</strong><br><span class="pill live">Aktif</span></td>
+          <td>Dibuka melalui aplikasi &amp; <a href="https://affiliate.shopee.com.my/" target="_blank" rel="noopener">affiliate.shopee.com.my</a>. Akaun bank tempatan sepadan MyKad diperlukan; Shopee Video &amp; Live menawarkan komisen tambahan tertinggi.</td>
+          <td>Dibuka melalui aplikasi &amp; <a href="https://affiliate.shopee.co.id/" target="_blank" rel="noopener">affiliate.shopee.co.id</a>. Bank tempatan serta padanan KTP/NPWP diperlukan bagi mengelakkan sekatan bayaran.</td>
+          <td>Dibuka melalui aplikasi &amp; <a href="https://affiliate.shopee.ph/" target="_blank" rel="noopener">affiliate.shopee.ph</a>. Memerlukan hantaran sosial aktif dalam 14 hari terakhir dan polisi ketat satu akaun sahaja.</td>
+        </tr>
+        <tr>
+          <td><strong>TikTok Shop Affiliate</strong><br><span class="pill live">Aktif</span></td>
+          <td>Pusat Pencipta TikTok Shop (<a href="https://seller-my.tiktok.com/" target="_blank" rel="noopener">seller-my.tiktok.com</a>). Beg kuning pada video pendek &amp; siaran LIVE dengan pembayaran pantas dalam aplikasi.</td>
+          <td><strong>Ekosistem gabungan "Shop | Tokopedia"</strong> (<a href="https://seller-id.tokopedia.com/" target="_blank" rel="noopener">seller-id.tokopedia.com</a>). Laman <a href="https://affiliate.tokopedia.com/" target="_blank" rel="noopener">affiliate.tokopedia.com</a> masih aktif, tetapi penjual bersepadu mengurus kempen melalui pusat afiliasi gabungan Shop | Tokopedia.</td>
+          <td>Pusat Pencipta TikTok Shop (<a href="https://seller-ph.tiktok.com/" target="_blank" rel="noopener">seller-ph.tiktok.com</a>). Kadar penukaran tinggi untuk jualan langsung; pematuhan cukai BIR diperlukan apabila pendapatan meningkat.</td>
+        </tr>
+        <tr>
+          <td><strong>Lazada (LazAffiliates)</strong><br><span class="pill live">Aktif</span></td>
+          <td>Dibuka melalui aplikasi &amp; <a href="https://www.lazada.com.my/lazada-affiliate-program/" target="_blank" rel="noopener">lazada.com.my</a> (juga di Involve Asia). Ambang pengeluaran: <strong>MYR 60</strong>. Maklumat perlu diisi dalam bahasa Inggeris sepadan MyKad &amp; bank.</td>
+          <td>Dibuka melalui aplikasi &amp; <a href="https://www.lazada.co.id/lazada-affiliate-program/" target="_blank" rel="noopener">lazada.co.id</a>. Ambang pengeluaran sangat rendah: <strong>Rp10,000</strong>. Nama pemegang bank mesti tepat dengan KTP.</td>
+          <td>Dibuka melalui aplikasi &amp; <a href="https://www.lazada.com.ph/lazadaaffiliateprogram" target="_blank" rel="noopener">lazada.com.ph/lazadaaffiliateprogram</a>. Ambang pengeluaran: <strong>₱1,200 + invois BIR</strong> wajib dipenuhi sebelum dana dilepaskan.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2><span class="num">03</span> Selain 3 Utama: Program Rentas Sempadan &amp; Khusus</h2>
+  <p>Aplikasi rentas sempadan sering memaparkan kadar komisen tinggi, namun sekatan peraturan di Asia Tenggara menyebabkan aplikasi yang laku di Malaysia atau Filipina boleh disekat sepenuhnya di Indonesia.</p>
+
+  <div class="takes">
+    <div class="take">
+      <div><span class="pill live">Aktif MY &amp; PH</span><span class="pill closed">Disekat ID</span></div>
+      <h3>Temu Affiliate</h3>
+      <p>Aktif di Malaysia dan Filipina dengan bonus muat turun pengguna baharu serta komisen pesanan hingga 30% di <a href="https://www.temu.com/affiliate_recruit.html" target="_blank" rel="noopener">Temu Affiliate Recruit →</a>.</p>
+      <p class="meta"><strong>Amaran Indonesia:</strong> Disekat secara rasmi daripada Google Play &amp; Apple App Store di Indonesia sejak akhir 2024 bagi melindungi PMKS tempatan. Tiada operasi atau program afiliasi di Indonesia.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Aktif MY &amp; PH</span><span class="pill warn">Terhad ID</span></div>
+      <h3>AliExpress Affiliate Portals</h3>
+      <p>Sesuai untuk gajet khusus, alatan, dan hobi di MY &amp; PH melalui <a href="https://portals.aliexpress.com/affiportals/web/portals.htm" target="_blank" rel="noopener">AliExpress Affiliate Portals →</a> (atau Involve Asia).</p>
+      <p class="meta"><strong>Amaran Indonesia:</strong> Terhad di bawah <strong>Permendag No. 31/2023</strong> yang menetapkan <strong>harga minimum US$100 seunit</strong> bagi import runcit rentas sempadan terus — menyekat pesanan pengguna berharga rendah.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Aktif MY &amp; PH</span><span class="pill closed">Tiada Operasi ID</span></div>
+      <h3>SHEIN</h3>
+      <p>Penukaran fesyen yang kukuh di Malaysia dan Filipina melalui Involve Asia, Admitad, atau Creator Center dalam aplikasi SHEIN.</p>
+      <p class="meta"><strong>Amaran Indonesia:</strong> SHEIN <strong>menghentikan operasi tempatan Indonesia sejak Julai 2021</strong>. Elakkan menghantar trafik domestik Indonesia ke pautan SHEIN.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Aktif SG / Global</span></div>
+      <h3>Amazon Associates (SG &amp; OneLink)</h3>
+      <p>Amazon tidak mempunyai stor tempatan di MY, ID, atau PH; <a href="https://affiliate-program.amazon.sg/" target="_blank" rel="noopener">Amazon.sg</a> ialah stor serantau terdekat. Pencipta MY/ID/PH boleh mendaftar (terima bayaran via Wise/Payoneer) dan menyambung stor antarabangsa melalui <a href="https://affiliate-program.amazon.com/help/node/topic/G62UTXAN2H3MRGJL" target="_blank" rel="noopener">OneLink →</a>.</p>
+      <p class="meta">Paling berkesan untuk kandungan teknologi, buku, atau audiens berbahasa Inggeris dan antarabangsa.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Rangkaian Aktif</span></div>
+      <h3>Rangkaian Afiliasi (Pelbagai Jenama)</h3>
+      <p>Rangkaian membuka akses kepada 13+ jenama besar (Zalora, Sephora, Watsons, Decathlon, Nike, Uniqlo) serta pelancongan dan kewangan dalam satu papan pemuka pembayaran berpusat.</p>
+      <p class="meta">Gunakan <strong>Involve Asia</strong> untuk MY/ID/PH/SG/VN, <strong>impact.com</strong> untuk jenama global (70+ mata wang), dan <strong>ACCESSTRADE Indonesia</strong> khusus untuk pasaran ID.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Khusus Tempatan</span></div>
+      <h3>Blibli (ID) · PG Mall (MY) · Tiki (VN)</h3>
+      <p><strong>Blibli Affiliate</strong> aktif di Indonesia melalui aplikasi Blibli. <strong>PG Mall</strong> (<a href="https://www.pgmall.my/" target="_blank" rel="noopener">pgmall.my</a>) menjalankan model pulangan tunai rujukan ConsuMerchant di Malaysia. <strong>Tiki</strong> aktif untuk Vietnam sahaja (<a href="https://tiki.vn/khuyen-mai/tiki-tiep-thi-lien-ket" target="_blank" rel="noopener">Tiki Affiliate VN →</a>; laluan lama <code>/affiliate</code> ialah 404).</p>
+    </div>
+  </div>
+
+  <section id="directory-bm">
+    <h2><span class="num">04</span> Direktori Pendaftaran Rasmi (Pautan Aktif Sahaja)</h2>
+    <p>Elakkan blog perantara dan portal negara yang sudah tutup. Semua pautan di bawah disahkan aktif (HTTP 200) dan menerima pendaftaran pencipta baharu pada 27 Disember 2026.</p>
+
+    <div class="takes">
+      <div class="take dir">
+        <div><span class="pill live">MY · ID · PH · SG · VN</span></div>
+        <h3>Involve Asia</h3>
+        <p>Satu papan pemuka untuk 500+ jenama Asia Tenggara dengan pembayaran berpusat bagi Malaysia, Indonesia, Filipina, Singapura, dan Vietnam.</p>
+        <p class="links"><a href="https://app.involve.asia/v2/create-account" target="_blank" rel="noopener">Daftar Akaun →</a> · <a href="https://involve.asia/top-affiliate-programs/" target="_blank" rel="noopener">Lihat Program</a></p>
+      </div>
+
+      <div class="take dir">
+        <div><span class="pill id">Indonesia Sahaja</span></div>
+        <h3>ACCESSTRADE Indonesia</h3>
+        <p>Rangkaian CPA Asia Tenggara yang aktif khusus untuk penerbit Indonesia (PT. Interspace Indonesia) dengan bayaran bank tempatan. <em>Nota: MY &amp; SG ditutup Okt 2025.</em></p>
+        <p class="links"><a href="https://accesstrade.co.id" target="_blank" rel="noopener">Portal Indonesia →</a> · <a href="https://accesstrade.co.id/publisher/register" target="_blank" rel="noopener">Daftar Penerbit</a></p>
+      </div>
+
+      <div class="take dir">
+        <div><span class="pill live">Global · 70+ Mata Wang</span></div>
+        <h3>impact.com</h3>
+        <p>Pasaran perkongsian global yang menghubungkan pencipta dengan 6,500+ jenama disahkan dan bayaran automatik dalam 70+ mata wang.</p>
+        <p class="links"><a href="https://impact.com/partners/affiliate-partners/" target="_blank" rel="noopener">Sertai Pasaran →</a> · <a href="https://help.impact.com/partner/what-would-you-like-to-learn-about/getting-started/sign-up-as-a-partner-on-impactcom" target="_blank" rel="noopener">Panduan Daftar</a></p>
+      </div>
+
+      <div class="take dir">
+        <div><span class="pill live">Stor SG + OneLink Global</span></div>
+        <h3>Amazon Associates</h3>
+        <p>Stor serantau terdekat bagi MY/SG ialah Amazon.sg; pautkan stor antarabangsa (AS, UK, JP, AU, SG &amp; lain-lain) menerusi OneLink.</p>
+        <p class="links"><a href="https://affiliate-program.amazon.sg/" target="_blank" rel="noopener">Amazon.sg →</a> · <a href="https://affiliate-program.amazon.com/help/node/topic/G62UTXAN2H3MRGJL" target="_blank" rel="noopener">Bantuan OneLink →</a></p>
+      </div>
+    </div>
+
+    <div class="li-row">
+      <button type="button" class="sh-btn" onclick="printArticle()">Cetak / Simpan PDF</button>
+    </div>
+
+    <div class="box watch">
+      <div class="lab">Nota Penutupan &amp; Tamat Operasi (Disahkan 27 Dis 2026 — Jangan Mohon)</div>
+      <ul>
+        <li><strong>ACCESSTRADE Malaysia &amp; Singapura:</strong> Menamatkan operasi pada <strong>31 Oktober 2025</strong>. Kedua-dua laman utama memaparkan notis penamatan perkhidmatan rasmi, dan portal pendaftaran menutup akaun baharu MY/SG (diubah hala ke Indonesia sahaja).</li>
+        <li><strong>BeautyMNL (Filipina):</strong> Tidak lagi beroperasi sejak sekitar <strong>Ogos 2023</strong> susulan tunggakan bayaran peniaga dan penarikan pelabur. Laman web hanya memaparkan halaman pegangan statik dan <code>www.</code> mengembalikan 404.</li>
+        <li><strong>Bukalapak (Indonesia):</strong> Menutup <strong>pasaran barangan fizikal pada Februari 2025</strong> (tarikh akhir pesanan fizikal 9 Feb 2025) dan beralih sepenuhnya kepada produk maya (pulsa, bil, baucar) serta Mitra Bukalapak.</li>
+        <li><strong>Sendo (Vietnam):</strong> Menutup pasaran e-dagang umum pada <strong>15 April 2025</strong>, dan seterusnya menutup <strong>Sendo Farm pada 10 Julai 2026</strong> — menandakan pengunduran penuh FPT daripada e-dagang B2C.</li>
+      </ul>
+    </div>
+  </section>
+
+  <h2><span class="num">05</span> Carta Alir Keputusan: Mula Hingga Bayaran</h2>
+  <p>Pilih laluan mengikut lokasi sebenar pembeli anda membuat bayaran — bukan sekadar mengejar angka peratusan tertinggi pada sepanduk promosi.</p>
+
+  <div class="chart">
+    <div class="t">Aliran Keputusan Pencipta: Daripada Pautan Pertama ke Akaun Bank</div>
+    <div class="sub">Padankan pasaran audiens, selesaikan pengesahan bank/cukai lebih awal, dan elakkan portal yang sudah ditutup.</div>
+    <svg viewBox="0 0 680 355" role="img" aria-label="Carta alir keputusan pencipta afiliasi Asia Tenggara">
+      <defs>
+        <marker id="arr-bm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#5b6b7b"/>
+        </marker>
+      </defs>
+
+      <rect x="140" y="10" width="400" height="48" rx="10" fill="#1f2a37"/>
+      <text x="340" y="31" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">1. DI MANA PEMBELI ANDA MEMBAYAR?</text>
+      <text x="340" y="47" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Selaraskan platform dengan mata wang &amp; peraturan tempatan</text>
+
+      <line x1="250" y1="58" x2="115" y2="96" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-bm)"/>
+      <line x1="340" y1="58" x2="340" y2="96" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-bm)"/>
+      <line x1="430" y1="58" x2="565" y2="96" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-bm)"/>
+
+      <rect x="10" y="100" width="210" height="84" rx="10" fill="#eef5fc" stroke="#2563a8" stroke-width="1.5"/>
+      <text x="115" y="121" fill="#2563a8" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">MALAYSIA (MY)</text>
+      <text x="115" y="139" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Shopee MY · TikTok Shop MY</text>
+      <text x="115" y="155" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Lazada (MYR 60) · Involve Asia</text>
+      <text x="115" y="171" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="10.8" text-anchor="middle">+ Temu / SHEIN / PG Mall</text>
+
+      <rect x="235" y="100" width="210" height="84" rx="10" fill="#fdeff1" stroke="#b42318" stroke-width="1.5"/>
+      <text x="340" y="121" fill="#b42318" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">INDONESIA (ID)</text>
+      <text x="340" y="139" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Shopee ID · Shop | Tokopedia</text>
+      <text x="340" y="155" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Lazada (Rp10k) · Blibli · Involve</text>
+      <text x="340" y="171" fill="#b42318" font-family="Inter,sans-serif" font-size="10.2" font-weight="600" text-anchor="middle">+ ACCESSTRADE ID · Elak Temu/SHEIN</text>
+
+      <rect x="460" y="100" width="210" height="84" rx="10" fill="#eaf7f0" stroke="#16794a" stroke-width="1.5"/>
+      <text x="565" y="121" fill="#16794a" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">FILIPINA (PH)</text>
+      <text x="565" y="139" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Shopee PH · TikTok Shop PH</text>
+      <text x="565" y="155" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Lazada (₱1,200) · Involve Asia</text>
+      <text x="565" y="171" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="10.8" text-anchor="middle">+ Temu / SHEIN (Elak BeautyMNL)</text>
+
+      <line x1="115" y1="184" x2="250" y2="220" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-bm)"/>
+      <line x1="340" y1="184" x2="340" y2="220" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-bm)"/>
+      <line x1="565" y1="184" x2="430" y2="220" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-bm)"/>
+
+      <rect x="20" y="224" width="640" height="52" rx="10" fill="#fff4eb" stroke="#b45309" stroke-width="1.5"/>
+      <text x="340" y="245" fill="#b45309" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">2. SELESAIKAN SEMAKAN BANK &amp; CUKAI SEBELUM SKALA</text>
+      <text x="340" y="263" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.2" text-anchor="middle">Nama ID sepadan bank (MY/ID/PH) · NPWP (ID) · Invois BIR (PH) · Wise/Payoneer (SG/Global)</text>
+
+      <line x1="340" y1="276" x2="340" y2="300" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-bm)"/>
+
+      <rect x="100" y="304" width="480" height="42" rx="10" fill="#16794a"/>
+      <text x="340" y="329" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">3. SAHKAN PENGELUARAN PERTAMA → TAMBAH 1 RANGKAIAN</text>
+    </svg>
+    <div class="src">Aliran kerja Creator Playbook Reka Amorra (dikemas kini 27 Dis 2026).</div>
+  </div>
+
+  <h2><span class="num">06</span> Apa Yang Saya Akan Lakukan</h2>
+  <div class="takes">
+    <div class="take">
+      <span class="n">1</span>
+      <b>Guna susunan 2+1, bukan 10 papan pemuka</b>
+      <p>Pilih dua portal langsung 3 Utama tempatan (Shopee + TikTok Shop / Shop | Tokopedia, atau Shopee + Lazada) ditambah satu rangkaian (Involve Asia untuk MY/ID/PH, atau impact.com untuk jenama global).</p>
+    </div>
+    <div class="take">
+      <span class="n">2</span>
+      <b>Buang pautan mati sebelum terbit kandungan</b>
+      <p>Padam pautan ACCESSTRADE MY/SG, BeautyMNL, produk fizikal Bukalapak, dan Sendo daripada pautan bio serta artikel lama anda. Pautan mati menghakis kepercayaan dan tidak menjana komisen.</p>
+    </div>
+    <div class="take">
+      <span class="n">3</span>
+      <b>Asingkan cadangan MY/PH daripada Indonesia</b>
+      <p>Jika anda menghasilkan kandungan serantau, jangan sasarkan pautan Temu, SHEIN, atau AliExpress bawah US$100 kepada penonton Indonesia — halakan mereka ke Shopee ID, Shop | Tokopedia, Lazada ID, atau Blibli.</p>
+    </div>
+    <div class="take">
+      <span class="n">4</span>
+      <b>Uji satu pengeluaran kecil dahulu</b>
+      <p>Jangan belanja iklan atau gandakan produksi sebelum pengeluaran bank pertama berjaya masuk — khususnya bagi semakan invois BIR di Filipina dan padanan nama KTP/NPWP di Indonesia.</p>
+    </div>
+  </div>
+
+  <div class="check" data-check="bm">
+    <div class="check-head">
+      <span class="badge">Simpan Ini · Senarai Semak Mula</span>
+      <span class="check-count">0 / 6 selesai</span>
+    </div>
+    <label><input type="checkbox"><span>Saya telah mendaftar di sekurang-kurangnya dua portal langsung 3 Utama bagi pasaran sendiri (Shopee, TikTok Shop / Shop | Tokopedia, atau Lazada).</span></label>
+    <label><input type="checkbox"><span>Saya telah membuka satu akaun rangkaian aktif (Involve Asia untuk MY/ID/PH, impact.com untuk global, atau ACCESSTRADE Indonesia untuk ID sahaja).</span></label>
+    <label><input type="checkbox"><span>Saya telah membuang pautan lama ke program yang ditutup (ACCESSTRADE MY/SG, BeautyMNL, barangan fizikal Bukalapak, Sendo).</span></label>
+    <label><input type="checkbox"><span>Kandungan Indonesia saya tidak mengandungi pautan Temu, SHEIN, atau AliExpress bawah US$100 (Permendag No. 31/2023).</span></label>
+    <label><input type="checkbox"><span>Nama pemegang akaun bank saya sepadan tepat dengan ID rasmi (MyKad / KTP / ID PH) dan keperluan cukai/BIR telah disemak.</span></label>
+    <label><input type="checkbox"><span>Saya telah menguji satu pautan produk di telefon dan mengesahkan klik dijejak sebelum meningkatkan kandungan.</span></label>
+  </div>
+
+  <details>
+    <summary>Sumber &amp; Log Semakan Langsung (Diaudit 27 Disember 2026)</summary>
+    <ol class="srcs"></ol>
+  </details>
+
+  <footer class="bio">
+    <div class="bio-head">
+      <div class="av">RA</div>
+      <p>Reka Amorra menulis ringkasan penyelidikan praktikal yang disemak secara langsung tentang pemasaran afiliasi di Malaysia, Indonesia, dan Filipina.</p>
+    </div>
+    <p>Pandangan ini ialah pandangan peribadi saya. Saya tidak mempunyai hubungan rasmi dengan atau mewakili mana-mana organisasi termasuk Shopee, Lazada, TikTok, Tokopedia, Involve Asia, ACCESSTRADE, impact.com, atau Amazon. Ini bukan nasihat cukai, undang-undang, atau kewangan.</p>
+    <p>Penyelidikan dan penyediaan draf dibantu alat AI. Setiap pautan aktif, lencongan, peraturan, dan nota penutupan telah disemak pada portal utama dan laporan rasmi bertarikh 27 Disember 2026.</p>
+    <p class="copy">&copy; 2026 Reka Amorra · Ringkasan Penyelidikan</p>
+  </footer>
+</article>
+
+<!-- ===================== BAHASA INDONESIA ===================== -->
+<article id="a-id" lang="id">
+  <div class="kicker">Pemasaran Afiliasi · Asia Tenggara · Audit Langsung Des 2026</div>
+  <h1>50 Aplikasi Belanja Teratas Asia Tenggara: Mana yang Benar-Benar Membayar Afiliasi di 2026</h1>
+  <p class="stand">Sebagian besar daftar "50 aplikasi belanja teratas" hanya menghitung unduhan — bukan apakah kreator di Malaysia, Indonesia, atau Filipina benar-benar bisa mendaftar, membagikan tautan, dan mencairkan komisi. Seluruh portal, jaringan, dan penutupan di bawah ini diaudit langsung pada 27 Desember 2026.</p>
+  <div class="byline">
+    <span>Oleh <strong>Reka Amorra</strong> · Ringkasan Riset</span>
+    <span>Audit langsung: <strong>27 Desember 2026</strong> · 7 menit baca</span>
+  </div>
+
+  <div class="social-wrap">
+    <div class="btns">
+      <button type="button" class="sh-btn primary" onclick="shareArticle('share-id')">Bagikan Artikel</button>
+      <a class="sh-btn wa" data-share="wa" target="_blank" rel="noopener" href="https://web.whatsapp.com/send">WhatsApp</a>
+      <button type="button" class="sh-btn" onclick="printArticle()">Cetak / Simpan PDF</button>
+    </div>
+    <div class="share-menu" id="share-id">
+      <a class="share-chip wa" data-share="wa" target="_blank" rel="noopener" href="https://web.whatsapp.com/send">WhatsApp</a>
+      <a class="share-chip" data-share="li" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/">LinkedIn</a>
+      <a class="share-chip" data-share="mail" href="mailto:?subject=50%20Aplikasi%20Belanja%20Asia%20Tenggara">Email</a>
+      <button type="button" class="share-chip" onclick="copyLink(this)">Salin Tautan</button>
+    </div>
+  </div>
+
+  <div class="credit">
+    <strong>Kredit Sumber &amp; Catatan Audit:</strong> Basis daftar 50 aplikasi belanja teratas Asia Tenggara merujuk data unduhan regional <strong>Business of Apps</strong>. Setiap tautan pendaftaran resmi, status program afiliasi, pembatasan regulasi, dan penutupan platform dalam panduan ini diverifikasi langsung lewat HTTP dan peramban pada <strong>27 Desember 2026</strong>.
+  </div>
+
+  <div class="tldr">
+    <span class="badge">Ringkasan Cepat (TL;DR)</span>
+    <ul>
+      <li><strong>Hanya separuh dari Top 50 yang benar-benar membayar komisi kreator:</strong> 13 punya portal langsung, 13 lewat jaringan afiliasi, dan 24 berupa aplikasi rujukan/belanja harian atau <strong>sudah tutup</strong> (BeautyMNL, marketplace barang fisik Bukalapak, dan Sendo).</li>
+      <li><strong>Mulai dari 3 Besar di negara sendiri:</strong> Shopee, TikTok Shop (di Indonesia beroperasi sebagai ekosistem gabungan <strong>Shop | Tokopedia</strong>), dan Lazada memegang mayoritas kepercayaan transaksi pembeli.</li>
+      <li><strong>Penutupan jaringan &amp; regulasi mengubah peta 2025–2026:</strong> ACCESSTRADE menutup operasi Malaysia &amp; Singapura pada <strong>31 Okt 2025</strong> (hanya Indonesia yang tetap aktif). Temu diblokir di Indonesia; SHEIN menghentikan operasi lokal Indonesia sejak Jul 2021; AliExpress dibatasi batas harga impor minimum US$100 di Indonesia (Permendag No. 31/2023).</li>
+      <li><strong>Ambang pencairan berbeda di tiap negara:</strong> Batas pencairan Lazada adalah MYR 60 di Malaysia, Rp10.000 di Indonesia, dan ₱1.200 + faktur BIR di Filipina.</li>
+    </ul>
+  </div>
+
+  <h2><span class="num">01</span> Peta Top 50: Di Mana Komisi Sebenarnya Berada</h2>
+  <p>Tangga unduhan mencampurkan marketplace besar, aplikasi belanja bahan makanan, aplikasi ritel tunggal, hingga platform lama yang sudah berhenti beroperasi. Setelah menyisihkan platform yang tutup (BeautyMNL, marketplace fisik Bukalapak, dan Sendo) serta aplikasi rujukan saja, hanya <strong>26 dari 50 aplikasi teratas</strong> yang menyediakan program afiliasi kreator terstruktur.</p>
+
+  <div class="tiles">
+    <div class="tile blue"><b>13</b><span>Portal Afiliasi Langsung<br>(26% dari Top 50)</span></div>
+    <div class="tile lav"><b>13</b><span>Lewat Jaringan Afiliasi<br>(26% dari Top 50)</span></div>
+    <div class="tile blush"><b>24</b><span>Rujukan / Tutup / Harian<br>(48% dari Top 50)</span></div>
+  </div>
+
+  <div class="chart">
+    <div class="t">Top 50 Aplikasi Belanja Asia Tenggara Berdasarkan Akses Afiliasi (Des 2026)</div>
+    <div class="sub">Disesuaikan dengan penutupan terverifikasi: BeautyMNL (PH), marketplace fisik Bukalapak (ID), dan Sendo (VN).</div>
+    <svg viewBox="0 0 680 190" role="img" aria-label="Diagram batang bertumpuk Top 50 aplikasi belanja Asia Tenggara: 13 Langsung, 13 Jaringan, 24 Rujukan, Tutup atau Harian">
+      <rect x="10" y="18" width="171.6" height="44" rx="8" fill="#2563a8"/>
+      <rect x="176" y="18" width="177.2" height="44" fill="#6941c6"/>
+      <rect x="353.2" y="18" width="316.8" height="44" rx="8" fill="#e2a8b1"/>
+      <rect x="353.2" y="18" width="10" height="44" fill="#e2a8b1"/>
+      <rect x="171" y="18" width="10" height="44" fill="#6941c6"/>
+      <text x="95" y="45" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">13 Langsung (26%)</text>
+      <text x="265" y="45" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">13 Jaringan (26%)</text>
+      <text x="511" y="45" fill="#6b1622" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">24 Rujukan / Tutup / Harian (48%)</text>
+
+      <rect x="10" y="82" width="14" height="14" rx="3" fill="#2563a8"/>
+      <text x="32" y="94" fill="#1f2a37" font-family="Inter,sans-serif" font-size="12.5" font-weight="700">13 Langsung (26%)</text>
+      <text x="32" y="110" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="10.8">Shopee, TikTok Shop / Shop | Tokopedia, Lazada, Temu, SHEIN, AliExpress, Amazon.sg, Blibli, PG Mall, Tiki</text>
+
+      <rect x="10" y="124" width="14" height="14" rx="3" fill="#6941c6"/>
+      <text x="32" y="136" fill="#1f2a37" font-family="Inter,sans-serif" font-size="12.5" font-weight="700">13 Jaringan (26%)</text>
+      <text x="32" y="152" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="11.5">Zalora, Sephora, Watsons, Decathlon, Nike, Uniqlo, Adidas lewat Involve Asia / impact.com / ACCESSTRADE ID</text>
+
+      <rect x="10" y="166" width="14" height="14" rx="3" fill="#e2a8b1"/>
+      <text x="32" y="178" fill="#1f2a37" font-family="Inter,sans-serif" font-size="12.5" font-weight="700">24 Rujukan / Tutup / Harian (48%)</text>
+      <text x="275" y="178" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="11.5">Belanja harian + tutup (BeautyMNL, Bukalapak fisik, Sendo)</text>
+    </svg>
+    <div class="src">Sumber: Basis data Business of Apps, diklasifikasi ulang melalui audit langsung oleh Reka Amorra (27 Des 2026).</div>
+  </div>
+
+  <h2><span class="num">02</span> Perbandingan 3 Besar: Malaysia, Indonesia &amp; Filipina</h2>
+  <p>Sebelum mengejar aplikasi tambahan, kuasai dulu tiga marketplace tempat pembeli sudah menyimpan metode pembayaran dan alamat. Khusus di Indonesia, TikTok Shop dan Tokopedia beroperasi dalam ekosistem gabungan <strong>Shop | Tokopedia</strong>.</p>
+
+  <div class="table-wrap">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th>Platform</th>
+          <th>Malaysia (MY)</th>
+          <th>Indonesia (ID)</th>
+          <th>Filipina (PH)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Shopee Affiliate</strong><br><span class="pill live">Aktif</span></td>
+          <td>Terbuka lewat aplikasi &amp; <a href="https://affiliate.shopee.com.my/" target="_blank" rel="noopener">affiliate.shopee.com.my</a>. Rekening bank lokal sesuai IC wajib; Shopee Video &amp; Live memberi komisi ekstra tertinggi.</td>
+          <td>Terbuka lewat aplikasi &amp; <a href="https://affiliate.shopee.co.id/" target="_blank" rel="noopener">affiliate.shopee.co.id</a>. Rekening lokal + kecocokan data KTP/NPWP wajib agar pencairan tidak tertahan.</td>
+          <td>Terbuka lewat aplikasi &amp; <a href="https://affiliate.shopee.ph/" target="_blank" rel="noopener">affiliate.shopee.ph</a>. Memerlukan unggahan publik aktif dalam 14 hari terakhir dan aturan ketat satu akun.</td>
+        </tr>
+        <tr>
+          <td><strong>TikTok Shop Affiliate</strong><br><span class="pill live">Aktif</span></td>
+          <td>Pusat Kreator TikTok Shop (<a href="https://seller-my.tiktok.com/" target="_blank" rel="noopener">seller-my.tiktok.com</a>). Keranjang kuning di video pendek &amp; LIVE dengan checkout cepat dalam aplikasi.</td>
+          <td><strong>Ekosistem gabungan "Shop | Tokopedia"</strong> (<a href="https://seller-id.tokopedia.com/" target="_blank" rel="noopener">seller-id.tokopedia.com</a>). Laman <a href="https://affiliate.tokopedia.com/" target="_blank" rel="noopener">affiliate.tokopedia.com</a> masih terbuka, tetapi penjual terintegrasi menjalankan kampanye melalui pusat afiliasi gabungan Shop | Tokopedia.</td>
+          <td>Pusat Kreator TikTok Shop (<a href="https://seller-ph.tiktok.com/" target="_blank" rel="noopener">seller-ph.tiktok.com</a>). Konversi kuat pada video pendek &amp; LIVE; kewajiban pajak BIR berlaku saat penghasilan tumbuh.</td>
+        </tr>
+        <tr>
+          <td><strong>Lazada (LazAffiliates)</strong><br><span class="pill live">Aktif</span></td>
+          <td>Terbuka lewat aplikasi &amp; <a href="https://www.lazada.com.my/lazada-affiliate-program/" target="_blank" rel="noopener">lazada.com.my</a> (juga lewat Involve Asia). Ambang pencairan: <strong>MYR 60</strong>. Data wajib diisi dalam bahasa Inggris sesuai MyKad &amp; bank.</td>
+          <td>Terbuka lewat aplikasi &amp; <a href="https://www.lazada.co.id/lazada-affiliate-program/" target="_blank" rel="noopener">lazada.co.id</a>. Ambang pencairan sangat rendah: <strong>Rp10.000</strong>. Nama pemilik rekening harus sama persis dengan KTP.</td>
+          <td>Terbuka lewat aplikasi &amp; <a href="https://www.lazada.com.ph/lazadaaffiliateprogram" target="_blank" rel="noopener">lazada.com.ph/lazadaaffiliateprogram</a>. Ambang pencairan: <strong>₱1.200 + faktur BIR</strong> wajib dipenuhi sebelum dana cair.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2><span class="num">03</span> Di Luar 3 Besar: Lintas Negara &amp; Program Khusus</h2>
+  <p>Aplikasi lintas negara menawarkan persentase komisi besar di brosur, tetapi dinding regulasi di Asia Tenggara membuat aplikasi yang laris di Malaysia atau Filipina bisa diblokir total di Indonesia.</p>
+
+  <div class="takes">
+    <div class="take">
+      <div><span class="pill live">Aktif MY &amp; PH</span><span class="pill closed">Diblokir ID</span></div>
+      <h3>Temu Affiliate</h3>
+      <p>Aktif di Malaysia dan Filipina dengan bonus unduhan pengguna baru serta komisi pesanan hingga 30% di <a href="https://www.temu.com/affiliate_recruit.html" target="_blank" rel="noopener">Temu Affiliate Recruit →</a>.</p>
+      <p class="meta"><strong>Catatan Indonesia:</strong> Resmi diblokir dari Google Play &amp; Apple App Store di Indonesia sejak akhir 2024 demi melindungi UMKM lokal. Tidak ada operasi maupun program afiliasi di Indonesia.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Aktif MY &amp; PH</span><span class="pill warn">Terbatas ID</span></div>
+      <h3>AliExpress Affiliate Portals</h3>
+      <p>Kuat untuk gadget niche, perkakas, dan hobi di MY &amp; PH melalui <a href="https://portals.aliexpress.com/affiportals/web/portals.htm" target="_blank" rel="noopener">AliExpress Affiliate Portals →</a> (atau Involve Asia).</p>
+      <p class="meta"><strong>Catatan Indonesia:</strong> Dibatasi <strong>Permendag No. 31/2023</strong> yang menetapkan <strong>harga minimum US$100 per unit</strong> untuk impor ritel lintas negara langsung — efektif menghambat pesanan konsumen harga murah.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Aktif MY &amp; PH</span><span class="pill closed">Tutup Lokal ID</span></div>
+      <h3>SHEIN</h3>
+      <p>Konversi fesyen tinggi di Malaysia dan Filipina melalui Involve Asia, Admitad, atau Creator Center di dalam aplikasi SHEIN.</p>
+      <p class="meta"><strong>Catatan Indonesia:</strong> SHEIN <strong>menghentikan operasi lokal Indonesia sejak Juli 2021</strong>. Jangan arahkan trafik pembeli domestik Indonesia ke tautan SHEIN.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Aktif SG / Global</span></div>
+      <h3>Amazon Associates (SG &amp; OneLink)</h3>
+      <p>Amazon tidak punya toko domestik di MY, ID, atau PH; <a href="https://affiliate-program.amazon.sg/" target="_blank" rel="noopener">Amazon.sg</a> menjadi gerai regional terdekat. Kreator MY/ID/PH bisa mendaftar (pencairan SGD/USD biasanya via Wise/Payoneer) dan menyambungkan toko internasional lewat <a href="https://affiliate-program.amazon.com/help/node/topic/G62UTXAN2H3MRGJL" target="_blank" rel="noopener">OneLink →</a>.</p>
+      <p class="meta">Paling cocok untuk konten teknologi, buku, ekspatriat, atau audiens berbahasa Inggris lintas negara.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Jaringan Aktif</span></div>
+      <h3>Jaringan Afiliasi (Multi-Brand)</h3>
+      <p>Jaringan membuka 13+ brand besar (Zalora, Sephora, Watsons, Decathlon, Nike, Uniqlo) plus travel dan finansial dalam satu dasbor pencairan terpusat.</p>
+      <p class="meta">Gunakan <strong>Involve Asia</strong> untuk MY/ID/PH/SG/VN, <strong>impact.com</strong> untuk brand global (70+ mata uang), dan <strong>ACCESSTRADE Indonesia</strong> khusus pasar Indonesia.</p>
+    </div>
+
+    <div class="take">
+      <div><span class="pill live">Spesialis Lokal</span></div>
+      <h3>Blibli (ID) · PG Mall (MY) · Tiki (VN)</h3>
+      <p><strong>Blibli Affiliate</strong> aktif di Indonesia lewat aplikasi Blibli (<em>Komisi Affiliate</em>). <strong>PG Mall</strong> (<a href="https://www.pgmall.my/" target="_blank" rel="noopener">pgmall.my</a>) menjalankan model cashback rujukan ConsuMerchant di Malaysia. <strong>Tiki</strong> aktif khusus Vietnam (<a href="https://tiki.vn/khuyen-mai/tiki-tiep-thi-lien-ket" target="_blank" rel="noopener">Tiki Affiliate VN →</a>; tautan lama <code>/affiliate</code> 404).</p>
+    </div>
+  </div>
+
+  <section id="directory-id">
+    <h2><span class="num">04</span> Direktori Pendaftaran Resmi (Hanya Tautan Aktif)</h2>
+    <p>Lewati blog perantara dan portal negara yang sudah tutup. Semua tautan di bawah terbukti aktif (HTTP 200) dan menerima pendaftaran kreator baru pada 27 Desember 2026.</p>
+
+    <div class="takes">
+      <div class="take dir">
+        <div><span class="pill live">MY · ID · PH · SG · VN</span></div>
+        <h3>Involve Asia</h3>
+        <p>Satu dasbor untuk 500+ brand Asia Tenggara dengan pencairan terpusat untuk Malaysia, Indonesia, Filipina, Singapura, dan Vietnam.</p>
+        <p class="links"><a href="https://app.involve.asia/v2/create-account" target="_blank" rel="noopener">Buat Akun →</a> · <a href="https://involve.asia/top-affiliate-programs/" target="_blank" rel="noopener">Lihat Program</a></p>
+      </div>
+
+      <div class="take dir">
+        <div><span class="pill id">Khusus Indonesia</span></div>
+        <h3>ACCESSTRADE Indonesia</h3>
+        <p>Jaringan CPA Asia Tenggara yang aktif khusus untuk publisher Indonesia (PT. Interspace Indonesia) dengan transfer bank lokal. <em>Catatan: MY &amp; SG tutup Okt 2025.</em></p>
+        <p class="links"><a href="https://accesstrade.co.id" target="_blank" rel="noopener">Portal Indonesia →</a> · <a href="https://accesstrade.co.id/publisher/register" target="_blank" rel="noopener">Daftar Publisher</a></p>
+      </div>
+
+      <div class="take dir">
+        <div><span class="pill live">Global · 70+ Mata Uang</span></div>
+        <h3>impact.com</h3>
+        <p>Marketplace kemitraan global yang menghubungkan kreator dengan 6.500+ brand terkurasi dan pencairan otomatis dalam 70+ mata uang.</p>
+        <p class="links"><a href="https://impact.com/partners/affiliate-partners/" target="_blank" rel="noopener">Gabung Marketplace →</a> · <a href="https://help.impact.com/partner/what-would-you-like-to-learn-about/getting-started/sign-up-as-a-partner-on-impactcom" target="_blank" rel="noopener">Panduan Daftar</a></p>
+      </div>
+
+      <div class="take dir">
+        <div><span class="pill live">Toko SG + OneLink Global</span></div>
+        <h3>Amazon Associates</h3>
+        <p>Toko regional terdekat bagi MY/SG adalah Amazon.sg; tautkan toko internasional (AS, Inggris, Jepang, Australia, SG &amp; lainnya) lewat OneLink.</p>
+        <p class="links"><a href="https://affiliate-program.amazon.sg/" target="_blank" rel="noopener">Amazon.sg →</a> · <a href="https://affiliate-program.amazon.com/help/node/topic/G62UTXAN2H3MRGJL" target="_blank" rel="noopener">Bantuan OneLink →</a></p>
+      </div>
+    </div>
+
+    <div class="li-row">
+      <button type="button" class="sh-btn" onclick="printArticle()">Cetak / Simpan PDF</button>
+    </div>
+
+    <div class="box watch">
+      <div class="lab">Catatan Penutupan &amp; Penghentian Layanan (Verifikasi 27 Des 2026 — Jangan Mendaftar)</div>
+      <ul>
+        <li><strong>ACCESSTRADE Malaysia &amp; Singapura:</strong> Menutup operasi pada <strong>31 Oktober 2025</strong>. Kedua situs negara menampilkan pemberitahuan penghentian layanan resmi, dan portal pendaftaran menonaktifkan akun baru MY/SG (dialihkan khusus ke Indonesia).</li>
+        <li><strong>BeautyMNL (Filipina):</strong> Berhenti beroperasi normal sejak sekitar <strong>Agustus 2023</strong> pasca tunggakan ke merchant dan mundurnya investor. Domain utama hanya menampilkan halaman statis dan <code>www.</code> menampilkan 404.</li>
+        <li><strong>Bukalapak (Indonesia):</strong> Menutup <strong>marketplace barang fisik pada Februari 2025</strong> (batas pesanan fisik terakhir 9 Feb 2025) dan beralih penuh ke produk virtual (pulsa, tagihan, voucher) serta Mitra Bukalapak O2O.</li>
+        <li><strong>Sendo (Vietnam):</strong> Menutup marketplace umum pada <strong>15 April 2025</strong>, lalu menutup <strong>Sendo Farm pada 10 Juli 2026</strong> — mengakhiri bisnis e-commerce B2C FPT.</li>
+      </ul>
+    </div>
+  </section>
+
+  <h2><span class="num">05</span> Bagan Keputusan: Dari Mulai Hingga Komisi Cair</h2>
+  <p>Pilih jalur berdasarkan tempat audiensmu benar-benar bertransaksi — bukan sekadar angka komisi tertinggi di halaman promosi.</p>
+
+  <div class="chart">
+    <div class="t">Alur Keputusan Kreator: Dari Tautan Pertama Sampai Cair ke Bank</div>
+    <div class="sub">Sesuaikan jalur dengan negara pembeli, bereskan syarat bank/pajak sejak awal, dan hindari portal yang tutup atau diblokir.</div>
+    <svg viewBox="0 0 680 355" role="img" aria-label="Bagan keputusan kreator afiliasi Asia Tenggara dari pendaftaran hingga pencairan">
+      <defs>
+        <marker id="arr-id" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M 0 1 L 10 5 L 0 9 z" fill="#5b6b7b"/>
+        </marker>
+      </defs>
+
+      <rect x="140" y="10" width="400" height="48" rx="10" fill="#1f2a37"/>
+      <text x="340" y="31" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">1. DI MANA AUDIENSMU CHECKOUT?</text>
+      <text x="340" y="47" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Cocokkan platform dengan mata uang &amp; regulasi lokal</text>
+
+      <line x1="250" y1="58" x2="115" y2="96" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-id)"/>
+      <line x1="340" y1="58" x2="340" y2="96" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-id)"/>
+      <line x1="430" y1="58" x2="565" y2="96" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-id)"/>
+
+      <rect x="10" y="100" width="210" height="84" rx="10" fill="#eef5fc" stroke="#2563a8" stroke-width="1.5"/>
+      <text x="115" y="121" fill="#2563a8" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">MALAYSIA (MY)</text>
+      <text x="115" y="139" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Shopee MY · TikTok Shop MY</text>
+      <text x="115" y="155" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Lazada (MYR 60) · Involve Asia</text>
+      <text x="115" y="171" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="10.8" text-anchor="middle">+ Temu / SHEIN / PG Mall</text>
+
+      <rect x="235" y="100" width="210" height="84" rx="10" fill="#fdeff1" stroke="#b42318" stroke-width="1.5"/>
+      <text x="340" y="121" fill="#b42318" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">INDONESIA (ID)</text>
+      <text x="340" y="139" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Shopee ID · Shop | Tokopedia</text>
+      <text x="340" y="155" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Lazada (Rp10rb) · Blibli · Involve</text>
+      <text x="340" y="171" fill="#b42318" font-family="Inter,sans-serif" font-size="10.2" font-weight="600" text-anchor="middle">+ ACCESSTRADE ID · Skip Temu/SHEIN</text>
+
+      <rect x="460" y="100" width="210" height="84" rx="10" fill="#eaf7f0" stroke="#16794a" stroke-width="1.5"/>
+      <text x="565" y="121" fill="#16794a" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">FILIPINA (PH)</text>
+      <text x="565" y="139" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Shopee PH · TikTok Shop PH</text>
+      <text x="565" y="155" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">Lazada (₱1.200) · Involve Asia</text>
+      <text x="565" y="171" fill="#5b6b7b" font-family="Inter,sans-serif" font-size="10.8" text-anchor="middle">+ Temu / SHEIN (Skip BeautyMNL)</text>
+
+      <line x1="115" y1="184" x2="250" y2="220" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-id)"/>
+      <line x1="340" y1="184" x2="340" y2="220" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-id)"/>
+      <line x1="565" y1="184" x2="430" y2="220" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-id)"/>
+
+      <rect x="20" y="224" width="640" height="52" rx="10" fill="#fff4eb" stroke="#b45309" stroke-width="1.5"/>
+      <text x="340" y="245" fill="#b45309" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13" font-weight="800" text-anchor="middle">2. BERESKAN SYARAT BANK &amp; PAJAK SEBELUM SKALA</text>
+      <text x="340" y="263" fill="#1f2a37" font-family="Inter,sans-serif" font-size="11.2" text-anchor="middle">Nama KTP/ID cocok dengan bank · NPWP (ID) · Faktur BIR (PH) · Wise/Payoneer (SG/Global)</text>
+
+      <line x1="340" y1="276" x2="340" y2="300" stroke="#5b6b7b" stroke-width="2" marker-end="url(#arr-id)"/>
+
+      <rect x="100" y="304" width="480" height="42" rx="10" fill="#16794a"/>
+      <text x="340" y="329" fill="#ffffff" font-family="Plus Jakarta Sans,Inter,sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">3. PASTIKAN PENCAIRAN PERTAMA → TAMBAH 1 JARINGAN</text>
+    </svg>
+    <div class="src">Alur kerja Creator Playbook Reka Amorra (diperbarui 27 Des 2026).</div>
+  </div>
+
+  <h2><span class="num">06</span> Apa yang Akan Saya Lakukan</h2>
+  <div class="takes">
+    <div class="take">
+      <span class="n">1</span>
+      <b>Jalankan pola 2+1, bukan 10 dasbor sekaligus</b>
+      <p>Pilih dua portal langsung 3 Besar lokal (Shopee + Shop | Tokopedia, atau Shopee + Lazada) ditambah satu jaringan (Involve Asia atau ACCESSTRADE Indonesia untuk lokal, impact.com untuk brand global).</p>
+    </div>
+    <div class="take">
+      <span class="n">2</span>
+      <b>Bersihkan tautan mati sebelum tayang</b>
+      <p>Hapus tautan ACCESSTRADE MY/SG, BeautyMNL, produk fisik Bukalapak, dan Sendo dari link bio serta artikel lama. Tautan mati menggerus kepercayaan dan nol komisi.</p>
+    </div>
+    <div class="take">
+      <span class="n">3</span>
+      <b>Pisahkan rekomendasi MY/PH dari Indonesia</b>
+      <p>Untuk konten regional, jangan arahkan penonton Indonesia ke Temu, SHEIN, atau barang AliExpress di bawah US$100 — arahkan ke Shopee ID, Shop | Tokopedia, Lazada ID, atau Blibli.</p>
+    </div>
+    <div class="take">
+      <span class="n">4</span>
+      <b>Uji satu pencairan kecil lebih dulu</b>
+      <p>Jangan bakar biaya iklan atau produksi massal sebelum transfer komisi pertama benar-benar masuk rekening — terutama kecocokan nama KTP/NPWP di Indonesia dan verifikasi faktur BIR di Filipina.</p>
+    </div>
+  </div>
+
+  <div class="check" data-check="id">
+    <div class="check-head">
+      <span class="badge">Simpan Ini · Daftar Periksa Mulai</span>
+      <span class="check-count">0 / 6 selesai</span>
+    </div>
+    <label><input type="checkbox"><span>Saya sudah mendaftar di minimal dua portal langsung 3 Besar lokal (Shopee, Shop | Tokopedia / TikTok Shop, atau Lazada).</span></label>
+    <label><input type="checkbox"><span>Saya sudah membuka satu akun jaringan aktif (Involve Asia, ACCESSTRADE Indonesia khusus ID, atau impact.com untuk global).</span></label>
+    <label><input type="checkbox"><span>Saya sudah menghapus tautan lama ke program yang tutup (ACCESSTRADE MY/SG, BeautyMNL, barang fisik Bukalapak, Sendo).</span></label>
+    <label><input type="checkbox"><span>Konten Indonesia saya bebas dari tautan Temu, SHEIN, dan produk AliExpress di bawah US$100 (Permendag No. 31/2023).</span></label>
+    <label><input type="checkbox"><span>Nama rekening bank saya sama persis dengan identitas resmi (KTP / MyKad / ID PH) dan syarat pajak/BIR sudah dicek.</span></label>
+    <label><input type="checkbox"><span>Saya sudah menguji satu tautan produk di ponsel dan memastikan klik terlacak sebelum memperbesar produksi konten.</span></label>
+  </div>
+
+  <details>
+    <summary>Sumber &amp; Log Verifikasi Langsung (Diaudit 27 Desember 2026)</summary>
+    <ol class="srcs"></ol>
+  </details>
+
+  <footer class="bio">
+    <div class="bio-head">
+      <div class="av">RA</div>
+      <p>Reka Amorra menulis ringkasan riset praktis yang diverifikasi langsung seputar pemasaran afiliasi di Malaysia, Indonesia, dan Filipina.</p>
+    </div>
+    <p>Pandangan ini adalah pandangan pribadi saya. Saya tidak berafiliasi dengan atau mewakili organisasi mana pun, termasuk Shopee, Lazada, TikTok, Tokopedia, Involve Asia, ACCESSTRADE, impact.com, atau Amazon. Tulisan ini bukan nasihat pajak, hukum, maupun keuangan.</p>
+    <p>Riset dan penyusunan draf dibantu alat AI. Setiap tautan aktif, pengalihan, regulasi, dan catatan penutupan telah diperiksa pada portal resmi dan laporan terverifikasi per 27 Desember 2026.</p>
+    <p class="copy">&copy; 2026 Reka Amorra · Ringkasan Riset</p>
+  </footer>
+</article>
+
+</main>
+
+<script>
+const SOURCES = [
+  ["Business of Apps — Southeast Asia Shopping Apps regional download baseline (referenced for Top 50 scope)", "https://www.businessofapps.com/data/shopping-app-market/"],
+  ["Involve Asia — Publisher Account Sign-Up (HTTP 200 live, verified 27 Dec 2026)", "https://app.involve.asia/v2/create-account"],
+  ["Involve Asia — Top Affiliate Programs Directory (MY, ID, PH, SG, VN; verified 27 Dec 2026)", "https://involve.asia/top-affiliate-programs/"],
+  ["ACCESSTRADE Indonesia — Live Indonesia Portal & Publisher Registration (PT. Interspace Indonesia; verified 27 Dec 2026)", "https://accesstrade.co.id/publisher/register"],
+  ["AmanzBiz — \"AccessTrade Menamatkan Operasi Di Malaysia\" (17 Nov 2025; corroborates 31 Oct 2025 MY & SG termination notices on accesstrade.global)", "https://amanzbiz.com/2025236/"],
+  ["impact.com — Global Affiliate Partner Marketplace (70+ currencies; verified 27 Dec 2026)", "https://impact.com/partners/affiliate-partners/"],
+  ["impact.com Help Center — Sign Up as a Partner on impact.com (verified 27 Dec 2026)", "https://help.impact.com/partner/what-would-you-like-to-learn-about/getting-started/sign-up-as-a-partner-on-impactcom"],
+  ["Amazon.sg Associates Central (verified 27 Dec 2026)", "https://affiliate-program.amazon.sg/"],
+  ["Amazon Associates Help — OneLink International Integration Guide (verified 27 Dec 2026)", "https://affiliate-program.amazon.com/help/node/topic/G62UTXAN2H3MRGJL"],
+  ["Shopee Affiliate Program — Malaysia, Indonesia, Philippines live portals (verified 27 Dec 2026)", "https://affiliate.shopee.com.my/"],
+  ["TikTok Shop & Shop | Tokopedia Seller/Affiliate Portals — MY, ID (seller-id.tokopedia.com), PH (verified 27 Dec 2026)", "https://seller-id.tokopedia.com/"],
+  ["Lazada Affiliate Program (LazAffiliates) — MY, ID, and PH canonical slug /lazadaaffiliateprogram (verified 27 Dec 2026)", "https://www.lazada.com.ph/lazadaaffiliateprogram"],
+  ["Temu Affiliate Program — Live Recruitment Portal (MY & PH active; Indonesia app-store ban since late 2024; verified 27 Dec 2026)", "https://www.temu.com/affiliate_recruit.html"],
+  ["AliExpress Affiliate Portals — Canonical portal URL (MY & PH active; Indonesia Permendag No. 31/2023 US$100 minimum unit import rule; verified 27 Dec 2026)", "https://portals.aliexpress.com/affiportals/web/portals.htm"],
+  ["PG Mall Malaysia — ConsuMerchant Platform (verified 27 Dec 2026)", "https://www.pgmall.my/"],
+  ["Tiki Vietnam — Official Affiliate Page (VN-only; /affiliate returns 404; verified 27 Dec 2026)", "https://tiki.vn/khuyen-mai/tiki-tiep-thi-lien-ket"],
+  ["Closure Audits (27 Dec 2026): ACCESSTRADE MY & SG closed 31 Oct 2025; BeautyMNL defunct ~Aug 2023; Bukalapak physical marketplace closed Feb 2025 (virtual/Mitra pivot); Sendo marketplace closed 15 Apr 2025 & Sendo Farm closed 10 Jul 2026.", ""]
+];
+
+(function(){
+  // Render verified sources list in all 3 languages
+  const srcHtml = SOURCES.map(function(s){
+    return s[1] ? '<li>' + s[0] + ' — <a href="' + s[1] + '" target="_blank" rel="noopener">Link</a></li>' : '<li>' + s[0] + '</li>';
+  }).join('');
+  document.querySelectorAll('.srcs').forEach(function(ol){ ol.innerHTML = srcHtml; });
+
+  // Language toggle (#bm and #id hash routing; EN default)
+  const langMap = { en: 'en', bm: 'ms', id: 'id' };
+  const titleMap = {
+    en: 'Top 50 SEA Shopping Apps: Which Ones Actually Pay Affiliates in 2026 | Reka Amorra',
+    bm: '50 Aplikasi Beli-Belah Teratas Asia Tenggara: Mana Satu Membayar Afiliasi 2026 | Reka Amorra',
+    id: '50 Aplikasi Belanja Teratas Asia Tenggara: Mana yang Membayar Afiliasi 2026 | Reka Amorra'
+  };
+
+  function setLang(l, push){
+    if(!langMap[l]) l = 'en';
+    document.querySelectorAll('article').forEach(function(a){
+      a.classList.toggle('on', a.id === 'a-' + l);
+    });
+    document.querySelectorAll('.langs button').forEach(function(b){
+      const active = b.dataset.l === l;
+      b.classList.toggle('on', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    document.documentElement.lang = langMap[l];
+    document.title = titleMap[l];
+    if(push){
+      history.replaceState(null, '', l === 'en' ? location.pathname + location.search : '#' + l);
+      window.scrollTo(0, 0);
+    }
+    updateShareLinks();
+  }
+
+  document.querySelectorAll('.langs button').forEach(function(b){
+    b.addEventListener('click', function(){ setLang(b.dataset.l, true); });
+  });
+
+  window.addEventListener('hashchange', function(){
+    setLang((location.hash || '').replace('#', '').toLowerCase(), false);
+  });
+
+  // Desktop vs Mobile WhatsApp routing + share links
+  function updateShareLinks(){
+    const url = encodeURIComponent(window.location.href);
+    const title = encodeURIComponent(document.title);
+    const waText = encodeURIComponent(document.title + ' ' + window.location.href);
+    const isMobileUA = /Android|iPhone|iPad|iPod|Windows Phone/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const waBase = isMobileUA ? 'https://wa.me/?text=' : 'https://web.whatsapp.com/send?text=';
+
+    document.querySelectorAll('[data-share="wa"]').forEach(function(el){
+      el.href = waBase + waText;
+    });
+    document.querySelectorAll('[data-share="li"]').forEach(function(el){
+      el.href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
+    });
+    document.querySelectorAll('[data-share="mail"]').forEach(function(el){
+      el.href = 'mailto:?subject=' + title + '&body=' + waText;
+    });
+  }
+
+  window.shareArticle = function(menuId){
+    updateShareLinks();
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    if(isMobile && navigator.share){
+      navigator.share({ title: document.title, url: window.location.href }).catch(function(){
+        const m = document.getElementById(menuId);
+        if(m) m.classList.toggle('open');
+      });
+    } else {
+      const m = document.getElementById(menuId);
+      if(m) m.classList.toggle('open');
+    }
+  };
+
+  window.copyLink = function(btn){
+    const orig = btn.textContent;
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(window.location.href).then(function(){
+        btn.textContent = 'Copied!';
+        setTimeout(function(){ btn.textContent = orig; }, 1800);
+      });
+    } else {
+      prompt('Copy this link:', window.location.href);
+    }
+  };
+
+  window.printArticle = function(){
+    const activeArticle = document.querySelector('article.on');
+    const details = activeArticle ? activeArticle.querySelector('details') : null;
+    const wasOpen = details ? details.open : false;
+    if(details) details.open = true;
+    window.print();
+    if(details && !wasOpen){
+      window.addEventListener('afterprint', function restore(){
+        details.open = false;
+        window.removeEventListener('afterprint', restore);
+      });
+    }
+  };
+
+  // Interactive Save This Checklist with localStorage persistence
+  const STORAGE_KEY = 'ra_top50_sea_checklist_v1';
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); } catch(e) { saved = {}; }
+
+  document.querySelectorAll('.check').forEach(function(box){
+    const lang = box.dataset.check || 'en';
+    const boxes = box.querySelectorAll('input[type="checkbox"]');
+    const counter = box.querySelector('.check-count');
+    const suffix = lang === 'en' ? 'done' : 'selesai';
+
+    function sync(){
+      let n = 0;
+      boxes.forEach(function(cb, idx){
+        if(cb.checked) n++;
+        saved[idx] = cb.checked;
+      });
+      if(counter) counter.textContent = n + ' / ' + boxes.length + ' ' + suffix;
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saved)); } catch(e){}
+      // Keep checklists synced across EN/BM/ID switches
+      document.querySelectorAll('.check').forEach(function(other){
+        const oLang = other.dataset.check || 'en';
+        const oSuffix = oLang === 'en' ? 'done' : 'selesai';
+        let on = 0;
+        other.querySelectorAll('input[type="checkbox"]').forEach(function(ocb, oidx){
+          ocb.checked = !!saved[oidx];
+          if(ocb.checked) on++;
+        });
+        const oc = other.querySelector('.check-count');
+        if(oc) oc.textContent = on + ' / ' + boxes.length + ' ' + oSuffix;
+      });
+    }
+
+    boxes.forEach(function(cb, idx){
+      if(saved[idx]) cb.checked = true;
+      cb.addEventListener('change', sync);
+    });
+    let initCount = 0;
+    boxes.forEach(function(cb){ if(cb.checked) initCount++; });
+    if(counter) counter.textContent = initCount + ' / ' + boxes.length + ' ' + suffix;
+  });
+
+  // Init
+  setLang((location.hash || '').replace('#', '').toLowerCase(), false);
+})();
+</script>
+</body>
+</html>
