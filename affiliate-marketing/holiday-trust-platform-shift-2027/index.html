@@ -908,7 +908,7 @@
       const waText = encodeURIComponent(document.title + ' ' + window.location.href);
 
       document.querySelectorAll('[data-share="wa"]').forEach(el => {
-        el.href = 'https://wa.me/?text=' + waText;
+        el.href = ((/Android|iPhone|iPad|iPod|Windows Phone/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1))?'https://wa.me/?text=':'https://web.whatsapp.com/send?text=') + waText;
       });
       document.querySelectorAll('[data-share="li"]').forEach(el => {
         el.href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
