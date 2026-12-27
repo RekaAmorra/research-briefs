@@ -122,8 +122,11 @@ h1{font-size:clamp(28px,6vw,40px);line-height:1.15;font-weight:800;margin:0 0 14
 .sh-btn:hover{background:var(--sky)}
 .sh-btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
 .sh-btn.primary:hover{opacity:.92;background:var(--accent)}
+.sh-btn.follow{background:#14532d;color:#fff;border-color:#14532d}
+.sh-btn.follow:hover{opacity:.92;background:#14532d}
 .sh-btn.wa{background:#ecfdf5;color:#065f46;border-color:#6ee7b7}
 .sh-btn.wa:hover{background:#d1fae5}
+.btn-pending{display:none !important}
 .sh-btn svg{width:15px;height:15px;flex-shrink:0}
 .share-menu{
   display:none;
@@ -709,6 +712,21 @@ footer.bio .copy{margin:10px 0 0;font-weight:600;color:var(--ink)}
     <ol class="srcs"></ol>
   </details>
 
+  <div class="social-wrap">
+    <div class="btns">
+      <button type="button" class="sh-btn primary" onclick="shareArticle('share-en-bottom')">Share Article</button>
+      <a class="sh-btn follow" href="https://www.linkedin.com/in/leica-amorra-909a34196" target="_blank" rel="noopener">Follow me on LinkedIn</a>
+      <button type="button" class="sh-btn" onclick="printArticle()">Print / Save as PDF</button>
+      <a class="sh-btn btn-pending" href="javascript:void(0)" data-li-btn>Comment on LinkedIn</a>
+    </div>
+    <div class="share-menu" id="share-en-bottom">
+      <a class="share-chip wa" data-share="wa" target="_blank" rel="noopener" href="https://web.whatsapp.com/send">WhatsApp</a>
+      <a class="share-chip" data-share="li" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/">LinkedIn</a>
+      <a class="share-chip" data-share="mail" href="mailto:?subject=Top%2050%20SEA%20Shopping%20Apps">Email</a>
+      <button type="button" class="share-chip" onclick="copyLink(this)">Copy Link</button>
+    </div>
+  </div>
+
   <footer class="bio">
     <div class="bio-head">
       <div class="av">RA</div>
@@ -1022,6 +1040,21 @@ footer.bio .copy{margin:10px 0 0;font-weight:600;color:var(--ink)}
     <summary>Sumber &amp; Log Semakan Langsung (Diaudit 27 Disember 2026)</summary>
     <ol class="srcs"></ol>
   </details>
+
+  <div class="social-wrap">
+    <div class="btns">
+      <button type="button" class="sh-btn primary" onclick="shareArticle('share-bm-bottom')">Kongsi Artikel</button>
+      <a class="sh-btn follow" href="https://www.linkedin.com/in/leica-amorra-909a34196" target="_blank" rel="noopener">Ikuti saya di LinkedIn</a>
+      <button type="button" class="sh-btn" onclick="printArticle()">Cetak / Simpan PDF</button>
+      <a class="sh-btn btn-pending" href="javascript:void(0)" data-li-btn>Komen di LinkedIn</a>
+    </div>
+    <div class="share-menu" id="share-bm-bottom">
+      <a class="share-chip wa" data-share="wa" target="_blank" rel="noopener" href="https://web.whatsapp.com/send">WhatsApp</a>
+      <a class="share-chip" data-share="li" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/">LinkedIn</a>
+      <a class="share-chip" data-share="mail" href="mailto:?subject=50%20Aplikasi%20Beli-Belah%20Asia%20Tenggara">E-mel</a>
+      <button type="button" class="share-chip" onclick="copyLink(this)">Salin Pautan</button>
+    </div>
+  </div>
 
   <footer class="bio">
     <div class="bio-head">
@@ -1337,6 +1370,21 @@ footer.bio .copy{margin:10px 0 0;font-weight:600;color:var(--ink)}
     <ol class="srcs"></ol>
   </details>
 
+  <div class="social-wrap">
+    <div class="btns">
+      <button type="button" class="sh-btn primary" onclick="shareArticle('share-id-bottom')">Bagikan Artikel</button>
+      <a class="sh-btn follow" href="https://www.linkedin.com/in/leica-amorra-909a34196" target="_blank" rel="noopener">Ikuti saya di LinkedIn</a>
+      <button type="button" class="sh-btn" onclick="printArticle()">Cetak / Simpan PDF</button>
+      <a class="sh-btn btn-pending" href="javascript:void(0)" data-li-btn>Komentar di LinkedIn</a>
+    </div>
+    <div class="share-menu" id="share-id-bottom">
+      <a class="share-chip wa" data-share="wa" target="_blank" rel="noopener" href="https://web.whatsapp.com/send">WhatsApp</a>
+      <a class="share-chip" data-share="li" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/">LinkedIn</a>
+      <a class="share-chip" data-share="mail" href="mailto:?subject=50%20Aplikasi%20Belanja%20Asia%20Tenggara">Email</a>
+      <button type="button" class="share-chip" onclick="copyLink(this)">Salin Tautan</button>
+    </div>
+  </div>
+
   <footer class="bio">
     <div class="bio-head">
       <div class="av">RA</div>
@@ -1513,6 +1561,17 @@ const SOURCES = [
     boxes.forEach(function(cb){ if(cb.checked) initCount++; });
     if(counter) counter.textContent = initCount + ' / ' + boxes.length + ' ' + suffix;
   });
+
+  // Stage 2: paste live LinkedIn post URL here to reveal Comment on LinkedIn buttons
+  const LINKEDIN_POST_URL = "";
+  if(LINKEDIN_POST_URL){
+    document.querySelectorAll('[data-li-btn]').forEach(function(el){
+      el.href = LINKEDIN_POST_URL;
+      el.target = '_blank';
+      el.rel = 'noopener';
+      el.classList.remove('btn-pending');
+    });
+  }
 
   // Init
   setLang((location.hash || '').replace('#', '').toLowerCase(), false);
