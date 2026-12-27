@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why Human Creators Are Winning the "Anti-AI Slop" Wave | Reka Amorra</title>
+  <meta name="description" content="LinkedIn and TikTok spent December pushing back against automated AI slop. Here is why first-hand human trust is outperforming polished ad scripts in affiliate marketing heading into 2027.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Why Human Creators Are Winning the Anti-AI Slop Wave">
+  <meta property="og:description" content="When everyone can generate a spotless product script in ten seconds, polish stops signaling quality. It signals a template.">
+  <meta property="og:url" content="https://rekaamorra.github.io/research-briefs/affiliate-marketing/anti-ai-slop-2026/#en">
+  <meta property="og:image" content="https://rekaamorra.github.io/research-briefs/affiliate-marketing/anti-ai-slop-2026/cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #13263a;
+      --muted: #5b6b7b;
+      --line: #e6ebf1;
+      --blue: #0b5cad;
+      --dark-green: #14532d;
+      --mint: #e8f6ef;
+      --sky: #eaf3ff;
+      --lavender: #f1ecff;
+      --peach: #fff0e8;
+      --rose: #fdeaea;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+    body.en .bm, body.en .id,
+    body.bm .en, body.bm .id,
+    body.id .en, body.id .bm { display: none !important; }
+
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+
+    /* Sticky Masthead */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--line);
+    }
+    .masthead .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 54px;
+    }
+    .wordmark {
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .wordmark span { color: var(--blue); }
+    .lang-toggle { display: flex; gap: 6px; }
+    .lang-toggle button {
+      font-family: 'Inter', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .lang-toggle button[aria-pressed="true"] {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    /* Header & Byline */
+    .kicker {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin: 36px 0 10px;
+    }
+    h1 {
+      font-size: clamp(27px, 6vw, 40px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+    }
+    .standfirst {
+      font-size: 19px;
+      line-height: 1.5;
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    .byline {
+      font-size: 13.5px;
+      color: var(--muted);
+      padding-bottom: 14px;
+      border-bottom: 3px solid var(--ink);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      justify-content: space-between;
+    }
+    .byline strong { color: var(--ink); }
+
+    /* Social Actions */
+    .social-wrap { margin: 18px 0 28px; }
+    .social-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 40px;
+      padding: 0 16px;
+      font-family: 'Inter', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1;
+      border-radius: 7px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--blue);
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary { background: var(--blue); color: #fff; border-color: var(--blue); }
+    .btn-follow { background: var(--dark-green); color: #fff; border-color: var(--dark-green); }
+    .btn-ghost { background: #fff; color: var(--blue); border-color: var(--blue); }
+    .btn-pending { display: none !important; }
+
+    /* Share Menu (Desktop & Mobile Fallback) */
+    .share-menu {
+      display: none;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      padding: 12px;
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .share-menu.open { display: flex; }
+    .share-chip {
+      display: inline-flex;
+      align-items: center;
+      height: 34px;
+      padding: 0 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .share-chip:hover { border-color: var(--blue); color: var(--blue); }
+    .share-chip.wa { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
+
+    /* Section Headings */
+    h2.sec {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      margin: 46px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .num {
+      flex: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    p { margin: 0 0 16px; }
+
+    /* Boxes */
+    .box {
+      padding: 18px 20px;
+      border-radius: 10px;
+      margin: 24px 0;
+    }
+    .box.tldr { background: var(--sky); border-left: 4px solid var(--blue); }
+    .box.caveats { background: var(--peach); border-left: 4px solid #c2410c; font-size: 15.5px; }
+    .box .label {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 8px;
+    }
+    .box.caveats .label { color: #c2410c; }
+    .box ul { margin: 0; padding-left: 20px; }
+    .box li { margin-bottom: 8px; }
+    .box li:last-child { margin-bottom: 0; }
+
+    /* Tiles */
+    .tiles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 26px 0;
+    }
+    .tile {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px;
+      background: #fff;
+    }
+    .tile.mint { background: var(--mint); border-color: #cde8da; }
+    .tile.lav { background: var(--lavender); border-color: #dfd5fa; }
+    .tile.rose { background: var(--rose); border-color: #f4d2d2; }
+    .tile b {
+      display: block;
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    .tile span { font-size: 13px; line-height: 1.4; color: var(--muted); }
+
+    /* Visual 1: Horizontal Bar Chart */
+    .chart {
+      margin: 28px 0;
+      padding: 18px 0;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--line);
+    }
+    .chart-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+    .chart-title { font-size: 18px; font-weight: 800; margin: 4px 0 16px; }
+    .hb { display: grid; gap: 12px; }
+    .hb-row .hb-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .hb-track { height: 22px; background: #f2f5f9; border-radius: 5px; overflow: hidden; }
+    .hb-fill { height: 100%; border-radius: 5px; }
+    .src { font-size: 12px; color: var(--muted); margin-top: 12px; }
+
+    /* Visual 2: Causal Flow */
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 26px 0;
+    }
+    .flow-step {
+      background: var(--sky);
+      border: 1px solid #d5e5f7;
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 13.5px;
+      line-height: 1.4;
+    }
+    .flow-step b { display: block; color: var(--blue); margin-bottom: 4px; font-size: 12px; text-transform: uppercase; }
+
+    /* Visual 3: Comparison Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 26px 0;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 16px;
+      font-size: 14.5px;
+    }
+    .card.bad { background: var(--rose); border-color: #f3cece; }
+    .card.good { background: var(--mint); border-color: #c8e5d5; }
+    .card h3 { margin: 0 0 10px; font-size: 16px; font-weight: 800; }
+    .card ul { margin: 0; padding-left: 18px; }
+    .card li { margin-bottom: 6px; }
+
+    /* Exploded View (fn-visual end-of-article summary) */
+    .exploded {
+      margin: 34px 0;
+      padding: 22px;
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      background: #fafcff;
+    }
+    .exploded-kicker {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 4px;
+    }
+    .exploded-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin: 0 0 18px;
+      line-height: 1.25;
+    }
+    .layers {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .layer {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 12px;
+      align-items: center;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #fff;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+    .layer.l1 { background: var(--rose); border-color: #f3cece; }
+    .layer.l2 { background: var(--sky); border-color: #d5e5f7; }
+    .layer.l3 { background: var(--lavender); border-color: #dfd5fa; }
+    .layer.l4 { background: var(--mint); border-color: #c8e5d5; }
+    .layer-tag {
+      font-weight: 800;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+    }
+    .layer-desc strong { display: block; color: var(--ink); margin-bottom: 2px; }
+    .quick-ref {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      background: #fff;
+      border: 1px solid var(--line);
+    }
+    .quick-ref th {
+      background: var(--ink);
+      color: #fff;
+      text-align: left;
+      padding: 8px 10px;
+      font-weight: 700;
+    }
+    .quick-ref td {
+      padding: 8px 10px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+    }
+
+    /* Quote */
+    .quote {
+      border-left: 4px solid var(--ink);
+      padding: 10px 0 10px 18px;
+      margin: 28px 0;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    /* Bio / Standard Sign-off */
+    .bio {
+      margin: 36px 0 60px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .bio-head {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+    .bio-badge {
+      flex: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .bio p { margin: 0 0 10px; }
+    .bio p.copy { margin-top: 14px; font-size: 12.5px; color: #7a8896; }
+
+    @media (max-width: 640px) {
+      .tiles, .flow, .cards { grid-template-columns: 1fr; }
+      .layer { grid-template-columns: 1fr; gap: 4px; }
+    }
+  </style>
+</head>
+<body class="en">
+
+  <header class="masthead">
+    <div class="wrap">
+      <div class="wordmark">REKA <span>AMORRA</span> · BRIEF</div>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="en" aria-pressed="true" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="bm" aria-pressed="false" onclick="setLang('bm')">BM</button>
+        <button type="button" data-lang="id" aria-pressed="false" onclick="setLang('id')">ID</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- KICKER & TITLE -->
+    <div class="en">
+      <div class="kicker">Affiliate Marketing · December 2026</div>
+      <h1>Why Human Creators Are Winning the "Anti-AI Slop" Wave</h1>
+      <p class="standfirst">When anyone can generate a spotless product script in ten seconds, polish stops signaling quality. It signals a template.</p>
+    </div>
+    <div class="bm">
+      <div class="kicker">Pemasaran Affiliate · Disember 2026</div>
+      <h1>Kenapa Pencipta Kandungan Manusia Menang Dalam Gelombang "Anti-AI Slop"</h1>
+      <p class="standfirst">Bila semua orang boleh buat skrip produk yang nampak sempurna dalam sepuluh saat, gaya terlalu licin bukan lagi tanda kualiti. Ia cuma nampak macam templat.</p>
+    </div>
+    <div class="id">
+      <div class="kicker">Affiliate Marketing · Desember 2026</div>
+      <h1>Mengapa Kreator Manusia Menang di Tengah Gelombang "Anti-AI Slop"</h1>
+      <p class="standfirst">Saat siapa pun bisa membuat skrip produk rapi dalam sepuluh detik, tampilan terlalu mulus tidak lagi berarti kualitas. Rasanya cuma seperti templat.</p>
+    </div>
+
+    <div class="byline">
+      <div><strong>Reka Amorra</strong> · 27 Dec 2026</div>
+      <div class="en">4 min read</div>
+      <div class="bm">4 minit bacaan</div>
+      <div class="id">4 menit baca</div>
+    </div>
+
+    <!-- SOCIAL ACTIONS (TOP: Share + Comment hidden until Stage 2 URL is set) -->
+    <div class="social-wrap">
+      <div class="social-bar">
+        <button class="btn btn-primary" type="button" onclick="shareArticle('share-top')">
+          <span class="en">Share Article</span>
+          <span class="bm">Kongsi Artikel</span>
+          <span class="id">Bagikan Artikel</span>
+        </button>
+        <a class="btn btn-pending" href="javascript:void(0)" data-li-btn>
+          <span class="en">Comment on LinkedIn</span>
+          <span class="bm">Komen di LinkedIn</span>
+          <span class="id">Komentar di LinkedIn</span>
+        </a>
+      </div>
+      <div class="share-menu" id="share-top">
+        <a class="share-chip wa" href="#" data-share="wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share-chip" href="#" data-share="li" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="share-chip" href="#" data-share="mail">Email</a>
+        <button class="share-chip" type="button" onclick="copyLink(this)">Copy link</button>
+      </div>
+    </div>
+
+    <!-- TL;DR -->
+    <div class="box tldr">
+      <div class="label">TL;DR</div>
+      <ul class="en">
+        <li>Platforms pushed back hard against repetitive automated content this December.</li>
+        <li>Buyers are treating overly polished scripts as digital noise and scrolling past them.</li>
+        <li>Sharing one honest flaw after real use typically converts better than ten glowing claims.</li>
+      </ul>
+      <ul class="bm">
+        <li>Platform makin tegas menyekat kandungan automatik berulang sepanjang Disember ini.</li>
+        <li>Pembeli menganggap skrip yang terlalu rapi sebagai iklan generik dan terus <em>scroll</em> laju.</li>
+        <li>Satu kekurangan jujur selepas guna sendiri lazimnya lebih meyakinkan daripada sepuluh pujian melambung.</li>
+      </ul>
+      <ul class="id">
+        <li>Platform makin ketat menyaring konten otomatis yang berulang sepanjang Desember ini.</li>
+        <li>Pembeli melihat skrip yang terlalu rapi sebagai iklan generik dan langsung melewatinya.</li>
+        <li>Satu kekurangan jujur setelah pemakaian nyata biasanya lebih efektif daripada sepuluh pujian kosong.</li>
+      </ul>
+    </div>
+
+    <!-- HIGHLIGHT TILES -->
+    <div class="tiles">
+      <div class="tile mint">
+        <b>2–5x / wk</b>
+        <span class="en">Quality cadence beating daily spam</span>
+        <span class="bm">Kekerapan berkualiti mengatasi spam harian</span>
+        <span class="id">Frekuensi berkualitas mengalahkan spam harian</span>
+      </div>
+      <div class="tile lav">
+        <b>10 sec</b>
+        <span class="en">Time to generate a generic AI script</span>
+        <span class="bm">Masa untuk jana skrip AI generik</span>
+        <span class="id">Waktu membuat skrip AI generik</span>
+      </div>
+      <div class="tile rose">
+        <b>Trust</b>
+        <span class="en">The core moat left for micro-creators</span>
+        <span class="bm">Benteng utama pencipta mikro</span>
+        <span class="id">Keunggulan utama kreator mikro</span>
+      </div>
+    </div>
+
+    <!-- SECTION 1 -->
+    <h2 class="sec"><span class="num">1</span>
+      <span class="en">The Polish Penalty</span>
+      <span class="bm">Penalti Terlalu Licin</span>
+      <span class="id">Hukuman untuk Terlalu Rapi</span>
+    </h2>
+    <div class="en">
+      <p>LinkedIn and TikTok spent December ramping up pushback against automated "AI slop." Buyers were already tuning it out.</p>
+      <p>For years, studio lighting and spotless wording signaled authority. That rule flipped once anyone could produce the same polish in ten seconds. Now, too much smoothness often triggers ad fatigue.</p>
+    </div>
+    <div class="bm">
+      <p>Sepanjang Disember, LinkedIn dan TikTok makin tegas menyekat kandungan "AI slop" yang dijana secara automatik. Pembeli sendiri pun sudah lama muak.</p>
+      <p>Dulu, lampu studio dan ayat yang sempurna jadi tanda kredibiliti. Peraturan itu sudah terbalik bila sesiapa sahaja boleh hasilkan gaya yang sama dalam sepuluh saat. Terlalu rapi sekarang kerap buat orang rasa sedang dijual iklan.</p>
+    </div>
+    <div class="id">
+      <p>Sepanjang Desember, LinkedIn dan TikTok makin ketat menyaring konten "AI slop" yang dibuat serba otomatis. Pembeli sendiri sudah lama lelah melihatnya.</p>
+      <p>Dulu, lampu studio dan kalimat sempurna menandakan kredibilitas. Aturan itu berbalik saat siapa pun bisa membuat tampilan serupa dalam sepuluh detik. Terlalu rapi justru sering memicu kelelahan iklan.</p>
+    </div>
+
+    <!-- VISUAL 1: ILLUSTRATIVE BAR CHART -->
+    <div class="chart">
+      <div class="chart-label">Exhibit 1 · Illustrative Trust Model</div>
+      <div class="chart-title">
+        <span class="en">What Makes Affiliate Viewers Stop and Trust a Recommendation</span>
+        <span class="bm">Apa Yang Buat Penonton Affiliate Berhenti dan Percaya</span>
+        <span class="id">Apa yang Membuat Penonton Affiliate Berhenti dan Percaya</span>
+      </div>
+      <div class="hb">
+        <div class="hb-row">
+          <div class="hb-meta"><span>Honest drawback + real use test</span><span>High</span></div>
+          <div class="hb-track"><div class="hb-fill" style="width:90%; background:#0b5cad;"></div></div>
+        </div>
+        <div class="hb-row">
+          <div class="hb-meta"><span>Unedited desk / real-life setting</span><span>Medium-High</span></div>
+          <div class="hb-track"><div class="hb-fill" style="width:74%; background:#2b7de9;"></div></div>
+        </div>
+        <div class="hb-row">
+          <div class="hb-meta"><span>Standard brand talking points</span><span>Low</span></div>
+          <div class="hb-track"><div class="hb-fill" style="width:32%; background:#9aa7b4;"></div></div>
+        </div>
+        <div class="hb-row">
+          <div class="hb-meta"><span>Spotless, generic AI script</span><span>Very Low</span></div>
+          <div class="hb-track"><div class="hb-fill" style="width:16%; background:#d9534f;"></div></div>
+        </div>
+      </div>
+      <div class="src">Illustrative comparison model based on December 2026 creator commerce shifts—not a single survey percentage.</div>
+    </div>
+
+    <!-- SECTION 2 -->
+    <h2 class="sec"><span class="num">2</span>
+      <span class="en">How Human Trust Converts</span>
+      <span class="bm">Bagaimana Kepercayaan Manusia Menjadi Jualan</span>
+      <span class="id">Bagaimana Kepercayaan Manusia Menjadi Penjualan</span>
+    </h2>
+    <div class="en">
+      <p>In affiliate marketing right now, the creators getting clicks are rarely the loudest accounts. They are the ones willing to say on camera: <em>"This serum pills under sunscreen, so only wear it at night."</em></p>
+      <p>That single honest drawback generally does more selling than ten glowing reviews because it proves a human actually opened the bottle and lived with the product.</p>
+    </div>
+    <div class="bm">
+      <p>Dalam dunia <em>affiliate</em> sekarang, pencipta kandungan yang betul-betul dapat jualan jarang sekali yang paling bising. Yang orang percaya ialah mereka yang berani cakap depan kamera: <em>"Serum ni senang berketul kalau pakai bawah sunscreen, jadi pakai waktu malam sahaja."</em></p>
+      <p>Satu kekurangan jujur itu lazimnya lebih kuat daripada sepuluh pujian melambung kerana ia membuktikan seorang manusia betul-betul sudah guna produk tersebut.</p>
+    </div>
+    <div class="id">
+      <p>Di dunia <em>affiliate</em> sekarang, kreator yang benar-benar menghasilkan penjualan jarang yang paling berisik. Yang dipercaya adalah mereka yang berani bilang di depan kamera: <em>"Serum ini gampang menggumpal di bawah sunscreen, jadi pakai malam hari saja."</em></p>
+      <p>Satu kekurangan jujur itu biasanya jauh lebih kuat daripada sepuluh pujian kosong karena membuktikan ada manusia nyata yang benar-benar mencoba produknya.</p>
+    </div>
+
+    <div class="quote en">"One honest drawback sells more units than ten glowing reviews."</div>
+    <div class="quote bm">"Satu kekurangan yang jujur lebih kuat daripada sepuluh pujian melambung."</div>
+    <div class="quote id">"Satu kekurangan yang jujur jauh lebih laku daripada sepuluh pujian kosong."</div>
+
+    <!-- VISUAL 2: CAUSAL FLOW -->
+    <div class="flow">
+      <div class="flow-step"><b>01 · Signal</b>Real setting, zero template hook</div>
+      <div class="flow-step"><b>02 · Proof</b>Two weeks of actual use + 1 flaw</div>
+      <div class="flow-step"><b>03 · Trust</b>Viewer feels protected from hype</div>
+      <div class="flow-step"><b>04 · Action</b>Clicks link because it fits their case</div>
+    </div>
+
+    <!-- VISUAL 3: COMPARISON CARDS -->
+    <div class="cards">
+      <div class="card bad">
+        <h3>AI-Slop Approach</h3>
+        <ul>
+          <li>"Here are 5 game-changing products..."</li>
+          <li>Daily volume over real testing</li>
+          <li>Zero flaws mentioned</li>
+          <li>Viewers scroll past as ad noise</li>
+        </ul>
+      </div>
+      <div class="card good">
+        <h3>Human-Creator Approach</h3>
+        <ul>
+          <li>"I tested this for 14 days—skip it if..."</li>
+          <li>2–5 sharp, honest posts a week</li>
+          <li>Specific pros, cons, and best-fit user</li>
+          <li>Viewers save and ask for the link</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SECTION 3: EXPLODED VIEW (fn-visual style) -->
+    <section class="exploded" aria-label="Exploded view summary">
+      <div class="exploded-kicker">Exploded View · One-Page Recap</div>
+      <h2 class="exploded-title">
+        <span class="en">Anatomy of a High-Trust Affiliate Post (4 Layers)</span>
+        <span class="bm">Anatomi Kandungan Affiliate Berkepercayaan Tinggi (4 Lapisan)</span>
+        <span class="id">Anatomi Konten Affiliate Berkepercayaan Tinggi (4 Lapisan)</span>
+      </h2>
+      <div class="layers">
+        <div class="layer l1">
+          <div class="layer-tag">Layer 1 · Stop</div>
+          <div class="layer-desc">
+            <strong>Familiar visual cue, zero product pitch</strong>
+            <span class="en">Open on a real desk, morning routine, or problem viewers already recognize—no logo or studio glare in frame one.</span>
+            <span class="bm">Mula dengan meja sebenar, rutin pagi, atau masalah yang penonton sudah kenal—tiada logo atau iklan keras di saat pertama.</span>
+            <span class="id">Mulai dari meja asli, rutinitas pagi, atau masalah yang penonton kenali—tanpa logo atau jualan keras di detik pertama.</span>
+          </div>
+        </div>
+        <div class="layer l2">
+          <div class="layer-tag">Layer 2 · Proof</div>
+          <div class="layer-desc">
+            <strong>Dated use + observable detail</strong>
+            <span class="en">Show what happened after real use (e.g., 14 days), including texture, fit, or wear—not brand brochure copy.</span>
+            <span class="bm">Tunjuk apa yang jadi selepas guna sendiri (contoh: 14 hari), termasuk tekstur atau ketahanan—bukan ayat risalah jenama.</span>
+            <span class="id">Tunjukkan apa yang terjadi setelah pemakaian nyata (misal: 14 hari), termasuk tekstur atau daya tahan—bukan teks brosur merek.</span>
+          </div>
+        </div>
+        <div class="layer l3">
+          <div class="layer-tag">Layer 3 · Friction</div>
+          <div class="layer-desc">
+            <strong>One honest drawback ("skip it if...")</strong>
+            <span class="en">Name who should not buy the product. Honest limits protect the viewer's wallet and lower skepticism.</span>
+            <span class="bm">Nyatakan siapa yang tak sesuai beli produk itu. Had yang jujur lindungi duit penonton dan buang rasa sangsi.</span>
+            <span class="id">Sebutkan siapa yang tidak cocok membeli produk itu. Batasan jujur melindungi uang penonton dan menurunkan keraguan.</span>
+          </div>
+        </div>
+        <div class="layer l4">
+          <div class="layer-tag">Layer 4 · Action</div>
+          <div class="layer-desc">
+            <strong>Best-fit match + quiet link</strong>
+            <span class="en">Close by stating the exact situation where the product earns its price, letting interested buyers click on their own terms.</span>
+            <span class="bm">Tutup dengan nyatakan situasi sebenar bila produk itu berbaloi, biar pembeli yang sesuai klik sendiri tanpa rasa dipaksa.</span>
+            <span class="id">Tutup dengan menyebutkan situasi spesifik saat produk itu sepadan, biarkan pembeli yang cocok mengeklik sendiri tanpa paksaan.</span>
+          </div>
+        </div>
+      </div>
+
+      <table class="quick-ref">
+        <thead>
+          <tr>
+            <th>Layer</th>
+            <th>What AI Slop Does</th>
+            <th>What Converts Instead</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1 · Stop</strong></td>
+            <td>Generic hook ("5 game-changers...")</td>
+            <td>Everyday scene viewers recognize</td>
+          </tr>
+          <tr>
+            <td><strong>2 · Proof</strong></td>
+            <td>Paraphrased product listing</td>
+            <td>First-hand result after real use</td>
+          </tr>
+          <tr>
+            <td><strong>3 · Friction</strong></td>
+            <td>Hides all drawbacks</td>
+            <td>1 clear flaw or "skip if..." note</td>
+          </tr>
+          <tr>
+            <td><strong>4 · Action</strong></td>
+            <td>Urgent hard-sell CTA</td>
+            <td>Calm best-fit recommendation</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- CAVEATS -->
+    <div class="box caveats">
+      <div class="label">Caveats, Limits &amp; Reader Note</div>
+      <ul class="en">
+        <li><strong>What this brief argues:</strong> Overly polished, template-driven content faces growing skepticism on social feeds as automated creation gets cheaper.</li>
+        <li><strong>Where AI still helps:</strong> Using AI behind the scenes for outlining, caption cleanup, translation checks, and tracking numbers is practical. The risk is letting it replace your real-world testing and judgment on camera.</li>
+        <li><strong>What varies by niche:</strong> Conversion rates and ideal posting frequency depend on audience size, product price, and platform rules in Malaysia, Indonesia, and the Philippines. Exhibit 1 is an illustrative model, not a universal benchmark.</li>
+        <li><strong>Disclosure:</strong> This is an editorial practice brief based on creator-commerce observations, not legal or platform-policy advice.</li>
+      </ul>
+      <ul class="bm">
+        <li><strong>Apa yang dihujahkan:</strong> Kandungan yang terlalu licin dan berbau templat semakin diragui di media sosial apabila alat automasi makin murah dan mudah didapati.</li>
+        <li><strong>Di mana AI masih membantu:</strong> Guna AI di belakang tabir untuk susun rangka, kemas kapsyen, semak terjemahan, dan susun angka adalah praktikal. Risikonya bila AI menggantikan ujian sebenar dan penilaian kita depan kamera.</li>
+        <li><strong>Perbezaan mengikut niche:</strong> Kadar tukaran jualan dan kekerapan hantaran terbaik bergantung pada saiz audiens, harga produk, serta polisi platform di Malaysia, Indonesia, dan Filipina. Exhibit 1 ialah model ilustrasi, bukan penanda aras mutlak.</li>
+        <li><strong>Nota:</strong> Ini adalah ringkasan editorial berdasarkan pemerhatian dunia <em>social commerce</em>, bukan nasihat undang-undang atau polisi rasmi platform.</li>
+      </ul>
+      <ul class="id">
+        <li><strong>Poin utama:</strong> Konten yang terlalu mulus dan terasa seperti templat makin diragukan di media sosial seiring murahnya alat otomatisasi.</li>
+        <li><strong>Di mana AI tetap membantu:</strong> Memakai AI di belakang layar untuk menyusun kerangka, merapikan takarir, mengecek terjemahan, dan merapikan angka tetap praktis. Risikonya muncul saat AI menggantikan uji pakai nyata di depan kamera.</li>
+        <li><strong>Perbedaan tiap niche:</strong> Tingkat konversi dan jadwal unggah ideal bergantung pada ukuran audiens, harga produk, dan aturan platform di Malaysia, Indonesia, dan Filipina. Exhibit 1 adalah model ilustrasi, bukan patokan tunggal.</li>
+        <li><strong>Catatan:</strong> Ini adalah ringkasan editorial berdasarkan pengamatan dunia <em>social commerce</em>, bukan nasihat hukum atau kebijakan resmi platform.</li>
+      </ul>
+    </div>
+
+    <!-- SOCIAL ACTIONS (BOTTOM: Share + Dark Green Follow + Comment hidden until Stage 2 URL is set) -->
+    <div class="social-wrap">
+      <div class="social-bar">
+        <button class="btn btn-primary" type="button" onclick="shareArticle('share-bottom')">
+          <span class="en">Share Article</span>
+          <span class="bm">Kongsi Artikel</span>
+          <span class="id">Bagikan Artikel</span>
+        </button>
+        <a class="btn btn-follow" href="https://www.linkedin.com/in/leica-amorra-909a34196" target="_blank" rel="noopener">
+          <span class="en">Follow me on LinkedIn</span>
+          <span class="bm">Ikuti saya di LinkedIn</span>
+          <span class="id">Ikuti saya di LinkedIn</span>
+        </a>
+        <a class="btn btn-pending" href="javascript:void(0)" data-li-btn>
+          <span class="en">Comment on LinkedIn</span>
+          <span class="bm">Komen di LinkedIn</span>
+          <span class="id">Komentar di LinkedIn</span>
+        </a>
+      </div>
+      <div class="share-menu" id="share-bottom">
+        <a class="share-chip wa" href="#" data-share="wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share-chip" href="#" data-share="li" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="share-chip" href="#" data-share="mail">Email</a>
+        <button class="share-chip" type="button" onclick="copyLink(this)">Copy link</button>
+      </div>
+    </div>
+
+    <!-- STANDARD SIGN-OFF -->
+    <footer class="bio">
+      <div class="bio-head">
+        <div class="bio-badge">RA</div>
+        <div>
+          <p class="en">Reka Amorra writes research briefs on affiliate marketing in Malaysia and Indonesia, and now the Philippines.</p>
+          <p class="bm">Reka Amorra menulis ringkasan penyelidikan mengenai pemasaran affiliate di Malaysia dan Indonesia, dan kini Filipina.</p>
+          <p class="id">Reka Amorra menulis ringkasan riset tentang affiliate marketing di Malaysia dan Indonesia, dan kini Filipina.</p>
+        </div>
+      </div>
+
+      <div class="en">
+        <p>Views are my own. Not affiliated with or representing any organisation, including Shopee, Lazada, TikTok, Meta, Instagram or Involve Asia. Not tax, legal or financial advice.</p>
+        <p>Research and drafting were assisted by AI tools. Facts were checked against the sources listed. The analysis, door cards, decision tree, sums and checklist are my own.</p>
+        <p class="copy">&copy; 2026 Reka Amorra, Research brief</p>
+      </div>
+      <div class="bm">
+        <p>Pandangan adalah milik saya sendiri. Tidak bersekutu dengan atau mewakili mana-mana organisasi, termasuk Shopee, Lazada, TikTok, Meta, Instagram atau Involve Asia. Bukan nasihat cukai, undang-undang atau kewangan.</p>
+        <p>Penyelidikan dan draf dibantu oleh alat AI. Fakta disemak dengan sumber yang disenaraikan. Analisis, kad pintu, carta keputusan, kiraan dan senarai semak adalah hasil saya sendiri.</p>
+        <p class="copy">&copy; 2026 Reka Amorra, Research brief</p>
+      </div>
+      <div class="id">
+        <p>Pandangan adalah milik saya sendiri. Tidak berafiliasi dengan atau mewakili organisasi mana pun, termasuk Shopee, Lazada, TikTok, Meta, Instagram, atau Involve Asia. Bukan nasihat pajak, hukum, atau keuangan.</p>
+        <p>Riset dan penyusunan draf dibantu oleh alat AI. Fakta diperiksa terhadap sumber yang tercantum. Analisis, kartu pintu, pohon keputusan, hitungan, dan daftar periksa adalah milik saya sendiri.</p>
+        <p class="copy">&copy; 2026 Reka Amorra, Research brief</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const LINKEDIN_POST_URL = ""; // Stage 2: paste live LinkedIn post URL here to reveal the Comment button
+
+    function setLang(lang) {
+      document.body.className = lang;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-toggle button').forEach(btn => {
+        btn.setAttribute('aria-pressed', btn.dataset.lang === lang ? 'true' : 'false');
+      });
+      history.replaceState(null, '', '#' + lang);
+      updateShareLinks();
+    }
+
+    function updateShareLinks() {
+      const url = encodeURIComponent(window.location.href);
+      const title = encodeURIComponent(document.title);
+      const waText = encodeURIComponent(document.title + ' ' + window.location.href);
+
+      document.querySelectorAll('[data-share="wa"]').forEach(el => {
+        el.href = 'https://wa.me/?text=' + waText;
+      });
+      document.querySelectorAll('[data-share="li"]').forEach(el => {
+        el.href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
+      });
+      document.querySelectorAll('[data-share="mail"]').forEach(el => {
+        el.href = 'mailto:?subject=' + title + '&body=' + waText;
+      });
+    }
+
+    function shareArticle(menuId) {
+      updateShareLinks();
+      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      if (isMobile && navigator.share) {
+        navigator.share({ title: document.title, url: window.location.href }).catch(() => {
+          document.getElementById(menuId).classList.toggle('open');
+        });
+      } else {
+        document.getElementById(menuId).classList.toggle('open');
+      }
+    }
+
+    function copyLink(btn) {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = orig; }, 1800);
+      }).catch(() => {
+        prompt('Copy this link:', window.location.href);
+      });
+    }
+
+    if (LINKEDIN_POST_URL) {
+      document.querySelectorAll('[data-li-btn]').forEach(el => {
+        el.href = LINKEDIN_POST_URL;
+        el.target = '_blank';
+        el.rel = 'noopener';
+        el.classList.remove('btn-pending');
+        el.classList.add('btn-ghost');
+      });
+    }
+
+    const hash = window.location.hash.replace('#', '');
+    if (['en', 'bm', 'id'].includes(hash)) setLang(hash);
+    updateShareLinks();
+  </script>
+</body>
+</html>
