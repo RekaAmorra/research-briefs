@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q1 2027 Festival Trust &amp; The Platform Shift | Reka Amorra</title>
+  <meta name="description" content="How to adapt honest value checks, real-life hosting moments, and the 2027 platform shift for Pongal &amp; Thaipusam (Jan), Chinese New Year (Feb), and Hari Raya (Mar).">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Q1 2027 Festival Trust &amp; The Platform Shift">
+  <meta property="og:description" content="From Pongal and CNY hampers to Raya hosting: win trust with honest math and real moments, then move buyers somewhere you own.">
+  <meta property="og:url" content="https://rekaamorra.github.io/research-briefs/affiliate-marketing/holiday-trust-platform-shift-2027/#en">
+  <meta property="og:image" content="https://rekaamorra.github.io/research-briefs/affiliate-marketing/holiday-trust-platform-shift-2027/cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #13263a;
+      --muted: #5b6b7b;
+      --line: #e6ebf1;
+      --blue: #0b5cad;
+      --dark-green: #14532d;
+      --mint: #e8f6ef;
+      --sky: #eaf3ff;
+      --lavender: #f1ecff;
+      --peach: #fff0e8;
+      --rose: #fdeaea;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+    body.en .bm, body.en .id,
+    body.bm .en, body.bm .id,
+    body.id .en, body.id .bm { display: none !important; }
+
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+
+    /* Sticky Masthead */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--line);
+    }
+    .masthead .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 54px;
+    }
+    .wordmark {
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+    .wordmark span { color: var(--blue); }
+    .lang-toggle { display: flex; gap: 6px; }
+    .lang-toggle button {
+      font-family: 'Inter', sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .lang-toggle button[aria-pressed="true"] {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+
+    /* Header & Byline */
+    .kicker {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin: 36px 0 10px;
+    }
+    h1 {
+      font-size: clamp(27px, 6vw, 40px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+    }
+    .standfirst {
+      font-size: 19px;
+      line-height: 1.5;
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    .byline {
+      font-size: 13.5px;
+      color: var(--muted);
+      padding-bottom: 14px;
+      border-bottom: 3px solid var(--ink);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      justify-content: space-between;
+    }
+    .byline strong { color: var(--ink); }
+
+    /* Social Actions */
+    .social-wrap { margin: 18px 0 28px; }
+    .social-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 40px;
+      padding: 0 16px;
+      font-family: 'Inter', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1;
+      border-radius: 7px;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--blue);
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary { background: var(--blue); color: #fff; border-color: var(--blue); }
+    .btn-follow { background: var(--dark-green); color: #fff; border-color: var(--dark-green); }
+    .btn-ghost { background: #fff; color: var(--blue); border-color: var(--blue); }
+    .btn-pending { display: none !important; }
+
+    /* Share Menu (Desktop & Mobile Fallback) */
+    .share-menu {
+      display: none;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      padding: 12px;
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .share-menu.open { display: flex; }
+    .share-chip {
+      display: inline-flex;
+      align-items: center;
+      height: 34px;
+      padding: 0 12px;
+      font-family: 'Inter', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .share-chip:hover { border-color: var(--blue); color: var(--blue); }
+    .share-chip.wa { background: #ecfdf5; border-color: #a7f3d0; color: #065f46; }
+
+    /* Section Headings */
+    h2.sec {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      margin: 46px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .num {
+      flex: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    p { margin: 0 0 16px; }
+
+    /* Boxes */
+    .box {
+      padding: 18px 20px;
+      border-radius: 10px;
+      margin: 24px 0;
+    }
+    .box.tldr { background: var(--sky); border-left: 4px solid var(--blue); }
+    .box.caveats { background: var(--peach); border-left: 4px solid #c2410c; font-size: 15.5px; }
+    .box .label {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 8px;
+    }
+    .box.caveats .label { color: #c2410c; }
+    .box ul { margin: 0; padding-left: 20px; }
+    .box li { margin-bottom: 8px; }
+    .box li:last-child { margin-bottom: 0; }
+
+    /* Tiles */
+    .tiles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 26px 0;
+    }
+    .tile {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px;
+      background: #fff;
+    }
+    .tile.mint { background: var(--mint); border-color: #cde8da; }
+    .tile.lav { background: var(--lavender); border-color: #dfd5fa; }
+    .tile.rose { background: var(--rose); border-color: #f4d2d2; }
+    .tile b {
+      display: block;
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    .tile span { font-size: 13px; line-height: 1.4; color: var(--muted); }
+
+    /* Visual 1: Horizontal Bar Chart */
+    .chart {
+      margin: 28px 0;
+      padding: 18px 0;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--line);
+    }
+    .chart-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--blue);
+    }
+    .chart-title { font-size: 18px; font-weight: 800; margin: 4px 0 16px; }
+    .hb { display: grid; gap: 12px; }
+    .hb-row .hb-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .hb-track { height: 22px; background: #f2f5f9; border-radius: 5px; overflow: hidden; }
+    .hb-fill { height: 100%; border-radius: 5px; }
+    .src { font-size: 12px; color: var(--muted); margin-top: 12px; }
+
+    /* Festival Calendar Grid */
+    .fest-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 26px 0;
+    }
+    .fest-card {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px;
+      font-size: 13.5px;
+      line-height: 1.45;
+      background: #fff;
+    }
+    .fest-card.jan { background: var(--lavender); border-color: #dfd5fa; }
+    .fest-card.feb { background: var(--rose); border-color: #f4d2d2; }
+    .fest-card.mar { background: var(--mint); border-color: #cde8da; }
+    .fest-month {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .fest-card h3 { margin: 0 0 8px; font-size: 15.5px; font-weight: 800; line-height: 1.25; }
+    .fest-card p { margin: 0 0 6px; font-size: 13px; }
+    .fest-card p:last-child { margin-bottom: 0; }
+
+    /* Visual 2: Causal Flow */
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 26px 0;
+    }
+    .flow-step {
+      background: var(--sky);
+      border: 1px solid #d5e5f7;
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 13.5px;
+      line-height: 1.4;
+    }
+    .flow-step b { display: block; color: var(--blue); margin-bottom: 4px; font-size: 12px; text-transform: uppercase; }
+
+    /* Visual 3: Comparison Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 26px 0;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 16px;
+      font-size: 14.5px;
+    }
+    .card.bad { background: var(--rose); border-color: #f3cece; }
+    .card.good { background: var(--mint); border-color: #c8e5d5; }
+    .card h3 { margin: 0 0 10px; font-size: 16px; font-weight: 800; }
+    .card ul { margin: 0; padding-left: 18px; }
+    .card li { margin-bottom: 6px; }
+
+    /* Exploded View (fn-visual end-of-article summary) */
+    .exploded {
+      margin: 34px 0;
+      padding: 22px;
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      background: #fafcff;
+    }
+    .exploded-kicker {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 4px;
+    }
+    .exploded-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin: 0 0 18px;
+      line-height: 1.25;
+    }
+    .layers {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .layer {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 12px;
+      align-items: center;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #fff;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+    .layer.l1 { background: var(--rose); border-color: #f3cece; }
+    .layer.l2 { background: var(--sky); border-color: #d5e5f7; }
+    .layer.l3 { background: var(--lavender); border-color: #dfd5fa; }
+    .layer.l4 { background: var(--mint); border-color: #c8e5d5; }
+    .layer-tag {
+      font-weight: 800;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink);
+    }
+    .layer-desc strong { display: block; color: var(--ink); margin-bottom: 2px; }
+    .quick-ref {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      background: #fff;
+      border: 1px solid var(--line);
+    }
+    .quick-ref th {
+      background: var(--ink);
+      color: #fff;
+      text-align: left;
+      padding: 8px 10px;
+      font-weight: 700;
+    }
+    .quick-ref td {
+      padding: 8px 10px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+    }
+
+    /* Quote */
+    .quote {
+      border-left: 4px solid var(--ink);
+      padding: 10px 0 10px 18px;
+      margin: 28px 0;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    /* Bio / Standard Sign-off */
+    .bio {
+      margin: 36px 0 60px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--muted);
+    }
+    .bio-head {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+    .bio-badge {
+      flex: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .bio p { margin: 0 0 10px; }
+    .bio p.copy { margin-top: 14px; font-size: 12.5px; color: #7a8896; }
+
+    @media (max-width: 640px) {
+      .tiles, .fest-grid, .flow, .cards { grid-template-columns: 1fr; }
+      .layer { grid-template-columns: 1fr; gap: 4px; }
+    }
+  </style>
+</head>
+<body class="en">
+
+  <header class="masthead">
+    <div class="wrap">
+      <div class="wordmark">REKA <span>AMORRA</span> · BRIEF</div>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" data-lang="en" aria-pressed="true" onclick="setLang('en')">EN</button>
+        <button type="button" data-lang="bm" aria-pressed="false" onclick="setLang('bm')">BM</button>
+        <button type="button" data-lang="id" aria-pressed="false" onclick="setLang('id')">ID</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- KICKER & TITLE -->
+    <div class="en">
+      <div class="kicker">Social Commerce · Q1 2027 Playbook</div>
+      <h1>Q1 2027 Festival Trust &amp; The Platform Shift</h1>
+      <p class="standfirst">How to turn the global holiday trust formula into local sales across Pongal &amp; Thaipusam (Jan), Chinese New Year (Feb), and Hari Raya (Mar)—without renting all your buyers from one app.</p>
+    </div>
+    <div class="bm">
+      <div class="kicker">Social Commerce · Strategi Q1 2027</div>
+      <h1>Kepercayaan Musim Perayaan Q1 2027 &amp; Peralihan Platform</h1>
+      <p class="standfirst">Cara guna formula kepercayaan hujung tahun untuk musim Pongal &amp; Thaipusam (Jan), Tahun Baru Cina (Feb), dan Hari Raya (Mac)—tanpa bergantung penuh pada satu aplikasi.</p>
+    </div>
+    <div class="id">
+      <div class="kicker">Social Commerce · Strategi Q1 2027</div>
+      <h1>Kepercayaan Musim Perayaan Q1 2027 &amp; Pergeseran Platform</h1>
+      <p class="standfirst">Cara mengadaptasi formula kepercayaan akhir tahun untuk musim Pongal &amp; Thaipusam (Jan), Imlek (Feb), dan Lebaran (Mar)—tanpa bergantung penuh pada satu aplikasi.</p>
+    </div>
+
+    <div class="byline">
+      <div><strong>Reka Amorra</strong> · 27 Dec 2026</div>
+      <div class="en">6 min read</div>
+      <div class="bm">6 minit bacaan</div>
+      <div class="id">6 menit baca</div>
+    </div>
+
+    <!-- SOCIAL ACTIONS (TOP: Share + Comment hidden until Stage 2 URL is set) -->
+    <div class="social-wrap">
+      <div class="social-bar">
+        <button class="btn btn-primary" type="button" onclick="shareArticle('share-top')">
+          <span class="en">Share Article</span>
+          <span class="bm">Kongsi Artikel</span>
+          <span class="id">Bagikan Artikel</span>
+        </button>
+        <a class="btn btn-pending" href="javascript:void(0)" data-li-btn>
+          <span class="en">Comment on LinkedIn</span>
+          <span class="bm">Komen di LinkedIn</span>
+          <span class="id">Komentar di LinkedIn</span>
+        </a>
+      </div>
+      <div class="share-menu" id="share-top">
+        <a class="share-chip wa" href="#" data-share="wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share-chip" href="#" data-share="li" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="share-chip" href="#" data-share="mail">Email</a>
+        <button class="share-chip" type="button" onclick="copyLink(this)">Copy link</button>
+      </div>
+    </div>
+
+    <!-- TL;DR -->
+    <div class="box tldr">
+      <div class="label">TL;DR</div>
+      <ul class="en">
+        <li>Two holiday formats dominated trust this December: honest value checks (receipts over hype) and relaxed hosting (moment over pitch).</li>
+        <li>In Southeast Asia, that same playbook rolls straight into three back-to-back waves: <strong>Pongal &amp; Thaipusam (Jan)</strong>, <strong>Chinese New Year (Feb)</strong>, and <strong>Hari Raya Aidilfitri (Mar)</strong>.</li>
+        <li>As Instagram x Amazon and TikTok Shop tighten the platform war, use the apps for discovery and checkout—then move repeat festival buyers to a channel you own.</li>
+      </ul>
+      <ul class="bm">
+        <li>Dua format hujung tahun paling dipercayai Disember ini: bedah siasat nilai yang jujur (fakta berbanding gimik) dan video santai di rumah (momen berbanding jualan keras).</li>
+        <li>Di Malaysia, formula sama terus masuk ke tiga gelombang perayaan berturut-turut: <strong>Pongal &amp; Thaipusam (Jan)</strong>, <strong>Tahun Baru Cina (Feb)</strong>, dan <strong>Hari Raya Aidilfitri (Mac)</strong>.</li>
+        <li>Guna platform besar untuk cari pembeli dan bayaran pantas—lepas itu bawa pembeli setia ke saluran yang anda sendiri miliki.</li>
+      </ul>
+      <ul class="id">
+        <li>Dua format akhir tahun paling dipercaya Desember ini: bedah nilai jujur (data dibanding gimik) dan video kumpul santai (momen dibanding jualan keras).</li>
+        <li>Di Asia Tenggara, pola yang sama langsung berlanjut ke tiga gelombang musiman: <strong>Pongal &amp; Thaipusam (Jan)</strong>, <strong>Imlek (Feb)</strong>, dan <strong>Lebaran / Idul Fitri (Mar)</strong>.</li>
+        <li>Manfaatkan platform besar untuk jangkauan dan transaksi cepat—lalu arahkan pembeli berulang ke saluran yang kamu miliki sendiri.</li>
+      </ul>
+    </div>
+
+    <!-- HIGHLIGHT TILES -->
+    <div class="tiles">
+      <div class="tile lav">
+        <b>Jan · 2027</b>
+        <span class="en">Pongal &amp; Thaipusam (ethnic wear, prep kits)</span>
+        <span class="bm">Pongal &amp; Thaipusam (pakaian, kelengkapan)</span>
+        <span class="id">Pongal &amp; Thaipusam (busana, perlengkapan)</span>
+      </div>
+      <div class="tile rose">
+        <b>Feb · 2027</b>
+        <span class="en">Chinese New Year (hampers, reunion table)</span>
+        <span class="bm">Tahun Baru Cina (hamper, makan besar)</span>
+        <span class="id">Imlek (hampers, makan bersama keluarga)</span>
+      </div>
+      <div class="tile mint">
+        <b>Mar · 2027</b>
+        <span class="en">Hari Raya (baju raya, open house hosting)</span>
+        <span class="bm">Hari Raya (baju raya, rumah terbuka)</span>
+        <span class="id">Lebaran (busana, kue kering &amp; silaturahmi)</span>
+      </div>
+    </div>
+
+    <!-- SECTION 1 -->
+    <h2 class="sec"><span class="num">1</span>
+      <span class="en">Two Holiday Formats That Actually Sold</span>
+      <span class="bm">Dua Format Hujung Tahun Yang Betul-Betul Menjadi</span>
+      <span class="id">Dua Format Akhir Tahun yang Benar-Benar Berhasil</span>
+    </h2>
+    <div class="en">
+      <p>Two holiday content formats stood out this December: brutally honest advent calendar teardowns and low-pressure "Friendsmas" hosting videos.</p>
+      <p>The teardowns brought receipts—opening box after box, totaling retail values, and calling out overpriced filler items. The hosting videos did the opposite of a hard sell: friends wore matching pajamas, cooked simple food, and laughed around a table where products were just props. Viewers ended up in the comments asking for the links without ever feeling pitched.</p>
+    </div>
+    <div class="bm">
+      <p>Dua format kandungan hujung tahun ini paling menjadi sepanjang Disember: bedah siasat nilai <em>advent calendar</em> yang jujur, dan video santai kumpul kawan ("Friendsmas").</p>
+      <p>Video bedah siasat itu tunjuk kiraan sebenar—buka kotak satu persatu, kira harga pasaran sebenar, dan tegur terus barang yang tak berbaloi. Video kumpul kawan pula langsung tak nampak macam menjual: pakai baju tidur sedondon, masak ringkas, dan produk cuma jadi latar belakang. Akhirnya penonton sendiri yang masuk ruangan komen minta <em>link</em>.</p>
+    </div>
+    <div class="id">
+      <p>Dua format konten akhir tahun paling menonjol sepanjang Desember ini: bedah isi <em>advent calendar</em> yang blak-blakan, dan video kumpul santai bareng teman ("Friendsmas").</p>
+      <p>Video bedah isi membawa hitungan nyata—membuka kotak satu per satu, menjumlahkan harga asli, lalu langsung menunjuk barang yang tidak sebanding harganya. Video kumpul teman justru kebalikan dari jualan keras: piyama seragam, masakan sederhana, dan produk hanya menjadi bagian kecil dari momen tersebut. Penonton sendiri yang akhirnya bertanya di komentar untuk meminta tautan.</p>
+    </div>
+
+    <div class="quote en">"Give people honest math when they are deciding, and a real moment when they are dreaming."</div>
+    <div class="quote bm">"Bagi kiraan jujur masa orang tengah menimbang, dan tunjuk momen sebenar masa orang mencari inspirasi."</div>
+    <div class="quote id">"Berikan hitungan jujur saat orang menimbang, dan momen nyata saat mereka membayangkan gaya hidupnya."</div>
+
+    <!-- SECTION 2: LOCAL FESTIVAL ADAPTATION -->
+    <h2 class="sec"><span class="num">2</span>
+      <span class="en">Adapting the Playbook for Q1 2027 Festivals</span>
+      <span class="bm">Sesuaikan Formula Untuk Perayaan Q1 2027</span>
+      <span class="id">Adaptasi Formula untuk Perayaan Q1 2027</span>
+    </h2>
+    <div class="en">
+      <p>We do not have to wait until next December to test this. Our region runs straight into three high-spending cultural windows in the first 90 days of 2027—each with its own version of the "receipt check" and "real hosting moment."</p>
+    </div>
+    <div class="bm">
+      <p>Kita tak perlu tunggu Disember tahun depan untuk uji formula ini. Pasaran tempatan terus masuk ke tiga musim perbelanjaan besar dalam 90 hari pertama 2027—setiap satunya ada versi "kiraan jujur" dan "momen tuan rumah" tersendiri.</p>
+    </div>
+    <div class="id">
+      <p>Kita tidak perlu menunggu Desember tahun depan untuk menguji pola ini. Pasar regional langsung masuk ke tiga musim belanja besar dalam 90 hari pertama 2027—masing-masing punya versi "cek hitungan jujur" dan "momen kumpul nyata" sendiri.</p>
+    </div>
+
+    <div class="fest-grid">
+      <div class="fest-card jan">
+        <div class="fest-month">January · Pongal &amp; Thaipusam</div>
+        <h3>
+          <span class="en">Comfort &amp; Prep Receipts</span>
+          <span class="bm">Selesa &amp; Kiraan Kelengkapan</span>
+          <span class="id">Kenyamanan &amp; Hitungan Persiapan</span>
+        </h3>
+        <p><strong>Receipt check:</strong> Compare price vs. fabric breathability on traditional outfits, footwear, and heat-friendly essentials for long temple or family days.</p>
+        <p><strong>Real moment:</strong> Boiling the Pongal pot at home or packing a simple comfort kit—zero hard-sell banner.</p>
+      </div>
+      <div class="fest-card feb">
+        <div class="fest-month">February · Chinese New Year</div>
+        <h3>
+          <span class="en">Hamper Value Teardowns</span>
+          <span class="bm">Bedah Nilai Hamper CNY</span>
+          <span class="id">Bedah Isi Hampers Imlek</span>
+        </h3>
+        <p><strong>Receipt check:</strong> The local equivalent of an advent calendar teardown—unbox a CNY hamper, add up the retail price of every snack, and flag overpriced filler.</p>
+        <p><strong>Real moment:</strong> Reunion dinner table prep and matching family looks where tableware and appliances sit naturally in frame.</p>
+      </div>
+      <div class="fest-card mar">
+        <div class="fest-month">March · Hari Raya Aidilfitri</div>
+        <h3>
+          <span class="en">Baju Raya &amp; Open House Vibe</span>
+          <span class="bm">Baju Raya &amp; Suasana Rumah Terbuka</span>
+          <span class="id">Busana &amp; Suasana Lebaran</span>
+        </h3>
+        <p><strong>Receipt check:</strong> Honest stitching, lining, and cooling-fabric checks on Baju Raya / Raya sets, plus <em>kuih raya</em> value-per-gram comparisons.</p>
+        <p><strong>Real moment:</strong> A relaxed <em>open house</em> or <em>balik kampung</em> packing reel where viewers ask for the link in the comments.</p>
+      </div>
+    </div>
+
+    <!-- VISUAL 1: ILLUSTRATIVE BAR CHART -->
+    <div class="chart">
+      <div class="chart-label">Exhibit 1 · Illustrative Content Impact</div>
+      <div class="chart-title">
+        <span class="en">Why Buyers Save and Click Different Festival Formats</span>
+        <span class="bm">Kenapa Pembeli Simpan dan Klik Format Perayaan Berbeza</span>
+        <span class="id">Mengapa Pembeli Menyimpan dan Mengeklik Format Perayaan Berbeda</span>
+      </div>
+      <div class="hb">
+        <div class="hb-row">
+          <div class="hb-meta"><span>Honest value check (hamper / kuih / fabric math)</span><span>High Saves</span></div>
+          <div class="hb-track"><div class="hb-fill" style="width:88%; background:#0b5cad;"></div></div>
+        </div>
+        <div class="hb-row">
+          <div class="hb-meta"><span>Real hosting / open house gathering moment</span><span>High Comments</span></div>
+          <div class="hb-track"><div class="hb-fill" style="width:80%; background:#2b7de9;"></div></div>
+        </div>
+        <div class="hb-row">
+          <div class="hb-meta"><span>Standard festival gift-guide list</span><span>Moderate</span></div>
+          <div class="hb-track"><div class="hb-fill" style="width:42%; background:#9aa7b4;"></div></div>
+        </div>
+        <div class="hb-row">
+          <div class="hb-meta"><span>Flashing hard-sell promo banner</span><span>Low Trust</span></div>
+          <div class="hb-track"><div class="hb-fill" style="width:18%; background:#d9534f;"></div></div>
+        </div>
+      </div>
+      <div class="src">Illustrative comparison model based on December 2026 holiday social commerce behavior adapted for Q1 2027—not a single survey percentage.</div>
+    </div>
+
+    <!-- SECTION 3 -->
+    <h2 class="sec"><span class="num">3</span>
+      <span class="en">The 2027 Platform War Is Tightening</span>
+      <span class="bm">Persaingan Platform 2027 Makin Sengit</span>
+      <span class="id">Persaingan Platform 2027 Makin Panas</span>
+    </h2>
+    <div class="en">
+      <p>Heading into 2027, great festive content alone is not enough. The social commerce fight is getting louder—Instagram is deepening its checkout ties with Amazon while TikTok Shop keeps pushing live and short-form discovery.</p>
+      <p>If you rely 100% on one app during peak CNY or Raya traffic, a single fee change or algorithm tweak can wipe out months of reach overnight. Use the big apps for what they are good at—discovery and fast mobile checkout—then move your warmest buyers somewhere you actually own.</p>
+    </div>
+    <div class="bm">
+      <p>Menjelang 2027, kandungan perayaan yang bagus sahaja tak cukup. Persaingan <em>social commerce</em> makin sengit—Instagram makin rapat dengan sistem belian Amazon, sementara TikTok Shop terus mengukuhkan jualan melalui <em>live</em> dan video pendek.</p>
+      <p>Kalau kita bergantung 100% pada satu aplikasi waktu puncak CNY atau Raya, satu perubahan yuran atau algoritma boleh padamkan capaian berbulan-bulan dalam sekelip mata. Guna platform besar untuk kekuatannya—cari pembeli baru dan mudahkan transaksi pantas—lepas itu bawa pembeli paling setia ke ruang yang anda sendiri miliki.</p>
+    </div>
+    <div class="id">
+      <p>Masuk ke 2027, konten perayaan yang bagus saja tidak cukup. Persaingan <em>social commerce</em> makin panas—Instagram mempererat integrasi belanja dengan Amazon, sementara TikTok Shop terus mendorong siaran langsung dan video pendek.</p>
+      <p>Jika bergantung 100% pada satu aplikasi saat puncak Imlek atau Lebaran, satu perubahan biaya atau algoritma bisa memangkas jangkauan berbulan-bulan dalam semalam. Manfaatkan platform besar untuk kelebihannya—menjangkau pembeli baru dan transaksi cepat—lalu arahkan audiens paling setia ke ruang yang benar-benar kamu miliki.</p>
+    </div>
+
+    <!-- VISUAL 2: CAUSAL FLOW -->
+    <div class="flow">
+      <div class="flow-step"><b>01 · Attract</b>Festive moment or honest math</div>
+      <div class="flow-step"><b>02 · Checkout</b>Fast native buy on TikTok / IG</div>
+      <div class="flow-step"><b>03 · Capture</b>Invite warm buyers to your list</div>
+      <div class="flow-step"><b>04 · Own</b>Keep direct reach for the next wave</div>
+    </div>
+
+    <!-- VISUAL 3: COMPARISON CARDS -->
+    <div class="cards">
+      <div class="card bad">
+        <h3>Rented-Audience Strategy</h3>
+        <ul>
+          <li>All effort on whichever app pays best today</li>
+          <li>Hard-sell Raya/CNY promos with zero math</li>
+          <li>No email, broadcast channel, or hub</li>
+          <li>One rule update resets reach to zero</li>
+        </ul>
+      </div>
+      <div class="card good">
+        <h3>Owned-Trust Strategy</h3>
+        <ul>
+          <li>Multi-platform discovery (IG + TikTok)</li>
+          <li>Honest hamper/fabric teardowns + real hosting</li>
+          <li>Direct newsletter, channel, or brief page</li>
+          <li>Warm buyers follow you festival to festival</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SECTION 4: EXPLODED VIEW (fn-visual style) -->
+    <section class="exploded" aria-label="Exploded view summary">
+      <div class="exploded-kicker">Exploded View · One-Page Recap</div>
+      <h2 class="exploded-title">
+        <span class="en">The 2027 Festival Social Selling Stack (4 Layers)</span>
+        <span class="bm">Struktur Social Selling Perayaan 2027 (4 Lapisan)</span>
+        <span class="id">Struktur Social Selling Perayaan 2027 (4 Lapisan)</span>
+      </h2>
+      <div class="layers">
+        <div class="layer l1">
+          <div class="layer-tag">Layer 1 · Math</div>
+          <div class="layer-desc">
+            <strong>Bring receipts before buyers ask</strong>
+            <span class="en">Break down hamper retail values, kuih weight-to-price ratios, or fabric quality so viewers save your post as a buying filter.</span>
+            <span class="bm">Pecahkan nilai sebenar hamper, berat berbanding harga kuih, atau kualiti kain supaya penonton simpan hantaran sebagai penapis sebelum membeli.</span>
+            <span class="id">Urai nilai asli hampers, rasio berat terhadap harga kue, atau kualitas bahan agar penonton menyimpan unggahanmu sebagai filter belanja.</span>
+          </div>
+        </div>
+        <div class="layer l2">
+          <div class="layer-tag">Layer 2 · Moment</div>
+          <div class="layer-desc">
+            <strong>Show the product inside a real gathering</strong>
+            <span class="en">Skip the studio pitch. Let the product sit naturally inside Pongal prep, a CNY reunion dinner, or a Raya open house.</span>
+            <span class="bm">Tinggalkan gaya iklan studio. Biar produk muncul semula jadi masa persiapan Pongal, makan besar CNY, atau rumah terbuka Raya.</span>
+            <span class="id">Lewati gaya iklan studio. Biarkan produk hadir alami saat persiapan Pongal, makan besar Imlek, atau silaturahmi Lebaran.</span>
+          </div>
+        </div>
+        <div class="layer l3">
+          <div class="layer-tag">Layer 3 · Checkout</div>
+          <div class="layer-desc">
+            <strong>Keep platform friction near zero</strong>
+            <span class="en">Use TikTok Shop or Instagram x Amazon where buyers already tap to pay—never force extra hoops for festival impulse buys.</span>
+            <span class="bm">Guna TikTok Shop atau integrasi Instagram x Amazon di tempat pembeli sudah biasa bayar pantas.</span>
+            <span class="id">Gunakan TikTok Shop atau integrasi Instagram x Amazon tempat pembeli sudah terbiasa membayar cepat.</span>
+          </div>
+        </div>
+        <div class="layer l4">
+          <div class="layer-tag">Layer 4 · Ownership</div>
+          <div class="layer-desc">
+            <strong>Move repeat buyers to your own channel</strong>
+            <span class="en">Direct your warmest audience to a newsletter, broadcast channel, or research hub so Jan buyers return for Feb and Mar.</span>
+            <span class="bm">Halakan audiens paling setia ke <em>newsletter</em>, saluran siaran, atau laman rujukan supaya pembeli Jan kembali untuk Feb dan Mac.</span>
+            <span class="id">Arahkan audiens paling setia ke buletin, saluran siaran, atau halaman referensi agar pembeli Jan kembali untuk Feb dan Mar.</span>
+          </div>
+        </div>
+      </div>
+
+      <table class="quick-ref">
+        <thead>
+          <tr>
+            <th>Layer</th>
+            <th>Role in Q1 2027</th>
+            <th>Actionable Move</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1 · Math</strong></td>
+            <td>Earn saves &amp; trust</td>
+            <td>Hamper, kuih, or fabric teardown</td>
+          </tr>
+          <tr>
+            <td><strong>2 · Moment</strong></td>
+            <td>Earn organic comments</td>
+            <td>Real reunion or open house ritual</td>
+          </tr>
+          <tr>
+            <td><strong>3 · Checkout</strong></td>
+            <td>Capture impulse sales</td>
+            <td>Use native mobile checkout</td>
+          </tr>
+          <tr>
+            <td><strong>4 · Ownership</strong></td>
+            <td>Carry buyers Jan → Mar</td>
+            <td>Link to your own list / hub</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- CAVEATS -->
+    <div class="box caveats">
+      <div class="label">Caveats, Limits &amp; Reader Note</div>
+      <ul class="en">
+        <li><strong>What this brief argues:</strong> Combining honest value math with real-life storytelling typically outperforms hard selling—and owning a direct audience layer reduces platform risk heading into 2027.</li>
+        <li><strong>Festival date &amp; regional variance:</strong> Exact 2027 public holiday dates (especially Thaipusam and Hari Raya Aidilfitri) depend on lunar calendars and official announcements. Instagram x Amazon tie-ups and TikTok Shop fee rules also roll out differently across Malaysia, Indonesia, and the Philippines.</li>
+        <li><strong>Exhibit 1 note:</strong> Exhibit 1 is an illustrative comparison model summarizing December 2026 content patterns adapted for Q1 2027, not a single survey percentage.</li>
+        <li><strong>Disclosure:</strong> This is an editorial brief based on social commerce observations, not legal, tax, or official platform-policy advice.</li>
+      </ul>
+      <ul class="bm">
+        <li><strong>Apa yang dihujahkan:</strong> Gabungan kiraan nilai yang jujur dan penceritaan momen sebenar lazimnya lebih berkesan daripada jualan keras—dan memiliki senarai audiens sendiri mengurangkan risiko platform menjelang 2027.</li>
+        <li><strong>Perbezaan tarikh &amp; serantau:</strong> Tarikh rasmi cuti umum 2027 (terutama Thaipusam dan Hari Raya Aidilfitri) tertakluk kepada kalendar lunar dan pengumuman rasmi. Integrasi belian Instagram x Amazon dan struktur yuran TikTok Shop juga berbeza di Malaysia, Indonesia, dan Filipina.</li>
+        <li><strong>Nota Exhibit 1:</strong> Exhibit 1 ialah model perbandingan ilustrasi yang merumuskan corak kandungan Disember 2026 untuk Q1 2027, bukan peratusan satu kajian tunggal.</li>
+        <li><strong>Nota:</strong> Ini adalah ringkasan editorial berdasarkan pemerhatian <em>social commerce</em>, bukan nasihat undang-undang, cukai, atau polisi rasmi platform.</li>
+      </ul>
+      <ul class="id">
+        <li><strong>Poin utama:</strong> Menggabungkan hitungan nilai yang jujur dan cerita momen nyata biasanya lebih efektif dibanding jualan keras—serta memiliki daftar audiens sendiri menekan risiko platform menuju 2027.</li>
+        <li><strong>Perbedaan tanggal &amp; regional:</strong> Tanggal resmi libur 2027 (khususnya Thaipusam dan Idul Fitri) bergantung pada kalender lunar dan pengumuman resmi. Integrasi belanja Instagram x Amazon dan aturan biaya TikTok Shop juga diterapkan berbeda di Malaysia, Indonesia, dan Filipina.</li>
+        <li><strong>Catatan Exhibit 1:</strong> Exhibit 1 adalah model perbandingan ilustrasi dari pola konten Desember 2026 untuk Q1 2027, bukan angka survei tunggal.</li>
+        <li><strong>Catatan:</strong> Ini adalah ringkasan editorial berdasarkan pengamatan <em>social commerce</em>, bukan nasihat hukum, pajak, atau kebijakan resmi platform.</li>
+      </ul>
+    </div>
+
+    <!-- SOCIAL ACTIONS (BOTTOM: Share + Dark Green Follow + Comment hidden until Stage 2 URL is set) -->
+    <div class="social-wrap">
+      <div class="social-bar">
+        <button class="btn btn-primary" type="button" onclick="shareArticle('share-bottom')">
+          <span class="en">Share Article</span>
+          <span class="bm">Kongsi Artikel</span>
+          <span class="id">Bagikan Artikel</span>
+        </button>
+        <a class="btn btn-follow" href="https://www.linkedin.com/in/leica-amorra-909a34196" target="_blank" rel="noopener">
+          <span class="en">Follow me on LinkedIn</span>
+          <span class="bm">Ikuti saya di LinkedIn</span>
+          <span class="id">Ikuti saya di LinkedIn</span>
+        </a>
+        <a class="btn btn-pending" href="javascript:void(0)" data-li-btn>
+          <span class="en">Comment on LinkedIn</span>
+          <span class="bm">Komen di LinkedIn</span>
+          <span class="id">Komentar di LinkedIn</span>
+        </a>
+      </div>
+      <div class="share-menu" id="share-bottom">
+        <a class="share-chip wa" href="#" data-share="wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share-chip" href="#" data-share="li" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="share-chip" href="#" data-share="mail">Email</a>
+        <button class="share-chip" type="button" onclick="copyLink(this)">Copy link</button>
+      </div>
+    </div>
+
+    <!-- STANDARD SIGN-OFF -->
+    <footer class="bio">
+      <div class="bio-head">
+        <div class="bio-badge">RA</div>
+        <div>
+          <p class="en">Reka Amorra writes research briefs on affiliate marketing in Malaysia and Indonesia, and now the Philippines.</p>
+          <p class="bm">Reka Amorra menulis ringkasan penyelidikan mengenai pemasaran affiliate di Malaysia dan Indonesia, dan kini Filipina.</p>
+          <p class="id">Reka Amorra menulis ringkasan riset tentang affiliate marketing di Malaysia dan Indonesia, dan kini Filipina.</p>
+        </div>
+      </div>
+
+      <div class="en">
+        <p>Views are my own. Not affiliated with or representing any organisation, including Shopee, Lazada, TikTok, Meta, Instagram or Involve Asia. Not tax, legal or financial advice.</p>
+        <p>Research and drafting were assisted by AI tools. Facts were checked against the sources listed. The analysis, door cards, decision tree, sums and checklist are my own.</p>
+        <p class="copy">&copy; 2026 Reka Amorra, Research brief</p>
+      </div>
+      <div class="bm">
+        <p>Pandangan adalah milik saya sendiri. Tidak bersekutu dengan atau mewakili mana-mana organisasi, termasuk Shopee, Lazada, TikTok, Meta, Instagram atau Involve Asia. Bukan nasihat cukai, undang-undang atau kewangan.</p>
+        <p>Penyelidikan dan draf dibantu oleh alat AI. Fakta disemak dengan sumber yang disenaraikan. Analisis, kad pintu, carta keputusan, kiraan dan senarai semak adalah hasil saya sendiri.</p>
+        <p class="copy">&copy; 2026 Reka Amorra, Research brief</p>
+      </div>
+      <div class="id">
+        <p>Pandangan adalah milik saya sendiri. Tidak berafiliasi dengan atau mewakili organisasi mana pun, termasuk Shopee, Lazada, TikTok, Meta, Instagram, atau Involve Asia. Bukan nasihat pajak, hukum, atau keuangan.</p>
+        <p>Riset dan penyusunan draf dibantu oleh alat AI. Fakta diperiksa terhadap sumber yang tercantum. Analisis, kartu pintu, pohon keputusan, hitungan, dan daftar periksa adalah milik saya sendiri.</p>
+        <p class="copy">&copy; 2026 Reka Amorra, Research brief</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const LINKEDIN_POST_URL = ""; // Stage 2: paste live LinkedIn post URL here to reveal the Comment button
+
+    function setLang(lang) {
+      document.body.className = lang;
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.lang-toggle button').forEach(btn => {
+        btn.setAttribute('aria-pressed', btn.dataset.lang === lang ? 'true' : 'false');
+      });
+      history.replaceState(null, '', '#' + lang);
+      updateShareLinks();
+    }
+
+    function updateShareLinks() {
+      const url = encodeURIComponent(window.location.href);
+      const title = encodeURIComponent(document.title);
+      const waText = encodeURIComponent(document.title + ' ' + window.location.href);
+
+      document.querySelectorAll('[data-share="wa"]').forEach(el => {
+        el.href = 'https://wa.me/?text=' + waText;
+      });
+      document.querySelectorAll('[data-share="li"]').forEach(el => {
+        el.href = 'https://www.linkedin.com/sharing/share-offsite/?url=' + url;
+      });
+      document.querySelectorAll('[data-share="mail"]').forEach(el => {
+        el.href = 'mailto:?subject=' + title + '&body=' + waText;
+      });
+    }
+
+    function shareArticle(menuId) {
+      updateShareLinks();
+      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      if (isMobile && navigator.share) {
+        navigator.share({ title: document.title, url: window.location.href }).catch(() => {
+          document.getElementById(menuId).classList.toggle('open');
+        });
+      } else {
+        document.getElementById(menuId).classList.toggle('open');
+      }
+    }
+
+    function copyLink(btn) {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = orig; }, 1800);
+      }).catch(() => {
+        prompt('Copy this link:', window.location.href);
+      });
+    }
+
+    if (LINKEDIN_POST_URL) {
+      document.querySelectorAll('[data-li-btn]').forEach(el => {
+        el.href = LINKEDIN_POST_URL;
+        el.target = '_blank';
+        el.rel = 'noopener';
+        el.classList.remove('btn-pending');
+        el.classList.add('btn-ghost');
+      });
+    }
+
+    const hash = window.location.hash.replace('#', '');
+    if (['en', 'bm', 'id'].includes(hash)) setLang(hash);
+    updateShareLinks();
+  </script>
+</body>
+</html>
